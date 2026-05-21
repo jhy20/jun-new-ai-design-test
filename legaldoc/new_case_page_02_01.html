@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>새 사건 생성</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<div class="header_right">
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<!-- <img src="STATIC/img/logo/logo.svg"> -->
+							</div>
+							<p class="profile_name">최주선 법률 자문 변호사</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 사건 생성 -->
+			<div class="issue_form_area bg_gray">
+				<form class="issue_form" id="form">
+					<h1>새 사건 생성</h1>
+					<div class="issue_form_guide">
+						<p>가이드</p>
+						<ul>
+							<li><p>법원명, 사건번호, 사건명을 입력해 주세요.</p></li>
+							<li><p>‘사건 생성’ 버튼을 선택해 주세요.</p></li>
+						</ul>
+					</div>
+					<div class="field_selector_lg">
+						<select id="select2" name="selector">
+							<option value="">(선택) 법원명을 선택해 주세요</option>
+							<option>대법원</option>
+							<option>서울고등법원</option>
+							<option>부산고등법원</option>
+							<option>대구고등법원</option>
+							<option>광주고등법원</option>
+							<option>대전고등법원</option>
+							<option>서울중앙지방법원</option>
+						</select>
+					</div>
+					<div class="field_input_lg">
+						<input type="" name="number" placeholder="(선택) 사건번호를 입력해 주세요">
+					</div>
+					<div class="field_input_lg">
+						<input type="" name="name" placeholder="(필수) 사건명을 자유롭게 입력해 주세요">
+					</div>
+					<div class="btn_area">
+						<button type="button" class="btn btn_cancel">
+							<i class="icon icon_gray icon_arrow_left"></i>
+							<span>이전</span>
+						</button>
+						<button type="submit" class="btn btn_primary" disabled id="submitBtn">
+							<i class="icon icon_folder_fill"></i>
+							<span>사건생성</span>
+						</button>
+					</div>
+				</form>
+			</div>
+			<!-- 새 사건 생성 // -->
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		const form = document.getElementById("form");
+	    const submitBtn = document.getElementById("submitBtn");
+
+	    // 유효송 검증
+	    function checkForm() {
+	        const formData = new FormData(form);
+	        let isValid = true;
+
+	        for (let [name, value] of formData.entries()) {
+	            const input = form.querySelector(`[name="${name}"]`);
+	            if (input.type === "checkbox") {
+	                if (!input.checked) isValid = false;
+	            } else {
+	                if (!value.trim()) isValid = false;
+	            }
+	        }
+	        submitBtn.disabled = !isValid;
+	    }
+
+	    // 모든 입력 요소에 이벤트 등록
+	    form.querySelectorAll("input, select").forEach(el => {
+	        el.addEventListener("input", checkForm);
+	        el.addEventListener("change", checkForm);
+	    });
+
+	    // selector
+	    $('#select2').select2({
+			placeholder: '(선택) 법원명을 선택해 주세요',
+			// minimumResultsForSearch: Infinity,
+			language: {
+				noResults: function() {
+					return "결과가 없습니다.";
+				},
+				searching: function() {
+					return "검색 중입니다.";
+				},
+				inputTooShort: function() {
+					return "2글자 이상 입력해주세요";
+				}
+			},
+		}).on('select2:select', function (e) {
+			// 유효송 검증
+			checkForm(e);
+
+			$('#select2 option').removeClass('selected');
+			$(this).next('.select2').find('.select2-selection').addClass('selected');
+			$(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+		}).on('select2:open', function() {
+			$('.select2-dropdown').addClass('courthouse-selector')
+			$('.select2-search__field').attr('placeholder', '법원명 검색하세요.');
+		});
+	</script>
+
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<div class="modal-content" id="alertModal">
+			<div class="modal-header">
+				<h1>알림</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>사건이 생성되지 않았습니다. 나가시겠습니까?</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>아니요</span>
+				</button>
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>네</span>
+				</button>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">
+		modal.confirm('#alertModal', function(result) {
+		    if (result) {
+		        console.log("Confirmed!");
+		    }
+		});
+
+	</script>
+</body>
+</html>

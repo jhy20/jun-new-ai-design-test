@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner">
+				<div class="content_tab_wrap">
+					<ul class="content_tab">
+						<li>
+							<a href="">오늘의 전문가</a>
+						</li>
+						<li class="active">
+							<a href="">전체 위키 목록</a>
+						</li>
+					</ul>
+				</div>
+				<div class="wiki_container">
+					<aside class="wiki_aside">
+						<ul class="wiki_aside_menu">
+							<li class="active"><a href="">형사</a></li>
+							<li><a href="">민사</a></li>
+							<li><a href="">IT·정보·방송통신</a></li>
+							<li><a href="">지식재산·문화</a></li>
+							<li><a href="">근로, 직업과 자격</a></li>
+							<li><a href="">기업과 소비자</a></li>
+							<li><a href="">세금</a></li>
+							<li><a href="">농수축산과 동물보호</a></li>
+							<li><a href="">환경과 자원</a></li>
+							<li><a href="">교통과 운송</a></li>
+							<li><a href="">국토와 건설·부동산</a></li>
+							<li><a href="">주거와 임대차</a></li>
+							<li><a href="">가정고 아동·청소년</a></li>
+							<li><a href="">복지와 건강</a></li>
+							<li><a href="">학문과 교육</a></li>
+							<li><a href="">과학과 R&D</a></li>
+							<li><a href="">국가계약과 조달</a></li>
+							<li><a href="">행정과 안전</a></li>
+							<li><a href="">외교와 국적·출입국</a></li>
+							<li><a href="">국가와 민주주의</a></li>
+						</ul>
+					</aside>
+					<div class="wiki_content">
+						<div class="wiki_list_container">
+							<div class="wiki_list_head">
+								<div class="search_field_sm">
+									<input type="search" name="" placeholder="위키를 검색해보세요">
+								</div>
+								<div class="switchbox">
+									<input type="checkbox" name="" checked>
+									<label></label>
+									<span class="switch_label">내가 작성한 위키만 보기</span>
+								</div>
+							</div>
+							<div class="wiki_list_tool">
+								<div class="wiki_search_tool">
+									<div class="wiki_search_total">
+										<div class="hisback">
+											<i class="icon icon_anchor_left_g"></i>
+										</div>
+										<p>검색 결과 <span class="red">4</span>개</p>
+									</div>
+									<ul class="wiki_search_sort">
+										<li class="active">정확도순</li>
+										<li>위키 많은 순</li>
+										<li>위키 적은 순</li>
+									</ul>
+								</div>
+							</div>
+							<div class="wiki_list_cont">
+								<ul class="wiki_search_list">
+									<li>
+										<a href="">
+											<span class="wiki_index">No.</span>
+											<p class="wiki_subject"><span class="keyword">형법</span>상 범죄와 가중처벌의  작성 가이드</p>
+											<div class="wiki_issue">쟁점 0개</div>
+										</a>
+									</li>
+									<li>
+										<a href="">
+											<span class="wiki_index">No.</span>
+											<p class="wiki_subject"><span class="keyword">형법</span>상 범죄와 가중처벌의  작성 가이드</p>
+											<div class="wiki_issue">쟁점 0개</div>
+										</a>
+									</li>
+									<li>
+										<a href="">
+											<span class="wiki_index">No.</span>
+											<p class="wiki_subject"><span class="keyword">형법</span>상 범죄와 가중처벌의  작성 가이드</p>
+											<div class="wiki_issue">쟁점 0개</div>
+										</a>
+									</li>
+								</ul>		
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+			
+
+		let categorySwiper_option = {
+			slidesPerGroup: 1,
+			observer: true,
+			observeParents: true,
+			slidesPerView: "auto",
+			freeMode: true,
+			navigation: {
+			    nextEl: '.swiper-button-next',
+			    prevEl: '.swiper-button-prev',
+			},
+		}
+
+		let categorySwiper = new Swiper("#category_tab", categorySwiper_option);
+
+		// 탭 클릭 활성화 이벤트
+		let $categoryTab = $('.category-tab');
+		$categoryTab.on('click', function(e){
+			$this = $(this);
+			$categoryIndex = $this.data('category_index');
+
+			$target = $(`[data-category_index="${$categoryIndex}"]`);
+			$target.removeClass('active');
+			$this.addClass('active');
+		})
+	</script>
+</body>
+</html>

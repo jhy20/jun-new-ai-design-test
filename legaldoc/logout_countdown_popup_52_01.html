@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<title>세션만료 타이머</title>
+</head>
+<body>
+	<div class="vh_container">
+		
+	</div>
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 삭제완료 -->
+		<div class="modal-content" id="countdownModal">
+			<div class="logout_countdown_modal">
+				<div class="modal-header">
+					<h1>세션 만료 예정</h1>
+					<p>보안을 위해 일정 시간이 지나면 자동으로 로그아웃됩니다.</p>
+					<button type="button" class="modal-button-cancel">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<div class="sign_countdown">
+						<div class="sign_countdonw_timer">00:00</div>
+						<p>후 자동 로그아웃됩니다</p>
+					</div>
+					<div class="sign_countdown_guide">
+						<p>작업을 계속하시려면 "세션 연장" 버튼을 클릭하세요.</p>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_delete modal-button-submit">
+						<span>로그아웃</span>
+					</button>
+					<button type="button" class="btn btn_primary">
+						<span>세션 연장</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 삭제완료 // -->
+	</div>
+	<!-- modal // -->
+
+	<script>
+		let countdownInterval;
+		let remainingTime = 0;
+		let isPaused = false;
+		let endCallback = null;
+		let timerEl = document.querySelector('.sign_countdonw_timer');
+
+		// 타이머 시작
+		function startCountdown(duration, callback) {
+		    clearInterval(countdownInterval);
+
+		    remainingTime = duration;
+		    endCallback = callback;
+		    isPaused = false;
+
+		    runTimer();
+		}
+
+		// 실제 타이머 동작
+		function runTimer() {
+		    countdownInterval = setInterval(() => {
+		        if (!isPaused) {
+		            updateDisplay();
+
+		            if (remainingTime <= 0) {
+		                clearInterval(countdownInterval);
+		                if (typeof endCallback === "function") {
+		                    endCallback(); // 시간 만료 시 콜백 실행
+		                }
+		                return;
+		            }
+
+		            remainingTime--;
+		        }
+		    }, 1000);
+		}
+
+		// 시간 표시 업데이트
+		function updateDisplay() {
+		    const minutes = String(Math.floor(remainingTime / 60)).padStart(2, '0');
+		    const seconds = String(remainingTime % 60).padStart(2, '0');
+		    timerEl.textContent = `${minutes}:${seconds}`;
+		}
+
+		// 일시정지
+		function pauseCountdown() {
+		    isPaused = true;
+		}
+
+		// 다시 시작
+		function resumeCountdown() {
+		    if (isPaused) {
+		        isPaused = false;
+		    }
+		}
+
+		// 카운트다운
+		const countdownModal = () => {
+			// 카운트다운 실행
+			startCountdown(1200, () => {
+		        // alert("타이머 만료");
+		    });
+
+			modal.confirm('#countdownModal', function(result) {
+			    if (result) {
+
+			    }
+			});
+		}
+		countdownModal();
+	</script>
+</body>
+</html>

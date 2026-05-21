@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>약관동의</title>
+</head>
+<body class="mo_page">
+	<div class="vh_container">
+		<div class="vh_content-wrap">
+			<div class="sign_step_container">
+				<div class="progress_steps">
+					<div class="progress_step_bar" style="width: 25%"></div>
+				</div>
+				<div class="sign_step_content">
+					<div class="sign_header">
+						<h1 class="sign_header_title">
+							네플라 및 리걸독스 와이즈 <br>
+							이용을 위한 <br>
+							이용약관에 동의해주세요
+						</h1>
+						<div class="sign_header_alert">네플라 및 리걸독스 와이즈 이용을 위한 약관 동의가 필요해요.</div>
+					</div>
+					<ul class="sign_terms_wrap">
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="allCheck">
+								<div class="checkbox_label"><p class="bold">전체동의</p></div>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="terms" class="required">
+								<div class="checkbox_label"><span class="primary">[필수] </span>만 14세 이상입니다.</div>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="terms" class="required">
+								<div class="checkbox_label"><span class="primary">[필수] </span>이용약관 동의</div>
+							</label>
+							<div class="view_line"  id="btn01">
+								<i class="icon icon_arrow_right"></i>
+							</div>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="terms" class="required">
+								<div class="checkbox_label"><span class="primary">[필수] </span>개인정보 수집·이용 동의</div>
+							</label>
+							<div class="view_line" id="btn02">
+								<i class="icon icon_arrow_right"></i>
+							</div>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="terms">
+								<div class="checkbox_label">
+									<p><span class="gray">[선택] </span>마케팅 정보 수신 및 개인정보수집·이용동의</p>
+								</div>
+							</label>
+							<div class="view_line" id="btn03">
+								<i class="icon icon_arrow_right"></i>
+							</div>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="terms">
+								<div class="checkbox_label">
+									<p><span class="gray">[선택] </span>[선택] 뉴스레터 수신 및 개인정보수집·이용 동의</p>
+								</div>
+							</label>
+							<div class="view_line" id="btn04">
+								<i class="icon icon_arrow_right"></i>
+							</div>
+						</li>
+					</ul>
+					<div class="btn_area">
+						<button class="btn btn_rd btn_cancel" type="button">
+							<i class="icon icon_gray icon_24 icon_arrow_left_sm"></i>
+							<span>이전</span> 
+						</button>
+						<button class="btn btn_rd btn_primary" type="submit" disabled id="submitBtn">
+							<span>다음</span> 
+							<i class="icon icon_white icon_24 icon_arrow_right_sm"></i>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+
+    	<!-- 필수 이용약관 동의 -->
+    	<div class="modal-content modal-content-sub" id="terms01">
+	    	<div class="modal-header">
+				<h1>이용약관 동의</h1>
+			</div>
+    		<div class="modal-body">
+				<div class="modal_terms_detail">
+					<h3><제1장 총칙></h1>
+					<div class="tit">제1조(목적)</div>
+					<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임사항, 기타 필요한 사항을 규정함을 목적으로 합니다.</p>
+					<div class="tit">제2조(용어의 정의)</div>
+					<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임본 약관에서 사용하는 용어의 뜻은 다음과 같으며, 본 약관에서 사용하는 용어의 정의는 아래에서 정하는 것을 제외하고는 관계법령 및 기타 일반적인 상관례에 의합니다.<p>
+
+					<ul>
+						<li>1. 네플라(NEPLA) 서비스 (이하 '서비스'): 전문가회원이 법률전문지식을 텍스트, 영상, 판례 업로드 등 다양한 방식으로 공유하여 일반회원에게 이를 홍보하는 플랫폼 서비스 및 이에 부수한 제반 서비스</li>
+						<li>2. 이용자: 본 약관에 따라 회사가 제공하는 서비스를 이용하는 회원 및 비회원</li>
+						<li>3. 이용계약: 회사가 제공하는 서비스의 이용과 관련하여 회사와 이용자 간에 체결하는 계약</li>
+						<li>4. 회원: 본 약관에 동의함으로써 회사와 이용계약을 체결하고 회원 계정을 등록한 만 14세 이상의 자로서, 회사가 제공하는 정보와 서비스를 지속적으로 이용할 수 있으며 일반회원, 로펌회원, 전문가회원을 포함</li>
+						<li>5. 비회원: 회원으로 가입하지 않고 회사가 제공하는 서비스를 이용하는 자</li>
+						<li>6. 일반회원: 회사의 약관에 동의하고 일반회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 가입한 자</li>
+						<li>7. 로펌회원: 변호사법에 따라 개설된 법률사무소, 법무법인, 법무법인(유한) 또는 법무조합(이하 통틀어 ‘로펌’)으로서 회사의 약관에 동의하고 로펌회원 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 로펌의 명의로 가입한 자</li>
+						<li>8. 전문가회원: 대한민국 변호사, 판사, 검사, 법학교수, 또는 법학박사(이하 통틀어 ‘법률전문가’)로서 회사의 약관에 동의하고 전문가회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 법률전문가 개인의 명의로 가입한 자</li>
+						<li>9. 아이디(ID): 회원의 식별과 회원의 서비스 이용을 위하여 회원이 선정하고 회사가 승인하는 문자 또는 숫자의 조합</li>
+						<li>10. 비밀번호(Password): 회원이 부여받은 아이디와 일치하는 회원임을 확인하고 회원의 권익을 보호하기 위하여 회원이 선정한 문자와 숫자의 조합</li>
+						<li>11. 전자우편(Email): 인터넷을 통한 우편 혹은 전기적 매체를 이용한 우편</li>
+						<li>12. 콘텐츠(Contents): 회사가 제공하는 각종 정보 및 회원이 입력 또는 게시하는 모든 정보(게시물)</li>
+						<li>13. 해지(또는 탈퇴): 회사 또는 회원이 이용계약을 해약하는 것</li>
+					</ul>
+				</div>
+    		</div>
+			<div class="modal-button-area">
+				<div class="btn btn_cancel modal-button-cancel">취소</div>
+				<button class="btn btn_primary modal-button-submit">
+					<span>동의하기</span>
+					<i class="icon icon_white icon_24 icon_arrow_right_sm"></i>
+				</button>
+			</div>
+	    </div>
+
+	    <!-- 개인정보 수집 이용 동의 -->
+	    <div class="modal-content modal-content-sub" id="terms02">
+	    	<div class="modal-header">
+				<h1>개인정보 수집·이용 동의</h1>
+			</div>
+    		<div class="modal-body">
+				<div class="modal_terms_detail">
+					<h3><제1장 총칙></h1>
+					<div class="tit">제1조(목적)</div>
+					<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임사항, 기타 필요한 사항을 규정함을 목적으로 합니다.</p>
+					<div class="tit">제2조(용어의 정의)</div>
+					<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임본 약관에서 사용하는 용어의 뜻은 다음과 같으며, 본 약관에서 사용하는 용어의 정의는 아래에서 정하는 것을 제외하고는 관계법령 및 기타 일반적인 상관례에 의합니다.<p>
+
+					<ul>
+						<li>1. 네플라(NEPLA) 서비스 (이하 '서비스'): 전문가회원이 법률전문지식을 텍스트, 영상, 판례 업로드 등 다양한 방식으로 공유하여 일반회원에게 이를 홍보하는 플랫폼 서비스 및 이에 부수한 제반 서비스</li>
+						<li>2. 이용자: 본 약관에 따라 회사가 제공하는 서비스를 이용하는 회원 및 비회원</li>
+						<li>3. 이용계약: 회사가 제공하는 서비스의 이용과 관련하여 회사와 이용자 간에 체결하는 계약</li>
+						<li>4. 회원: 본 약관에 동의함으로써 회사와 이용계약을 체결하고 회원 계정을 등록한 만 14세 이상의 자로서, 회사가 제공하는 정보와 서비스를 지속적으로 이용할 수 있으며 일반회원, 로펌회원, 전문가회원을 포함</li>
+						<li>5. 비회원: 회원으로 가입하지 않고 회사가 제공하는 서비스를 이용하는 자</li>
+						<li>6. 일반회원: 회사의 약관에 동의하고 일반회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 가입한 자</li>
+						<li>7. 로펌회원: 변호사법에 따라 개설된 법률사무소, 법무법인, 법무법인(유한) 또는 법무조합(이하 통틀어 ‘로펌’)으로서 회사의 약관에 동의하고 로펌회원 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 로펌의 명의로 가입한 자</li>
+						<li>8. 전문가회원: 대한민국 변호사, 판사, 검사, 법학교수, 또는 법학박사(이하 통틀어 ‘법률전문가’)로서 회사의 약관에 동의하고 전문가회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 법률전문가 개인의 명의로 가입한 자</li>
+						<li>9. 아이디(ID): 회원의 식별과 회원의 서비스 이용을 위하여 회원이 선정하고 회사가 승인하는 문자 또는 숫자의 조합</li>
+						<li>10. 비밀번호(Password): 회원이 부여받은 아이디와 일치하는 회원임을 확인하고 회원의 권익을 보호하기 위하여 회원이 선정한 문자와 숫자의 조합</li>
+						<li>11. 전자우편(Email): 인터넷을 통한 우편 혹은 전기적 매체를 이용한 우편</li>
+						<li>12. 콘텐츠(Contents): 회사가 제공하는 각종 정보 및 회원이 입력 또는 게시하는 모든 정보(게시물)</li>
+						<li>13. 해지(또는 탈퇴): 회사 또는 회원이 이용계약을 해약하는 것</li>
+					</ul>
+				</div>
+    		</div>
+			<div class="modal-button-area">
+				<div class="btn btn_cancel modal-button-cancel">취소</div>
+				<button class="btn btn_primary modal-button-submit">
+					<span>동의하기</span>
+					<i class="icon icon_white icon_24 icon_arrow_right_sm"></i>
+				</button>
+			</div>
+	    </div>
+
+	    <!-- 마케팅 수집 이용 동의 -->
+	    <div class="modal-content modal-content-sub" id="terms03">
+	    	<div class="modal-header">
+				<h1>마케팅 정보 수신 동의</h1>
+			</div>
+    		<div class="modal-body">
+				<div class="modal_terms_detail">
+					<h3><제1장 총칙></h1>
+					<div class="tit">제1조(목적)</div>
+					<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임사항, 기타 필요한 사항을 규정함을 목적으로 합니다.</p>
+					<div class="tit">제2조(용어의 정의)</div>
+					<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임본 약관에서 사용하는 용어의 뜻은 다음과 같으며, 본 약관에서 사용하는 용어의 정의는 아래에서 정하는 것을 제외하고는 관계법령 및 기타 일반적인 상관례에 의합니다.<p>
+
+					<ul>
+						<li>1. 네플라(NEPLA) 서비스 (이하 '서비스'): 전문가회원이 법률전문지식을 텍스트, 영상, 판례 업로드 등 다양한 방식으로 공유하여 일반회원에게 이를 홍보하는 플랫폼 서비스 및 이에 부수한 제반 서비스</li>
+						<li>2. 이용자: 본 약관에 따라 회사가 제공하는 서비스를 이용하는 회원 및 비회원</li>
+						<li>3. 이용계약: 회사가 제공하는 서비스의 이용과 관련하여 회사와 이용자 간에 체결하는 계약</li>
+						<li>4. 회원: 본 약관에 동의함으로써 회사와 이용계약을 체결하고 회원 계정을 등록한 만 14세 이상의 자로서, 회사가 제공하는 정보와 서비스를 지속적으로 이용할 수 있으며 일반회원, 로펌회원, 전문가회원을 포함</li>
+						<li>5. 비회원: 회원으로 가입하지 않고 회사가 제공하는 서비스를 이용하는 자</li>
+						<li>6. 일반회원: 회사의 약관에 동의하고 일반회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 가입한 자</li>
+						<li>7. 로펌회원: 변호사법에 따라 개설된 법률사무소, 법무법인, 법무법인(유한) 또는 법무조합(이하 통틀어 ‘로펌’)으로서 회사의 약관에 동의하고 로펌회원 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 로펌의 명의로 가입한 자</li>
+						<li>8. 전문가회원: 대한민국 변호사, 판사, 검사, 법학교수, 또는 법학박사(이하 통틀어 ‘법률전문가’)로서 회사의 약관에 동의하고 전문가회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 법률전문가 개인의 명의로 가입한 자</li>
+						<li>9. 아이디(ID): 회원의 식별과 회원의 서비스 이용을 위하여 회원이 선정하고 회사가 승인하는 문자 또는 숫자의 조합</li>
+						<li>10. 비밀번호(Password): 회원이 부여받은 아이디와 일치하는 회원임을 확인하고 회원의 권익을 보호하기 위하여 회원이 선정한 문자와 숫자의 조합</li>
+						<li>11. 전자우편(Email): 인터넷을 통한 우편 혹은 전기적 매체를 이용한 우편</li>
+						<li>12. 콘텐츠(Contents): 회사가 제공하는 각종 정보 및 회원이 입력 또는 게시하는 모든 정보(게시물)</li>
+						<li>13. 해지(또는 탈퇴): 회사 또는 회원이 이용계약을 해약하는 것</li>
+					</ul>
+				</div>
+    		</div>
+			<div class="modal-button-area">
+				<div class="btn btn_cancel modal-button-cancel">취소</div>
+				<button class="btn btn_primary modal-button-submit">
+					<span>동의하기</span>
+					<i class="icon icon_white icon_24 icon_arrow_right_sm"></i>
+				</button>
+			</div>
+	    </div>
+
+	    <!-- 마케팅 수집 이용 동의 -->
+	    <div class="modal-content modal-content-sub" id="terms04">
+	    	<div class="modal-body">
+	    		<div class="modal-body-title">
+					<h1>뉴스레터 수신 동의</h1>
+	    		</div>
+			</div>
+			<div class="modal-button-area">
+				<div class="btn btn_cancel modal-button-cancel">취소</div>
+				<button class="btn btn_primary modal-button-submit">
+					<span>동의하기</span>
+					<i class="icon icon_white icon_24 icon_arrow_right_sm"></i>
+				</button>
+			</div>
+	    </div>
+	</div>
+
+	<script type="text/javascript">
+		let checkboxAll = document.querySelector('input[name=allCheck]');
+		let checkbox = document.querySelectorAll('input[name=terms]');
+		let submitBtn = document.querySelector('#submitBtn');
+		let required = false;
+
+		// 필수 유효성 검증
+		function requiredCheck(){
+			let input = document.querySelectorAll('.required');
+			for (var target of input) {
+				required = target.checked;
+				if(!required){
+					break;
+				}    
+			}
+	        submitBtn.disabled = !required;
+		}
+		// 전체동의
+        checkboxAll.addEventListener('change', function(e){
+            checkbox.forEach( function(input){
+	            input.checked = e.target.checked;
+	        });
+        	// 유효성 검증 
+	        requiredCheck();
+        });
+
+        // 개별동의
+		checkbox.forEach( function(input){          
+            input.addEventListener('change', function(e){
+            	// 체크 취소
+	           	if(!e.target.checked){
+		           checkboxAll.checked = false;
+	        	}
+	        	// 유효성 검증 
+	        	requiredCheck();
+	        });
+        });
+
+        function callback(e){
+			// e = open btn event 
+			let parent = e.target.closest('li');
+			let chekcbox = parent.querySelector('input[type=checkbox]');
+			chekcbox.checked = true;
+		}
+		_showModal('#btn01', '#terms01', callback); // 필수 이용약관 동의
+		_showModal('#btn02', '#terms02', callback); // 개인정보 수집·이용 동의
+		_showModal('#btn03', '#terms03', callback); // 마케팅
+		_showModal('#btn04', '#terms04', callback); // 뉴스레터
+	</script>
+</body>
+</html>

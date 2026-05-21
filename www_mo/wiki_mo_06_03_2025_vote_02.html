@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/lib/select2/select2.min.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<form class="vote_form" id="voteForm" novalidate>
+				<h2>공약 한 줄 평 쓰기!</h2>
+				<div class="form_fields" >
+					<div class="field_area">
+						<div class="field_label">
+							<span class="field_label_d">[필수]</span>
+							<span class="field_label_text">기본정보</span>
+							<div class="tooltip" data-tooltip-content="한 줄 평 최초 작성 시 1회만 입력합니다.">
+								<i class="icon icon_tooltip"></i>
+							</div>
+						</div>
+						<div class="category-selector-wrap">
+	    					<div class="category-selected" id="category_01">
+								<span class="placeholder">연령</span>
+							</div>
+							<input type="hidden" name="age">
+	    				</div>
+						<div class="category-selector-wrap">
+	    					<div class="category-selected" id="category_02">
+								<span class="placeholder">성별</span>
+							</div>
+							<input type="hidden" name="sex">
+	    				</div>
+	    				<div class="category-selector-wrap">
+	    					<div class="category-selected" id="category_03">
+								<span class="placeholder">지역</span>
+							</div>
+							<input type="hidden" name="area">
+	    				</div>
+						<div class="field_row">
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="policy">
+								<label class="text14"><span>개인정보 수집 · 이용 동의</label>
+							</div>
+							<div class="view-line" id="policyView">
+								<i class="icon icon_arrow_right"></i>
+							</div>
+						</div>
+					</div>
+					<div class="btn_area">
+						<button type="button" class="btn btn_bd btn_white">
+							<i class="icon icon_arrow_left_g"></i>
+							<span>이전</span>
+						</button>
+						<button type="button" class="btn btn_primary" id="nextBtn">
+							<span>다음</span>
+							<i class="icon icon_arrow_right_w"></i>
+						</button>
+					</div>			
+				</div>
+				<div class="form_fields" hidden>
+					<div class="field_area">
+						<div class="field_label">
+							<p>
+								<span class="field_label_d">[필수]</span>
+								<strong class="field_label_text">디지털경제 공약</strong>
+								<span>&nbsp;한 줄 평을 작성할 <strong>후보자</strong>를 선택해주세요.</span>
+							</p>
+						</div>
+
+						<div class="candidate_check_wrap">
+							<div class="candidate_checkbox">
+								<input type="radio" name="vote">
+								<label>
+									<div class="election_vote_thumb">
+										<img src="STATIC/img/vote/profile_thumb_bg.svg">
+									</div>
+									<div class="election_vote_symbol">
+										<img src="STATIC/img/vote/election_symbol_01.svg" alt="민주당">
+									</div>
+									<div class="election_vote_num">기호 1번</div>
+									<div class="election_vote_name">OOO</div>
+								</label>
+							</div>
+							<div class="candidate_checkbox">
+								<input type="radio" name="vote">
+								<label>
+									<div class="election_vote_thumb">
+										<img src="STATIC/img/vote/profile_thumb_bg.svg">
+									</div>
+									<div class="election_vote_symbol">
+										<img src="STATIC/img/vote/election_symbol_02.svg" alt="국민의힘">
+									</div>
+									<div class="election_vote_num">기호 2번</div>
+									<div class="election_vote_name">OOO</div>
+								</label>
+							</div>
+							<div class="candidate_checkbox">
+								<input type="radio" name="vote">
+								<label>
+									<div class="election_vote_thumb">
+										<img src="STATIC/img/vote/candidate_03.jpg">
+									</div>
+									<div class="election_vote_symbol">
+										<img src="STATIC/img/vote/election_symbol_03.svg" alt="개혁신당">
+									</div>
+									<div class="election_vote_num">기호 3번</div>
+									<div class="election_vote_name">이준석</div>
+								</label>
+							</div>
+							<div class="candidate_checkbox">
+								<input type="radio" name="vote">
+								<label>
+									<div class="election_vote_thumb">
+										<img src="STATIC/img/vote/candidate_04.jpg">
+									</div>
+									<div class="election_vote_symbol">
+										<img src="STATIC/img/vote/election_symbol_04.svg" alt="진보당">
+									</div>
+									<div class="election_vote_num">기호 4번</div>
+									<div class="election_vote_name">김재연</div>
+								</label>
+							</div>
+						</div>
+					</div>
+					<div class="field_area field_count">
+						<div class="field_label">
+							<p>
+								<span class="field_label_d">[필수]</span>
+								<strong class="field_label_text">OOO 후보의 디지털경제 공약에</strong> 관해 한 줄 평을 입력해주세요.
+							</p>
+						</div>
+						<div class="field_textarea">
+							<textarea type="" name="comment" placeholder="내용을 입력해주세요" class="vote_comment" data-maxlength="300" required></textarea>
+						</div>
+						<div class="field_bit">(<span class="current">0</span>/300)</div>
+					</div>
+					<div class="btn_area">
+						<button type="button" class="btn btn_sm btn_white">취소</button>
+						<button type="button" class="btn btn_primary" id="submitBtn">작성 완료</button>
+					</div>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<!-- 동의현황 상세보기 -->
+	<div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="terms_modal">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-terms">
+	    				<h4 class="text_center">개인정보 수집 · 이용 동의</h4>
+						<div class="modal-scroll-container">
+							<div class="modal-scrollable modal-terms-detail">
+								<h3 class="text_center"><제1장 총칙></h1>
+								<div class="tit">제1조(목적)</div>
+								<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임사항, 기타 필요한 사항을 규정함을 목적으로 합니다.</p>
+								<div class="tit">제2조(용어의 정의)</div>
+								<p>본 약관은 주식회사 네플라(이하 ‘회사’)가 제공하는 네플라(NEPLA) 서비스(이하 ‘서비스’)를 이용함에 있어 회사와 회원의 권리, 의무 및 책임본 약관에서 사용하는 용어의 뜻은 다음과 같으며, 본 약관에서 사용하는 용어의 정의는 아래에서 정하는 것을 제외하고는 관계법령 및 기타 일반적인 상관례에 의합니다.<p>
+
+								<ul>
+									<li>1. 네플라(NEPLA) 서비스 (이하 '서비스'): 전문가회원이 법률전문지식을 텍스트, 영상, 판례 업로드 등 다양한 방식으로 공유하여 일반회원에게 이를 홍보하는 플랫폼 서비스 및 이에 부수한 제반 서비스</li>
+									<li>2. 이용자: 본 약관에 따라 회사가 제공하는 서비스를 이용하는 회원 및 비회원</li>
+									<li>3. 이용계약: 회사가 제공하는 서비스의 이용과 관련하여 회사와 이용자 간에 체결하는 계약</li>
+									<li>4. 회원: 본 약관에 동의함으로써 회사와 이용계약을 체결하고 회원 계정을 등록한 만 14세 이상의 자로서, 회사가 제공하는 정보와 서비스를 지속적으로 이용할 수 있으며 일반회원, 로펌회원, 전문가회원을 포함</li>
+									<li>5. 비회원: 회원으로 가입하지 않고 회사가 제공하는 서비스를 이용하는 자</li>
+									<li>6. 일반회원: 회사의 약관에 동의하고 일반회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 가입한 자</li>
+									<li>7. 로펌회원: 변호사법에 따라 개설된 법률사무소, 법무법인, 법무법인(유한) 또는 법무조합(이하 통틀어 ‘로펌’)으로서 회사의 약관에 동의하고 로펌회원 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 로펌의 명의로 가입한 자</li>
+									<li>8. 전문가회원: 대한민국 변호사, 판사, 검사, 법학교수, 또는 법학박사(이하 통틀어 ‘법률전문가’)로서 회사의 약관에 동의하고 전문가회원의 양식에 따라 계정을 등록신청하고 회사에 의하여 확인절차가 완료되어 법률전문가 개인의 명의로 가입한 자</li>
+									<li>9. 아이디(ID): 회원의 식별과 회원의 서비스 이용을 위하여 회원이 선정하고 회사가 승인하는 문자 또는 숫자의 조합</li>
+									<li>10. 비밀번호(Password): 회원이 부여받은 아이디와 일치하는 회원임을 확인하고 회원의 권익을 보호하기 위하여 회원이 선정한 문자와 숫자의 조합</li>
+									<li>11. 전자우편(Email): 인터넷을 통한 우편 혹은 전기적 매체를 이용한 우편</li>
+									<li>12. 콘텐츠(Contents): 회사가 제공하는 각종 정보 및 회원이 입력 또는 게시하는 모든 정보(게시물)</li>
+									<li>13. 해지(또는 탈퇴): 회사 또는 회원이 이용계약을 해약하는 것</li>
+								</ul>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit">동의하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+
+	<!-- alert -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="alert_modal">
+	    	<div class="modal-alert">
+	    		<div class="modal-body">
+	    			<div class="alertMessage">
+						<h4 class="text_center" id="alert_message">연령을 선택해 주세요.</h4>
+						<div class="btn_area">
+							<button class="btn btn_primary cancel">확인</button>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- -->
+
+	<!-- modal -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+		<div class="modal-content" id="category_01_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">연령 선택</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap open" data-selector="category_01">
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+	    							<li class="category-option">
+	    								<span>20대</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>30대</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>40대</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>50대</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>60대</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn btn_bd cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="category_02_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">성별 선택</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap open" data-selector="category_02">
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">    							
+									<li class="category-option">
+	    								<span>남자</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>여자</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn btn_bd cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="category_03_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">지역 선택</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap open" data-selector="category_03">
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">    							
+									<li class="category-option">
+	    								<span>서울특별시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>부산광역시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>인천광역시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>대구광역시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>대전광역시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>광주광역시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>울산광역시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>세종특별자치시</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>경기도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>충청북도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>충청남도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>전라남도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>경상북도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>경상남도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>강원특별자치도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>전북특별자치도</span>
+	    							</li>
+									<li class="category-option">
+	    								<span>제주특별자치도</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn btn_bd cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	</div>
+
+
+	<script type="text/javascript">
+  		let tooltip = document.querySelectorAll('[data-tooltip-content]');
+		for(target of tooltip){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "custom-2",
+				placement: 'bottom',
+		        content: content,
+		        arrow: false,
+		        trigger: 'click',
+		    });
+		}
+
+
+		function optionSelected(e){
+			let target = e.currentTarget.closest('.category-selector-wrap').dataset.selector;
+			let selected = document.querySelector('#'+target);
+			let option = e.currentTarget.innerHTML;
+			siblingsRemove(e.currentTarget, 'selected');
+			selected.innerHTML = option;
+			selected.nextElementSibling.value = option; 
+			modalDialog.close(e.currentTarget);
+		}
+		
+		let categorySelect = document.querySelectorAll('.category-selected');
+		let categoryOption = document.querySelectorAll('.category-option');
+		for(const option of categoryOption){
+			option.addEventListener('click', function(e){
+				e.preventDefault();
+				optionSelected(e);
+			});
+		}
+
+		let categroy_wiki_list = document.querySelectorAll('.categroy-wiki-list li');
+		for(const menu of categroy_wiki_list){
+			menu.addEventListener('click', function(e){
+				siblingsRemove(menu, 'selected');
+			});
+		}
+
+		// 위키 메뉴
+		_showModal('#category_01', '#category_01_modal', null)
+		_showModal('#category_02', '#category_02_modal', null)
+		_showModal('#category_03', '#category_03_modal', null)
+
+		let voteForm = document.querySelector('#voteForm')
+		let nextBtn = voteForm.querySelector('#nextBtn');
+		let submitBtn = voteForm.querySelector('#submitBtn');
+		let voteFormData = new FormData(voteForm);
+		let alertText = document.querySelector('#alert_message');
+
+		nextBtn.addEventListener('click', function(e){
+			let is_valid = true;
+			let key = voteFormData.keys();
+
+			for(const value of key){
+				if(voteForm.querySelector(`[name=${value}]`).value.length <= 0){
+					if(value == 'age'){
+						alertText.innerText = '연령을 선택해 주세요.'
+						is_valid = false;
+						break;
+					} else
+					if(value == 'sex'){
+						alertText.innerText = '성별을 선택해 주세요.'
+						is_valid = false;
+						break;
+					} else
+					if(value == 'area'){
+						alertText.innerText = '지역을 선택해 주세요.'
+						is_valid = false;
+						break;
+					}
+				}
+			}
+
+			if(is_valid && !voteForm.querySelector('[name=policy]').checked){
+				alertText.innerText = '개인정보 수집 및 이용약관에 동의해주세요.'
+				is_valid = false;
+			}
+
+			if(!is_valid){
+				modalDialog.confirm('#alert_modal', function (res) {
+		            
+		        });
+			} else {
+				voteForm.querySelectorAll('.form_fields')[0].hidden = true;
+				voteForm.querySelectorAll('.form_fields')[1].hidden = false;
+			}
+		});
+
+
+		submitBtn.addEventListener('click', function(e){
+			let is_valid = true;
+			for(let checkbox of voteForm.querySelectorAll('[name=vote]')){
+				if(checkbox.checked){
+					is_valid = true;
+					break;
+				} else {
+					alertText.innerText = '후보자를 선택해 주세요.'
+					is_valid = false;
+				}
+			}
+
+
+			if(!is_valid){
+				modalDialog.confirm('#alert_modal', function (res) {
+		            
+		        });
+			} else {
+				// submit
+				
+			}
+		});
+
+		voteForm.querySelector('.vote_comment').addEventListener("input", (e) =>{
+			inputCount(e);
+			// submitBtn.disabled = !vote_valid();
+		});
+
+		function vote_valid(){
+			let is_valid = true;
+			is_valid = voteForm.querySelector('[name=policy]').checked;
+			is_valid = voteForm.querySelector('[name=vote]:checked') ? true:false;
+
+			let keys = voteFormData.keys();
+			for (const name of keys) {
+			    let target = voteForm.querySelector(`[name=${name}]`);
+		    	if(target.value.length == 0){
+		    		is_valid = false;
+		    		break;
+		    	}
+			}
+		    return is_valid;
+		}
+
+		// 개인정보
+		_showModal('#policyView', '#terms_modal', function(){
+			voteForm.querySelector('[name=policy]').checked = true;
+		});
+
+		// 입력 카운트
+	    function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+	</script>
+</body>
+</html>

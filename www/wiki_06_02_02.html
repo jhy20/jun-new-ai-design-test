@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner">
+				<div class="content_tab_wrap">
+					<ul class="content_tab">
+						<li>
+							<a href="">오늘의 전문가</a>
+						</li>
+						<li class="active">
+							<a href="">전체 위키 목록</a>
+						</li>
+					</ul>
+				</div>
+				<div class="wiki_container g_12">
+					<aside class="wiki_aside_wrap">
+						<div class="wiki_aside aisde_scrollable scrollable_h2">
+							<div class="wiki_aside_menu">
+								<ul class="wiki_aside_scroller">
+									<li class="active"><a href="">형사</a></li>
+									<li><a href="">민사</a></li>
+									<li><a href="">IT·정보·방송통신</a></li>
+									<li><a href="">지식재산·문화</a></li>
+									<li><a href="">근로, 직업과 자격</a></li>
+									<li><a href="">기업과 소비자</a></li>
+									<li><a href="">세금</a></li>
+									<li><a href="">농수축산과 동물보호</a></li>
+									<li><a href="">환경과 자원</a></li>
+									<li><a href="">교통과 운송</a></li>
+									<li><a href="">국토와 건설·부동산</a></li>
+									<li><a href="">주거와 임대차</a></li>
+									<li><a href="">가정고 아동·청소년</a></li>
+									<li><a href="">복지와 건강</a></li>
+									<li><a href="">학문과 교육</a></li>
+									<li><a href="">과학과 R&D</a></li>
+									<li><a href="">국가계약과 조달</a></li>
+									<li><a href="">행정과 안전</a></li>
+									<li><a href="">외교와 국적·출입국</a></li>
+									<li><a href="">국가와 민주주의</a></li>
+								</ul>
+							</div>
+						</div>
+					</aside>
+					<div class="wiki_content">
+						<div class="wiki_list_container">
+							<div class="wiki_list_head">
+								<div class="search_field_sm">
+									<input type="search" name="" placeholder="위키를 검색해보세요">
+								</div>
+								<div class="switchbox">
+									<input type="checkbox" name="">
+									<label></label>
+									<span class="switch_label">내가 작성한 위키만 보기</span>
+								</div>
+							</div>
+							<div class="wiki_list_tool">
+								<div class="category-tab-container" id="category_tab">
+									<ul class="swiper-wrapper">
+										<li class="swiper-slide"><div class="category-tab active">형법상 범죄와 가중처벌</div></li>
+										<li class="swiper-slide"><div class="category-tab">재산범죄</div></li>
+										<li class="swiper-slide"><div class="category-tab">성범죄</div></li>
+										<li class="swiper-slide"><div class="category-tab">교통범죄</div></li>
+										<li class="swiper-slide"><div class="category-tab">명예범죄</div></li>
+										<li class="swiper-slide"><div class="category-tab">신체범죄</div></li>
+										<li class="swiper-slide"><div class="category-tab">기타 범죄</div></li>
+										<li class="swiper-slide"><div class="category-tab">형사소송</div></li>
+									</ul>
+								</div>
+							</div>
+							<div class="wiki_list_cont">
+								<ul class="wiki_list">
+									<li>
+										<a href="">
+											<span class="wiki_index">No.</span>
+											<p class="wiki_subject">형법상 범죄와 가중처벌의  작성 가이드</p>
+											<div class="wiki_issue">쟁점 0개</div>
+										</a>
+									</li>
+									<li>
+										<a href="">
+											<span class="wiki_index">No.</span>
+											<p class="wiki_subject">형법상 범죄와 가중처벌의  작성 가이드</p>
+											<div class="wiki_issue">쟁점 0개</div>
+										</a>
+									</li>
+									<li>
+										<a href="">
+											<span class="wiki_index">No.</span>
+											<p class="wiki_subject">전문가회원, 로펌회원이 생성한 소주제 위키페이지명 전문가회원, 로펌회원이 생성한 소주제 전문가회원, 로펌회원이 생성한 소주제 위키페이지명 전문가회원, 로펌회원이 생성 (최대 100글자) 문가회원, 로펌회원이 생성 (최대 100글자) 문가회원, 로펌회원이 생성 (최대 100글자) 문가회원, 로펌회원이 생성 (최대 100글자)</p>
+											<div class="wiki_issue">쟁점 0개</div>
+										</a>
+										<div class="wiki_list_control">
+											<div class="wiki_edit" data-action="#modal01">
+												<i class="icon icon_add2_p"></i>
+												<span>아래에 위키 추가</span>
+											</div>
+										</div>
+									</li>
+									<li>
+										<a href="">
+											<span class="wiki_index">No.</span>
+											<p class="wiki_subject">전문가회원, 로펌회원이 생성한 소주제 위키페이지명 전문가회원, 로펌회원이 생성한 소주제 전문가회원, 로펌회원이 생성한 소주제 위키페이지명 전문가회원, 로펌회원이 생성 (최대 100글자) 문가회원, 로펌회원이 생성 (최대 100글자) 문가회원, 로펌회원이 생성 (최대 100글자) 문가회원, 로펌회원이 생성 (최대 100글자)</p>
+											<div class="wiki_issue">쟁점 0개</div>
+										</a>
+										<div class="wiki_list_control">
+											<div class="wiki_edit" data-action="#modal02">
+												<i class="icon icon_add2_p"></i>
+												<span>아래에 위키 추가</span>
+											</div>
+										</div>
+									</li>
+								</ul>		
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- 위키 추가 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal01">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_wiki_add">
+						<h2 class="text_center">위키페이지 추가</h2>
+						<div class="modal_wiki_form">
+							<div class="field_area field_count">
+								<div class="field_input">
+									<textarea type="" name="subject1" placeholder="위키페이지명을 입력해주세요." class="countInp" data-maxlength="150" rows="1" data-action-btn="#modalBtn01" required></textarea>
+								</div>
+								<div class="field_row">
+									<div class="invalid_feedback"><!-- * 이미 사용 중인 이름입니다. --></div>
+									<div class="field_bit">(<span class="current">0</span>/150)</div>
+								</div>
+							</div>
+							<ul class="wiki_add_guide">
+								<li><p>위키페이지에는 자동으로 순번이 생성됩니다. ex. 1, 2, 3..</p></li>
+								<li><p>위키페이지 <span class="red">순번</span>은 수정할 수 없습니다. 위치를 신중히 고르세요.</p></li>
+								<li><p>위키페이지 <span class="red">이름</span>은 <span class="red">생성자가 수정</span>할 수 있습니다.</p></li>
+								<li><p>위키페이지 <span class="red">내용</span>은 전문가회원, 로펌회원이 <span class="red">함께 작성</span>할 수 있습니다.</p></li>
+							</ul>
+							<div class="wiki_add_cpation">※ 관리자는 원활한 서비스를 위해 모든 위키 수정 권한을 가집니다.</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit" id="modalBtn01" disabled>추가하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 위키 추가 // -->
+
+	<!-- 세목 추가 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal02">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_wiki_add">
+						<h2 class="text_center">세목 추가</h2>
+						<div class="modal_wiki_form">
+							<div class="field_area field_count">
+								<div class="field_input">
+									<textarea type="" name="subject2" placeholder="세목을 입력해주세요." class="countInp" data-maxlength="150" rows="1" data-action-btn="#modalBtn02" required></textarea>
+								</div>
+								<div class="field_row">
+									<div class="invalid_feedback"><!-- * 이미 사용 중인 이름입니다. --></div>
+									<div class="field_bit">(<span class="current">0</span>/150)</div>
+								</div>
+							</div>
+							<ul class="wiki_add_guide">
+								<li>세목에는 자동으로 순번이 생성됩니다. ex. 1.1.1.1, 1.1.1.2..</li>
+								<li>세목 <span class="red">순번</span>은 수정할 수 없습니다. 위치를 신중히 고르세요.</li>
+								<li>세목 <span class="red">이름</span>은 <span class="red">생성자가 수정</span>할 수 있습니다.</li>
+								<li>세목 <span class="red">내용</span>은 전문가회원, 로펌회원이 <span class="red">함께 작성</span>할 수 있습니다.</li>
+							</ul>
+							<div class="wiki_add_cpation">※ 관리자는 원활한 서비스를 위해 모든 위키 수정 권한을 가집니다.</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit" id="modalBtn02" disabled>추가하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 세목 추가 // -->
+
+
+	<script type="text/javascript">
+		let fields = document.querySelectorAll("[required]");
+		function requiredCheck(e){
+			let input = e.target;
+			let btn = document.querySelector(input.dataset.actionBtn);
+
+			if(input.name == 'subject1'){
+				// 위키입력
+				btn.disabled = e.target.value.length == 0;
+			} else if(input.name == 'subject2'){
+				// 세목입력
+				join_subject(input, btn);
+			}
+		}
+		fields.forEach((input, index) => {		
+			input.addEventListener("input", requiredCheck);
+		});
+
+		function join_subject(input, btn){
+			// result = 세목 data
+			let result = 'test';
+			if(result == input.value){
+				btn.disabled = !setAlertMsg(input.name, "* 이미 사용 중인 이름입니다.");
+			} else {
+				btn.disabled = !setAlertMsg(input.name, "");
+			}
+		}
+
+		function callback(e){ // 위키페이지 추가
+			// e = open btn event 
+			// submit action
+		}
+
+		function callback2(e){ // 세목 추가
+			// e = open btn event 
+			// submit action
+		}
+		_showModal('[data-action="#modal01"]', '#modal01', callback); // 위키페이지 추가
+		_showModal('[data-action="#modal02"]', '#modal02', callback2); // 세목 추가
+
+
+		// input counter
+		let field = document.querySelectorAll(".countInp");
+
+		// 생성 입력 이벤트
+		for(let input of field){
+			if(input.tagName == 'INPUT'){
+				// 위키 생성 제목
+				input.addEventListener("input", inputCount);
+			} else if(input.tagName == 'TEXTAREA'){
+				// 세목 생성 제목
+				input.addEventListener("input", function(e){
+					inputAutoRow(e);
+					inputCount(e);
+				});
+			}
+		}
+		// 입력 카운트
+	    function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+	    // 입력 높이 변경
+	    function inputAutoRow(e){
+	    	e.target.style.height = 'auto'; //height 초기화
+    		e.target.style.height = e.target.scrollHeight + 'px';
+	    }
+
+	</script>
+	<script type="text/javascript">
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+</body>
+</html>

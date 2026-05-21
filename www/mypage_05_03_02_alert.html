@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/fileReader.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				<div class="content_location_wrap">
+					<div class="content_location_current">
+						<div class="hisback">
+							<i class="icon icon_anchor_left_g"></i>
+						</div>
+						<h3>최주선 변호사의 nest</h3>
+					</div>
+				</div>
+				<div class="wiki_container g_12">
+					<aside class="wiki_aside_wrap">
+						<div class="mypage_aside offset3">
+							<div class="aside_tool">
+								<h3 class="wiki_aside_title">내 정보 관리</h3>
+							</div>
+							<ul class="aside_menu">
+								<li class="active"><a href="">회원정보 수정</a></li>
+								<li><a href="">비밀번호 변경</a></li>
+								<li><a href="">동의 현황</a></li>
+							</ul>
+						</div>
+					</aside>
+					<div class="wiki_content">
+						<form class="mypage_wrap" novalidate onsubmit="return validCheck(this)" id="form">
+							<h1 class="text_center">로펌 정보 변경</h1>
+							<div class="form_fields">
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">사업자등록번호</span>
+									</div>
+									<div class="field_input disabled">
+										<input type="" name="" placeholder="사업자등록번호를 입력해주세요" required value="1234567890">
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">로펌명</span>
+									</div>
+									<div class="field_input">
+										<input type="" name="" placeholder="로펌명을 입력해주세요" required>
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">대표자</span>
+									</div>
+									<div class="field_input">
+										<input type="" name="" placeholder="대표자 이름을 입력해주세요" required>
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">로펌 인증서류 첨부</span>
+									</div>
+									<div class="file_upload_text">
+										<div class="btn btn_bd btn_rd btn_primary" id="fileBtn">
+											<i class="icon icon_add_p"></i>
+											<span>파일 선택</span>
+										</div>
+										<div class="field_input" id="upload01">
+											<input type="file" name="file" placeholder="사업자등록증등 인증서류 업로드" id="uploader" accept="image/jpeg,image/png" multiple hidden>
+											<label class="fileOutput" for="upload01"></label>
+											<div class="field_tooltip">
+												용량 5MB 이하의<br>
+												jpg, png, pdf 파일만 가능합니다.
+											</div>
+										</div>
+										<div class="invalid_feedback"></div>
+									</div>
+									<div class="field_tooltip">
+										사업자등록증 등<br>
+										* 용량 5MB 이하의 jpg, png, pdf 파일만 가능합니다.
+									</div>
+									<script type="text/javascript">
+					    				document.addEventListener('DOMContentLoaded', function(){
+										    let fileText = new fileReaderJS('#upload01',{
+										    	button : '#fileBtn',
+												type: 'text',
+												placeholder: false,
+												max: 5,
+										    });
+										});
+					    			</script>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">로펌 사이트 URL</span>
+									</div>
+									<div class="field_input">
+										<input type="" name="" placeholder="URL 주소를 입력해 주세요" required>
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+							</div>
+							<div class="btn_area">
+								<a href="" class="btn btn_sm">취소</a>
+								<button class="btn btn_primary" type="submit" disabled><span>변경 신청하기</span></button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- 수정완료 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal01">
+	    	<div class="modal-alert">
+	    		<div class="modal-body">
+					<h3 class="text_center">로펌 정보 변경 신청이 접수되었습니다.</h3>
+					<div class="btn_area">
+						<button class="btn btn_primary submit">확인</button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- -->
+	<script type="text/javascript">
+		modalDialog.confirm('#modal01', function (res) {
+            if (res) {
+                // 확인
+            }
+        });
+        
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+</body>
+</html>

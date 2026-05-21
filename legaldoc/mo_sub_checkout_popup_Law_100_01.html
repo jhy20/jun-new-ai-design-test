@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>결제하기</title>
+</head>
+<body class="mo_page">
+	<div class="mo_vh_container">
+		<div class="mo_checkout">
+			<div class="mo_checkout_title">
+				<h1>
+					리걸독스 와이즈를 <br>
+					이용하려면 결제수단을<br>
+					등록해주세요
+				</h1>
+			</div>
+			<div class="mo_checkout_price">
+				<div class="mo_checkout_row">
+					<p class="mo_checkout_tit">인당 월 34,900원</p>
+					<span>월 기준 (부가세 포함)</span>
+				</div>
+				<div class="mo_checkout_row">
+					<p>월 <span>49,900</span>원</p>
+					<span>30%</span>
+				</div>
+				<p>
+					출시기념 프로모션 가격입니다 뒤에, 프로모션 가격은 일정 기간 적용 후 정가로 전환되며, 전환 시 별도로 사전 동의를 요청드립니다. 프로모션 가격의 적용기간은  여기를 참조해 주세요.
+				</p>
+				<a href="javascript:void(0)" class="btn" onclick="promoteModal()">
+					<span>프로모션 가격 적용기간 자세히 알아보기</span>
+				</a>
+			</div>
+			<ul class="mo_plan_check_list">
+				<li><p>서면 내 증거 즉시 검색 및 1초 삽입</p></li>
+				<li><p>클릭 1번으로 서면 내 모든 증거번호 자동 생성</p></li>
+				<li><p>클릭 1번으로 엉킨 증거번호 1초 만에 자동 재정렬</p></li>
+				<li><p>AI로 최적 증거 자동 매칭 및 연결</p></li>
+				<li><p>클릭 1번으로 증거목록 1초 만에 자동 생성/관리</p></li>
+				<li><p>흩어진 증거들 자료풀로 체계적 관리 및 서면 연동</p></li>
+				<li><p>변호사에게 익숙한 에디터 환경(한글 웹 SaaS) 제공</p></li>
+				<li><p>한컴 라이선스 적용, 한글 프로그램 별도 구매 불필요</p></li>
+				<li><p>100GB 저장 공간 제공으로 대량 문서를 걱정 없이 <br>처리하며 실질적인 사건 수행 가능</p></li>
+				<li><p>OCR로 이미지, PDF, 카톡 캡쳐도 모두 읽어 증거 추천</p></li>
+				<li><p>기관회원 최초 결제 시 1개월 비용으로 2개월 사용 가능</p></li>
+			</ul>
+			<div class="mo_guide_box">
+				<p>결제 중 궁금한 점은 아래로 문의해 주세요.</p>
+				<ul>
+					<li><p>운영 담당자: 010 - 2231 - 2551</p></li>
+					<li><p>고객센터: <a href="">고객센터 바로가기</a></p></li>
+				</ul>
+			</div>
+		</div>
+		<div class="mo_checkout_btn_area">
+			<button type="button" class="btn btn_cancel" onclick="paymentCancelModal();">
+				<span>결제안함</span>
+			</button>
+			<button type="button" class="btn btn_primary">
+				<span>지금 바로 시작하기</span>
+				<i class="icon icon_white icon_arrow_right_sm"></i>
+				<div class="btn_bubble">
+					<span>출시 특가 월 34,900</span>
+				</div>
+			</button>
+		</div>
+	</div>
+
+	<!-- 모달-->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 결제 -->
+		<div class="modal-content" id="promoteModal">
+			<div class="modal-header">
+				<h1>Q. 프로모션 할인가(월 34,900원)는 계속 유지되나요?</h5>
+			</div>
+			<div class="modal-body">
+				<div class="promote_detail">
+					<pre>
+						A. 출시 기념 프로모션 할인가는 한시적으로 운영되며 할인가 적용 기간은 결제 수단 등록 시점에 따라 달라집니다. 결론부터 말씀드리면, 일찍 등록하실수록, 특히 LES 2025 현장에서 등록하시는 것이 가장 유리합니다.
+
+						[최대 혜택] LES 2025 현장 등록 시 (25년 12월 3~5일): 2027년 1월까지 월 34,900원의 할인가가 보장됩니다.
+
+						[출시 기념] 2026년 3월 31일까지 등록 시: 2026년 12월까지 월 34,900원의 할인가가 적용됩니다.
+
+						[프로모션 종료] 2026년 4월 1일부터 등록 시: 정가인 월 49,900원으로 결제됩니다.
+
+						또한, 프로모션 기간 내에 할인가로 구독하시더라도 중간에 해지 후 다시 등록하시는 경우에는 정가(49,900원)가 적용되니 유의하시기 바랍니다. (참고로 리걸독스 와이즈의 기본 기능은 2026년도에도 변호사님들의 의견을 받아 지속적으로 추가될 예정입니다.)
+					</pre>
+				</div>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+					<i class="icon icon_white icon_arrow_right_sm"></i>
+				</button>
+			</div>
+		</div>
+
+		<!-- 결제 취소 확인 -->
+		<div class="modal-content" id="paymentCancelModal">
+			<div class="modal-header">
+				<h1>결제를 원하지 않으시겠습니까?</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>결제를 진행하지 않으시겠습니까?<br>  나중에 언제든 결제하실 수 있습니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>취소</span>
+				</button>
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>이동</span>
+				</button>
+			</div>
+		</div>
+
+		<!-- 결제 취소 완료 -->
+		<div class="modal-content" id="cancelConfirmModal">
+			<div class="modal-header">
+				<h1>결제 미진행</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>결제 미진행 되었습니다. <br>랜딩페이지로 이동합니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>이동</span>
+					<i class="icon icon_white icon_arrow_right_sm"></i>
+				</button>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// 결제하기
+		const promoteModal = () => {
+			modal.confirm('#promoteModal', function(result) { // confirm callback 
+		            if (result) {
+		                
+		            }
+		        }
+		    );
+		}
+
+		// 결제 취소 확인
+		const paymentCancelModal = () => {
+			modal.confirm('#paymentCancelModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                cancelConfirmModal();
+		            }
+		        }
+		    );
+		}
+
+		// 결제 취소 완료
+		const cancelConfirmModal = () => {
+			modal.confirm('#cancelConfirmModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                
+		            }
+		        }
+		    );
+		}
+	</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>사건명 검색결과</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<div class="header_search">
+						<input type="search" name="" placeholder="사건, 서면, 자료의 제목 또는 메모 내용을 검색하세요." id="keyWordField">
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 통합검색결과 -->
+			<div class="result_area">
+				<div class="vw_inner colnum_inner">
+					<!-- 사건명 -->
+					<div class="content_header">
+						<h5 class="content_header_tit">사건명 검색결과</h5>
+					</div>
+					<ul class="result_list">
+						<li>
+							<div class="result_list_item" tabindex="0">
+								<i class="icon iso_folder"></i>
+								<div class="result_list_pre">
+									<h5>개보위_공개된 개인정보 자문</h5>
+								</div>
+							</div>
+						</li>
+					</ul>
+					<!-- 사건명 // -->
+
+					<!-- 서면제목 · 서면메모 -->
+					<div class="content_header">
+						<h5 class="content_header_tit">서면제목 · 서면메모 검색결과</h5>
+					</div>
+					<ul class="result_list">
+						<li>
+							<div class="result_list_item" tabindex="0">
+								<i class="icon iso_doc"></i>
+								<div class="result_list_pre">
+									<h5>서울행정법원 2023구합54253 개보위 메타 본사건 > 서면명 준비서면(공개된 개인정보)_2023구합54253_개보위_250710_최주선</h5>
+								</div>
+							</div>
+						</li>
+						<li>
+							<div class="result_list_item" tabindex="0">
+								<i class="icon iso_memo"></i>
+								<div class="result_list_pre">
+									<h5>준비서면(공개된 개인정보)_2023구합54253_개보위_250710_최주선</h5>
+									<p class="els2">공개된 개인정보에 대한 최초의 대법원 판결. 김앤장이 페북의 미동의를 정당화하는 용도로 사용 중. 개보법 제정 전부터 후까지 걸쳐서 일어난 사건을, 개보법 제정 후에 다룬 사건. 개보법 취지에 따른 해석과 이익형량 원칙에 따른 해석을 함께 담고 있음. 그러나 김앤장은 전자만 주장하고 후자는 일부러 언급하지 않고 있음. (증거메모는 증거표제와 달리 내용 미리보기 노출. 2줄까지만 노출 후 말줄임표)</p>
+								</div>
+							</div>
+						</li>
+					</ul>
+					<!-- 서면제목 · 서면메모 // -->
+
+					<!-- 자료명 · 자료메모 -->
+					<div class="content_header">
+						<h5 class="content_header_tit">자료명 · 자료메모 검색결과</h5>
+					</div>
+					<ul class="result_list">
+						<li>
+							<div class="result_list_item" tabindex="0">
+								<i class="icon iso_pdf"></i>
+								<div class="result_list_pre">
+									<h5>개보위_공개된 개인정보 자문</h5>
+								</div>
+							</div>
+						</li>
+						<li>
+							<div class="result_list_item" tabindex="0">
+								<i class="icon iso_memo"></i>
+								<div class="result_list_pre">
+									<h5>서울행정법원 2023구합54253 개보위 메타 본사건 >로앤비 판결문</h5>
+									<p class="els2">공개된 개인정보에 대한 최초의 대법원 판결. 김앤장이 페북의 미동의를 정당화하는 용도로 사용 중. 개보법 제정 전부터 후까지 걸쳐서 일어난 사건을, 개보법 제정 후에 다룬 사건. 개보법 취지에 따른 해석과 이익형량 원칙에 따른 해석을 함께 담고 있음. 그러나 김앤장은 전자만 주장하고 후자는 일부러 언급하지 않고 있음. (증거메모는 증거표제와 달리 내용 미리보기 노출. 2줄까지만 노출 후 말줄임표)</p>
+								</div>
+							</div>
+						</li>
+					</ul>
+					<!-- 자료명 · 자료메모 // -->
+				</div>
+			</div>
+			<!-- 통합검색결과 // -->
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// 검색 하이라이트 
+		const instance = new Mark(document.querySelectorAll(".result_list *"));
+		const keyWordField = document.querySelector('#keyWordField');
+
+		// 검색어입력 
+		keyWordField.addEventListener('input', function(e) {
+            let keyword = e.target.value;
+
+            instance.unmark(); // 하이라이트 제거 
+            instance.mark(keyword); // 하이라이트 추가
+        });
+	</script>
+</body>
+</html>

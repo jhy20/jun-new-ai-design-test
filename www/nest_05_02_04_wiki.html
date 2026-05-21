@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_beta.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-head">
+			<div class="vw-inner">
+				<div class="content_writer">
+					<div class="content_writer_profile">
+						<div class="profile_thumb">
+							<img src="STATIC/img/profile/dump.png">
+						</div>
+						<div class="profile_meta">
+							<div class="profile_name">양진영 변호사</div>
+							<div class="profile_title">
+								<p>항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+							</div>
+						</div>
+					</div>
+					<div class="btn_area">
+						<div role="button" class="wiki_copy_btn">
+							<span>링크 복사</span>
+							<i class="icon icon_copy_b"></i>
+						</div>
+						<a href="" class="btn btn_bd btn_primary">
+							<span class="medium">내 정보 관리</span>
+							<i class="icon icon_gear_p"></i>
+						</a>
+					</div>
+				</div>
+
+				<ul class="tab_navigation">
+					<li>
+						<a href="">작성한 위키글 <span class="badge_new"></span></a>
+					</li>
+					<li>
+						<a href="">작성한 자유글 <span class="badge_new"></span></a>
+					</li>
+					<li>
+						<a href="">오늘의 기록 <span class="badge_new"></span></a>
+					</li>
+					<li class="active">
+						<a href="">좋아하는 글 <span class="badge_new"></span></a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				
+				<div class="nest_container g_12">
+					<!-- // aside -->
+					<aside class="nest_aside_wrap">
+						<div class="nest_aside_content">
+							<div class="aside_head">
+								<h4 class="title_medium">소개</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body aside_scroller">
+								<div class="aside_comment"><pre>지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다.</pre> 
+								</div>
+							</div>
+						</div>
+						<div class="nest_aside_content aside_minimum">
+							<div class="aside_head">
+								<h4 class="title_medium">저와 만날 수 있는 곳</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body">
+								<ul class="contact_list aside_scroller">
+									<li>
+										<a href="" target="_blank" class="contact_link disabled">
+											<i class="icon icon_link"></i>
+											<span class="els">www.minwho.kr</span>
+										</a>
+									</li>
+									<li>
+										<a href="tel:02-555-3282" class="contact_link">
+											<i class="icon icon_phone"></i>
+											<span class="els">02-555-3282</span>
+										</a>
+									</li>
+									<li>
+										<a href="mailto:﻿" class="contact_link">
+											<i class="icon icon_email"></i>
+											<span class="els">himinwhonepla2021020209000@gail.com</span>
+										</a>
+									</li>
+									<li>
+										<a href="mailto:﻿" class="contact_link">
+											<i class="icon icon_email"></i>
+											<span class="els">himinwhonepla2021020209000@gail.com</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</aside>
+					<!-- aside // -->
+
+					<div class="nest_content">
+						<!-- // head -->
+						<div class="nest_content_head">
+							<div class="title_medium">좋아하는 글</div>
+							<div class="title_small primary">총 0개</div>
+						</div>
+						<!-- head // -->
+						<div class="nest_detail_content gradient_border">
+							<!-- // tab -->
+							<div class="nset-tab-container" id="category_tab">
+								<ul class="swiper-wrapper">
+									<li class="swiper-slide">
+										<div class="category_tab thema_1h active">
+											<spam>위키글</spam>
+											<span class="medium">000개</span>
+										</div>
+									</li>
+									<li class="swiper-slide">
+										<div class="category_tab thema_1h">
+											<span>자유글</span>
+											<span class="medium">00개</span>
+										</div>
+									</li>
+								</ul>
+							</div>
+							<hr class="nest_line">
+							<!-- tab // -->
+
+							<ul class="nest_list">
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_1c">1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">쟁점 8개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다.
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_1c">형법</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_2c">2.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_2c">형법</li>
+											<li class="thema_2c">형법총칙</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_1c">1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">쟁점 8개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다.
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_1c">형법</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_2c">2.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_2c">형법</li>
+											<li class="thema_2c">형법총칙</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_3c">3.1.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_3c">개인정보</li>
+											<li class="thema_3c">위치정보</li>
+											<li class="thema_3c">신용정보</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_3c">3.1.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_3c">개인정보</li>
+											<li class="thema_3c">위치정보</li>
+											<li class="thema_3c">신용정보</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_3c">3.1.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_3c">개인정보</li>
+											<li class="thema_3c">위치정보</li>
+											<li class="thema_3c">신용정보</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_3c">3.1.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_3c">개인정보</li>
+											<li class="thema_3c">위치정보</li>
+											<li class="thema_3c">신용정보</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_3c">3.1.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_3c">개인정보</li>
+											<li class="thema_3c">위치정보</li>
+											<li class="thema_3c">신용정보</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+								<li>
+									<div class="nest_list_head">
+										<div class="nest_list_title">
+											<span class="thema_3c">3.1.1.</span>
+											<p class="els">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+											<span class="text_xsmall medium gray">소쟁점 19개</span>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select wiki_menu">
+												<!-- 선택됨 -->
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<!-- 선택됨 -->
+												<!-- 목록 -->
+												<ul class="drop_select_list">
+													<li class="option" data-option="delete">목록에서 삭제</li>
+													<li class="option" data-option="copy">링크 복사하기</li>
+												</ul>
+												<!-- 목록 // -->
+											</div>
+										</div>
+									</div>
+									<div class="nset_list_body">
+										<div class="els2 text_small">
+											자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+										</div>
+									</div>
+									<div class="nest_lsit_metadata">
+										<ul class="nest_list_tag">
+											<li class="thema_3c">개인정보</li>
+											<li class="thema_3c">위치정보</li>
+											<li class="thema_3c">신용정보</li>
+										</ul>
+										<span class="gray">5분 전</span>
+										<span class="gray">좋아요 6</span>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="wiki_footer">
+							<footer id="footer">
+								<div class="footer-inner vw-inner">
+									<div class="ft-company">
+										<div class="ft-company-tit">
+											<div class="ft-logo">
+												<img src="STATIC/img/logo/logo_gray.png">
+											</div>
+											<div class="ft-copyright">
+												COPYRIGHT© NEPLA CORP.<br>
+												ALL RIGHTS RESERVED.
+											</div>
+										</div>
+										<ul class="ft-company-gnb">
+											<li><a href="">서비스 이용약관</a></li>
+											<li><a href="">개인정보 처리방침</a></li>
+										</ul>
+									</div>
+									<div class="ft-company-info">
+										네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+										통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+										주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+										대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+									</div>
+									<ul class="ft-social-list">
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+									</ul>
+								</div>
+							</footer>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="floating_wrap">
+			<div class="vw-inner">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="맨위로" id="pageTop">
+							<img src="STATIC/img/icon/common/icon-page-top.svg" alt="맨위로">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn btn_primary" title="자유글 작성">
+							<img src="STATIC/img/icon/common/icon-floating-04.svg" alt="자유글 작성">
+							<div class="hover_text"><span>자유글<br>작성</span></div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+
+		// 탭 클릭 활성화 이벤트
+		let $categoryTab = $('.category_tab');
+		$categoryTab.on('click', function(e){
+			$this = $(this);
+
+			$categoryTab.removeClass('active');
+			$this.addClass('active');
+		})
+
+		// floating
+		function scrollAni(offset) {
+			window.scrollTo({
+				top: offset,
+				left: 0,
+				behavior: 'smooth',
+			});
+		}
+		let pageTop = document.querySelector('#pageTop'); // 맨위
+		pageTop.addEventListener('click', function(e) {
+			pageIndex = 0;
+            scrollAni(0);              
+        });
+
+
+		//  etc
+		let wikiEtc = document.querySelectorAll('.wiki_menu');
+		for(let menu of wikiEtc){
+	        menu.addEventListener('click', function(e) {
+	        	e.preventDefault();
+	            if(e.target.closest('.option')){
+	            	let option = e.target.dataset.option;
+	                console.log(option)
+	            }
+	            menu.classList.toggle('on');
+	        })
+		}
+        // 메뉴 닫기
+        function offSelect(e){
+        	let dropSelectMenu = document.querySelectorAll('.drop_select');
+        	for(const select of dropSelectMenu) {
+	            if(!e.target.closest('.drop_select') || !select.contains(e.target)){
+	                select.classList.remove('on');
+	            }
+			}
+        }
+
+        // 각 요소 제외 클릭시 닫기
+        window.addEventListener('click', function(e) {
+        	offSelect(e);
+            //...
+        });
+	</script>
+</body>
+</html>

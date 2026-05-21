@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="content_search_wrap">
+				<div class="search_field">
+					<input type="search" name="" id="keyWordField">
+					<div class="field-item">
+						<button title="검색" class="search_field_btn"></button>
+					</div>
+				</div>
+			</div>
+			<div class="content_filter_tab">
+				<li class="active" data-content-type="all">
+					<span>전체</span>
+					<span>0</span>
+				</li>
+				<li data-content-type="위키">
+					<span>위키</span>
+					<span>0</span>
+				</li>
+				<li data-content-type="판례">
+					<span>판례</span>
+					<span>0</span>
+				</li>
+				<li data-content-type="법령">
+					<span>법령</span>
+					<span>0</span>
+				</li>
+			</div>
+			<div class="wiki_search_wrap">
+				<!-- 위키 -->
+				<div class="wiki_search_result" data-content-type="위키">
+					<div class="search_result_head">
+						<h4>위키</h4>
+						<span class="gray5">0</span>
+					</div>
+					<div class="search_result_content">
+						<div class="wiki_search_empty">
+							<div class="search_empty">
+								<div class="search_empty_alert">
+									<span class="keyword">‘ㄱㄴㄷ’</span> 검색어와 일치하는 내용이 없습니다.
+								</div>
+								<div class="search_guide">
+									<p>[검색 가이드]</p>
+									<ul>
+										<li>검색어의 철자가 올바른지 확인해주세요.</li>
+										<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+										<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- 판례  -->
+				<div class="wiki_search_result" data-content-type="판례">
+					<div class="search_result_head">
+						<h4>판례</h4>
+						<span class="gray5">0</span>
+					</div>
+					<div class="search_result_content">
+						<div class="wiki_search_empty">
+							<div class="search_empty">
+								<div class="search_empty_alert">
+									<span class="keyword">‘ㄱㄴㄷ’</span> 검색어와 일치하는 내용이 없습니다.
+								</div>
+								<div class="search_guide">
+									<p>[검색 가이드]</p>
+									<ul>
+										<li>검색어의 철자가 올바른지 확인해주세요.</li>
+										<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+										<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- 법령 -->
+				<div class="wiki_search_result" data-content-type="법령">
+					<div class="search_result_head">
+						<h4>법령</h4>
+						<span class="gray5">0</span>
+					</div>
+					<div class="search_result_content">
+						<div class="wiki_search_empty">
+							<div class="search_empty">
+								<div class="search_empty_alert">
+									<span class="keyword">‘ㄱㄴㄷ’</span> 검색어와 일치하는 내용이 없습니다.
+								</div>
+								<div class="search_guide">
+									<p>[검색 가이드]</p>
+									<ul>
+										<li>검색어의 철자가 올바른지 확인해주세요.</li>
+										<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+										<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">
+		let filter_Tab = document.querySelectorAll('.content_filter_tab li');
+		let result = document.querySelectorAll('.wiki_search_result');
+		filter_Tab.forEach( (el, index) => {
+			el.addEventListener('click', function(e){
+				for (const tab of filter_Tab) {
+		        	tab.classList.remove('active');
+		        }
+				el.classList.add('active');
+
+				let type = el.dataset.contentType;
+				if(type == 'all'){
+					for (const target of result) {
+			        	target.hidden = false;
+			        }
+				} else {
+					for (const target of result) {
+			        	target.hidden = true;
+			        }
+					let target = document.querySelector(`.wiki_search_result[data-content-type="${type}"]`);
+					target.hidden = false;
+				}
+			});
+		})
+
+		// 검색 하이라이트 
+		const instance = new Mark(document.querySelectorAll(".wiki_search_list *"));
+		const keyWordField = document.querySelector('#keyWordField');
+
+		function higtlight_keyword(keyword){
+            instance.unmark(); // 하이라이트 제거 
+            instance.mark(keyword); // 하이라이트 추가
+		}
+
+		// 검색어입력 
+		keyWordField.addEventListener('input', function(e) {
+            higtlight_keyword(e.target.value);
+        });
+	</script>
+	<!-- select js -->
+</body>
+</html>

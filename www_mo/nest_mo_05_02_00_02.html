@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<!-- <a href="" class="btn btn_primary">로그인</a> -->
+						<button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<form class="nest_commnet_edit">
+				<div class="nest_edit_head">
+					<h3>저와 만날 수 있는 곳</h3>
+					<p>상대방에게 공개할 정보를 입력해주세요.</p>
+					<p>링크 추가 후 작성 완료 버튼을 선택해야 저장됩니다.</p>
+				</div>
+				<div class="nest_edit_body">
+					<ul class="nset_social_list">
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_link"></i>
+								<span>웹사이트</span>
+							</div>
+							<div class="nset_social_link">
+								<a href="">https://naver.me/GWe7Z8tM</a>
+								<button type="button" value="website">
+									<i class="icon icon_arrow_right"></i>
+								</button>
+							</div>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_ping"></i>
+								<span>사무실 주소</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="office">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_phone"></i>
+								<span>유선전화</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="phone">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_cellphone"></i>
+								<span>휴대전화</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="cellphone">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_fax"></i>
+								<span>팩스</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="fax">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_blog"></i>
+								<span>네이버 블로그</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="blog">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_kakao"></i>
+								<span>카카오톡</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="kakaotalk">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_linkdein"></i>
+								<span>링크드인</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="linkdein">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_facebook"></i>
+								<span>페이스북</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="facebook">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_twitter"></i>
+								<span>트위터 X</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="twitter">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+						<li>
+							<div class="nset_social_name">
+								<i class="icon icon_instagram"></i>
+								<span>인스타그램</span>
+							</div>
+							<button type="button" class="btn btn_bd btn_primary add_link" value="instagram">
+								<i class="icon icon_plus"></i>
+								<span>링크 추가</span>
+							</button>
+						</li>
+					</ul>
+				</div>
+				<div class="btn_area">
+					<a href="" class="btn btn_bd">
+						<i class="icon icon_arrow_left_g"></i>
+						<span>이전</span>
+					</a>
+					<button type="submit" class="btn btn_primary" disabled>작성 완료</button>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<!-- 등록-->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal-add">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_social">
+						<h4 class="text_center">웹사이트 링크 추가</h4>
+						<div>
+							<div class="field_input" hidden data-fieldName="website">
+								<input type="" name="" placeholder="사이트 URL 입력 ex. https://www.nepla.net">
+							</div>
+							<div class="field_group" hidden data-fieldName="office">
+								<div class="field_input">
+									<input type="" name="" placeholder="주소 입력 ex. 서울시 강남구 테헤란로151, 5층">
+								</div>
+								<div class="field_input">
+									<input type="" name="" placeholder="지도 URL 입력  ex. https://naver.me/GWe7Z8tM">
+								</div>
+							</div>
+							<div class="field_input" hidden data-fieldName="phone">
+								<input type="" name="" placeholder="02-555-3282">
+							</div>
+							<div class="field_input" hidden data-fieldName="cellphone">
+								<input type="" name="" placeholder="010-1234-5678">
+							</div>
+							<div class="field_input" hidden data-fieldName="fax">
+								<input type="" name="" placeholder="02-555-3282">
+							</div>
+							<div class="field_input" hidden data-fieldName="blog">
+								<input type="" name="" placeholder="https://blog.naver.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="kakaotalk">
+								<input type="" name="" placeholder="https://pf.kakao.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="linkdein">
+								<input type="" name="" placeholder="https://www.linkedin.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="facebook">
+								<input type="" name="" placeholder="https://www.facebook.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="twitter">
+								<input type="" name="" placeholder="https://x.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="instagram">
+								<input type="" name="" placeholder="https://www.instagram.com/">
+							</div>
+						</div>
+	    				<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit" disabled>추가하기</button>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 등록 // -->
+
+	<!-- 수정-->
+	<div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal-modify">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_social">
+						<h4 class="text_center">웹사이트 링크 수정</h4>
+	    				<div>
+							<div class="field_input" hidden data-fieldName="website">
+								<input type="" name="" placeholder="사이트 URL 입력 ex. https://www.nepla.net">
+							</div>
+							<div class="field_group" hidden data-fieldName="office">
+								<div class="field_input">
+									<input type="" name="" placeholder="주소 입력 ex. 서울시 강남구 테헤란로151, 5층">
+								</div>
+								<div class="field_input">
+									<input type="" name="" placeholder="지도 URL 입력  ex. https://naver.me/GWe7Z8tM">
+								</div>
+							</div>
+							<div class="field_input" hidden data-fieldName="phone">
+								<input type="" name="" placeholder="02-555-3282">
+							</div>
+							<div class="field_input" hidden data-fieldName="cellphone">
+								<input type="" name="" placeholder="010-1234-5678">
+							</div>
+							<div class="field_input" hidden data-fieldName="fax">
+								<input type="" name="" placeholder="02-555-3282">
+							</div>
+							<div class="field_input" hidden data-fieldName="blog">
+								<input type="" name="" placeholder="https://blog.naver.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="kakaotalk">
+								<input type="" name="" placeholder="https://pf.kakao.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="linkdein">
+								<input type="" name="" placeholder="https://www.linkedin.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="facebook">
+								<input type="" name="" placeholder="https://www.facebook.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="twitter">
+								<input type="" name="" placeholder="https://x.com/">
+							</div>
+							<div class="field_input" hidden data-fieldName="instagram">
+								<input type="" name="" placeholder="https://www.instagram.com/">
+							</div>
+						</div>
+	    				<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit" disabled>작성 완료</button>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 수정- -->
+	<script type="text/javascript">
+		let field = document.querySelectorAll('[data-fieldName]');
+		field.forEach( function(el){
+			let input = el.querySelectorAll('input');
+			for(const target of field){
+				target.addEventListener('input', function(e){
+					let parent = target.closest('.modal_social');
+					let submit = parent.querySelector('.submit');
+					submit.disabled = e.target.value.length == 0;
+				});
+			}
+		});
+
+		let addLinkBtn = document.querySelectorAll('.add_link');
+		addLinkBtn.forEach( function(el){
+			el.addEventListener('click', function(){
+
+				// click button value = data-fieldName
+				let value = el.value;
+				for(const input of field){
+					input.dataset.fieldname == el.value ? input.hidden = false:input.hidden = true;
+				}
+
+				modalDialog.confirm('#modal-add', function (res) {
+		            if (res) {
+		                if (callback) {
+		                    callback(e);
+		                }
+		            }
+		        });
+			})
+		});
+
+		let modifyLinkBtn = document.querySelectorAll('.nset_social_link button');
+		modifyLinkBtn.forEach( function(el){
+			el.addEventListener('click', function(){
+				let value = el.value;
+				for(const input of field){
+					input.dataset.fieldname == el.value ? input.hidden = false:input.hidden = true;
+				}
+				modalDialog.confirm('#modal-modify', function (res) {
+		            if (res) {
+		                if (callback) {
+		                    callback(e);
+		                }
+		            }
+		        });
+			})
+		});
+	</script>
+</body>
+</html>

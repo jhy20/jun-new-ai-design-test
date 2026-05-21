@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>메모 모아 보기</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 사건 생성 -->
+			<div class="memo_group_area bg_gray">
+				<div class="memo_group">
+					<h1>이 사건의 자료풀에 저장된 자료별 메모 보기</h1>
+					<div class="field_search">
+						<input type="search" name="" placeholder="search">
+  					</div>
+  					<div class="empty_area overflow_auto">
+						<div class="empty_alert">
+							<i class="icon icon_empty_search"></i>
+							<div class="empty_alert_msg">
+								<h5 class="gray_400">검색 결과가 없습니다.</h5>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- 새 사건 생성 // -->
+		</div>
+	</div>
+</body>
+</html>

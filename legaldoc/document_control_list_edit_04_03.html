@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>서면관리_목록</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+
+					<ul class="header_gnb">
+						<li><a href="">사건목록</a></li>
+						<li><a href="">내 구독 관리</a></li>
+					</ul>
+
+					<!-- 로그인 전 -->
+					<!-- <div class="header_logins">
+						<a href="" class="btn btn_default">
+							<span>회원가입</span>
+						</a>
+						<a href="" class="btn btn_primary">
+							<span>로그인</span>
+						</a>
+					</div> -->
+					<!-- 로그인 전 // -->
+
+					<!-- 로그인후  -->
+					<div class="header_right">
+						<button class="icon_btn">
+							<i class="icon icon_user_guide"></i>
+						</button>
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<div data-tooltip-content="최주선 법률 자문 변호사">
+								<p class="profile_name">법무법인네플라법무법인네플라</p>
+								<p class="profile_name">이름또는직업명입니다</p>
+							</div>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+					<!-- 로그인후  // -->
+				</div>
+
+				<!-- <div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<div class="header_search">
+						<input type="search" name="" placeholder="사건, 서면, 자료의 제목 또는 메모 내용을 검색하세요.">
+					</div>
+				</div> -->	
+			</header>
+		</div>
+		<div class="vh_tool_wrap">
+			<div class="field_pre_area">
+				<span data-name="courtHouse">서울남부지방법원</span>
+				<span data-name="courtNumber">2023구합54253</span>
+				<span data-name="courtName">개보위 메타 본사건</span>
+			</div>
+			<div class="field_area hidden">
+				<div class="field_selector_lg">
+					<select id="select2" name="courtHouse" required>
+						<option value="" hidden>(선택) 법원명을 선택해 주세요</option>
+						<option>대법원</option>
+						<option>서울고등법원</option>
+						<option>부산고등법원</option>
+						<option>대구고등법원</option>
+						<option>광주고등법원</option>
+						<option>대전고등법원</option>
+						<option>서울중앙지방법원</option>
+						<option selected>서울남부지방법원</option>
+						<option>서울동부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+					</select>
+				</div>
+				<div class="field_input_lg">
+					<input type="" name="courtNumber" placeholder="사건번호" required value="2023구합54253">
+				</div>
+				<div class="field_input_lg">
+					<input type="" name="courtName" placeholder="사건명" required value="개보위 메타 본사건">
+				</div>
+			</div>
+
+			<div class="btn_area">
+				<div class="field_search">
+					<input type="search" name="" placeholder="자료의 제목 또는 메모 내용을 검색하세요.">
+				</div>
+				<button type="button" class="btn btn_mix btn_evi">
+					<i class="icon icon_folder_check"></i>
+					<span>자료풀 관리</span>
+				</button>
+				<button type="button" class="btn btn_mix btn_docs">
+					<i class="icon icon_docs_edit"></i>
+					<span>서면 관리</span>
+				</button>
+			</div>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 사건 시작 -->
+			<div class="issue_add_area">
+				<div class="vw_inner">
+					<div class="content_header">
+						<h5 class="content_header_tit">새 서면 시작</h5>
+					</div>
+					<div class="issue_add">
+						<button type="button">
+							<div class="card_btn">
+								<i class="icon icon_black icon_plus"></i>
+							</div>
+							<p>새 서면 만들기</p>
+						</button>
+
+						<button type="button">
+							<div class="card_btn">
+								<img src="STATIC/img/temp/docs.png">
+							</div>
+							<p>소장</p>
+						</button>
+
+						<button type="button">
+							<div class="card_btn">
+								<img src="STATIC/img/temp/docs_02.png">
+							</div>
+							<p>준비서면</p>
+						</button>
+					</div>
+				</div>
+			</div>
+			<!-- 새 사건 시작 // -->
+
+			<!-- 사건 목록 -->
+			<div class="issue_list_area">
+				<div class="vw_inner">
+					<div class="content_header">
+						<h5 class="content_header_tit">기존 서면</h5>
+						<div class="btn_area">
+							<button type="button" class="btn_mix btn_orange" onclick="uploaddModal()">
+								<i class="icon icon_upload"></i>
+								<span>파일업로드</span>
+							</button>
+							<button type="button" class="btn_mix btn_download">
+								<i class="icon icon_download"></i>
+								<span>전체다운로드</span>
+							</button>
+						</div>
+					</div>
+					<div class="issue_table_area overflow_auto">
+						<table>
+							<colgroup>
+								<col width="24px">
+								<col width="">
+								<col width="190px">
+								<col width="164px">
+								<col width="258px">
+							</colgroup>
+							<thead>
+								<th></th>
+								<th>서면 제목</th>
+								<th>마지막 수정일</th>
+								<th>제출완료일</th>
+								<th></th>
+							</thead>
+							<tbody id="sortable">
+								<tr>
+									<td>
+										<div class="sortable_handle">
+											<i class="icon icon_gray icon_sort"></i>
+										</div>
+									</td>
+									<td>
+										<div class="field_input" data-tooltip-content="준비서면_23-1045_개인정보보호위원회_시정명령등처분취소청구의소_2023구합54259_241203_김경환,최주선">
+											<input type="" name="" value="준비서면_23-1045_개인정보보호위원회_시정명령등처분취소청구의소_2023구합54259_241203_김경환,최주선">
+										</div>
+									</td>
+									<td>
+										<p>2024-12-04 오후 6:55</p>
+									</td>
+									<td>
+										<div class="field_input">
+											<input type="date" name="" value="2024-12-04">
+										</div>
+									</td>
+									<td>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" disabled class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+											<button type="button" class="btn_mix btn_red">
+												<span>삭제</span>
+											</button>
+											<button type="button" class="btn_mix btn_download">
+												<i class="icon icon_download"></i>
+												<span>전체 다운로드</span>
+											</button>
+										</div>
+									</td>
+								</tr>
+								<tr>
+									<td>
+										<div class="sortable_handle">
+											<i class="icon icon_gray icon_sort"></i>
+										</div>
+									</td>
+									<td>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+									</td>
+									<td>
+										<p>2024-12-04 오후 6:55</p>
+									</td>
+									<td>
+										<div class="field_input">
+											<input type="date" name="" value="2024-12-04">
+										</div>
+									</td>
+									<td>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+											<button type="button" class="btn_mix btn_red">
+												<span>삭제</span>
+											</button>
+											<button type="button" class="btn_mix btn_download">
+												<i class="icon icon_download"></i>
+												<span>전체 다운로드</span>
+											</button>
+										</div>
+									</td>
+								</tr>
+								<tr>
+									<td>
+										<div class="sortable_handle">
+											<i class="icon icon_gray icon_sort"></i>
+										</div>
+									</td>
+									<td>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+									</td>
+									<td>
+										<p>2024-12-04 오후 6:55</p>
+									</td>
+									<td>
+										<div class="field_input">
+											<input type="date" name="" value="2024-12-04">
+										</div>
+									</td>
+									<td>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+											<button type="button" class="btn_mix btn_red">
+												<span>삭제</span>
+											</button>
+											<button type="button" class="btn_mix btn_download">
+												<i class="icon icon_download"></i>
+												<span>전체 다운로드</span>
+											</button>
+										</div>
+									</td>
+								</tr>
+								<tr>
+									<td>
+										<div class="sortable_handle">
+											<i class="icon icon_gray icon_sort"></i>
+										</div>
+									</td>
+									<td>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+									</td>
+									<td>
+										<p>2024-12-04 오후 6:55</p>
+									</td>
+									<td>
+										<div class="field_input">
+											<input type="date" name="" value="2024-12-04">
+										</div>
+									</td>
+									<td>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+											<button type="button" class="btn_mix btn_red">
+												<span>삭제</span>
+											</button>
+											<button type="button" class="btn_mix btn_download">
+												<i class="icon icon_download"></i>
+												<span>전체 다운로드</span>
+											</button>
+										</div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+			<!-- 사건 목록 // -->
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// 텍스트 
+		let text = document.querySelectorAll('.field_input[data-tooltip-content]');
+		for(target of text){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "title",
+				allowHTML: true, // html 마크업 여부
+				placement: 'bottom-start', // 표시 위치
+		        followCursor: false, // 마우스 커서 팔로우
+		        arrow: false, // 화살표 표시 
+		        content: content,
+		        // trigger: 'click', // 토글 표시
+		    });
+		}
+
+		const sortList = document.getElementById("sortable");
+        const sortable = new Sortable(sortList, {
+        	handle: '.sortable_handle', 		   // handle's class
+            animation: 150,            // 드래그 애니메이션 속도
+            ghostClass: "ghost",       // 드래그 중 클래스
+            swapThreshold: 0.5,  	   // 이동 간격
+            onEnd: (evt) => {
+
+            }
+        });
+	</script>
+
+	<!-- 업로드 -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+
+		<!-- 단일 업로드 -->
+		<div class="modal-content" id="uploaddModal">
+			<div class="upload_modal">
+				<div class="modal-header">
+					<h5>문서 파일 업로드</h1>
+					<p>ⓘ HWP 또는 PDF 형식의 문서 파일을 업로드해 주세요.</p>
+				</div>
+				<div class="modal-body">
+					<label class="upload_drop_area">
+						<div class="upload_accept_icon">
+							<i class="icon icon_hangul"></i>
+							<i class="icon icon_pdf"></i>
+						</div>
+						<p>방법01: 파일을 여기에 끌어 놓거나</p>
+						<input type="file" name="" id="fileDropInput">
+					</label>
+
+					<div class="upload_input_area">
+						<p>또는</p>
+						<p>방법02: 파일 추가 버튼을 눌러 파일을 추가하세요.</p>
+						<div class="field_upload">
+							<div class="field_input">
+								<input type="" name="" id="fileText" accept="" placeholder="파일추가" readonly>
+								<input type="file" name="" hidden id="filesInput">
+							</div>
+							<button type="button" class="btn_mix btn_upload" id="filesBtn">
+								<i class="icon icon_white icon_upload"></i>
+								<span>파일추가</span>
+							</button>
+						</div>
+					</div>
+					<div class="upload_accept">
+						<p>파일 지원 형식</p>
+						<ul class="list_style_disc">
+							<li class="upload_accept_left">문서 확장자: hwp, hwpx, hwpml, pdf</li>
+						</ul>
+					</div>
+					<div class="field_row">
+						<label class="field_upload_input">
+							<input type="" name="number" placeholder="서면 제목을 입력해 주세요" required>
+							<span class="field_required">(필수)</span>
+						</label>
+					</div>
+					<div class="field_group">
+						<div class="field_row">
+							<div class="field_upload_selector">
+								<select id="selectType01" name="selector">
+									<option value="">증거 첨부시 자료 유형 선택</option>
+									<option>갑 제1호중</option>
+									<option>을 제1호중</option>
+								</select>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_upload_input">
+								<input type="number" name="number" placeholder="(선택) 미기재 시 13번으로 시작">
+							</div>
+						</div>
+					</div>
+					<div class="field_group">
+						<div class="field_row">
+							<div class="field_upload_selector">
+								<select id="selectType02" name="selector">
+									<option value="">참고자료 첨부시 자료 유형 선택</option>
+									<option>갑 제1호중</option>
+									<option>을 제1호중</option>
+								</select>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_upload_input">
+								<input type="number" name="number" placeholder="(선택) 미기재 시 6번으로 시작">
+							</div>
+						</div>
+					</div>
+
+					<div class="modal_infomation">
+						<i class="icon icon_bang2"></i>
+						<p>시작 번호를 입력하지 않으면 기제출 자료풀을 기준으로 자동으로 번호가 부여됩니다.</p>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>취소</span>
+					</button>
+					<button type="button" class="btn btn_primary" onclick="fileValid()">
+						<span>업로드</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 단일 업로드 // -->
+	</div>
+	<script type="text/javascript">
+
+		// 파일선택
+		const dorpInput = document.querySelector('#fileDropInput');
+		const fileInput = document.querySelector('#filesInput');
+		const fileList = document.querySelector('#fileText');
+		const fileBtn = document.querySelector('#filesBtn');
+
+		// 파일 변경 처리
+		const fileChange = (e) => {
+		    const files = e.target.files;
+		    fileList.value = ''; // 기존 목록 초기화
+
+		    if (!files || files.length === 0) {
+		       // 선택된 파일이 없음
+		        return;
+		    }
+
+		    fileList.value = files[0].name;
+		};
+
+		// 이벤트 등록
+		dorpInput.addEventListener('input', fileChange);
+		fileInput.addEventListener('input', fileChange);
+
+		// 버튼 클릭 → 숨겨진 파일 input 실행
+		fileBtn.addEventListener('click', function () {
+		    fileInput.click();
+		});
+
+		// selector
+	   $('#selectType01').select2({
+		    placeholder: '(필수) 증거 첨부시 자료 유형 선택',
+		    minimumResultsForSearch: Infinity,
+		    templateSelection: function (data) {
+		        if (!data.id) {
+		            return $(
+		                '<span><span class="required-text">(필수)</span> 증거 첨부시 자료 유형 선택</span>'
+		            );
+		        }
+		        return data.text;
+		    },
+		    escapeMarkup: function (markup) {
+		        return markup; // HTML 허용
+		    }
+		}).on('select2:select', function (e) {
+		    // 유효성 검증
+		    checkForm(e);
+
+		    $('#select2 option').removeClass('selected');
+		    $(this).next('.select2').find('.select2-selection').addClass('selected');
+		    $(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+		}).on('select2:open', function() {
+		    $('.select2-dropdown').addClass('courthouse-selector');
+		    $('.select2-search__field').attr(
+		        'placeholder',
+		        '증거 첨부시 자료 유형 선택'
+		    );
+		});
+
+		// selector
+	   $('#selectType02').select2({
+		    placeholder: '(필수) 참고자료 첨부시 자료 유형 선택',
+		    minimumResultsForSearch: Infinity,
+		    templateSelection: function (data) {
+		        if (!data.id) {
+		            return $(
+		                '<span><span class="required-text">(필수)</span> 참고자료 첨부시 자료 유형 선택</span>'
+		            );
+		        }
+		        return data.text;
+		    },
+		    escapeMarkup: function (markup) {
+		        return markup; // HTML 허용
+		    }
+		}).on('select2:select', function (e) {
+		    // 유효성 검증
+		    checkForm(e);
+
+		    $('#select2 option').removeClass('selected');
+		    $(this).next('.select2').find('.select2-selection').addClass('selected');
+		    $(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+		}).on('select2:open', function() {
+		    $('.select2-dropdown').addClass('courthouse-selector');
+		    $('.select2-search__field').attr(
+		        'placeholder',
+		        '참고자료 첨부시 자료 유형 선택'
+		    );
+		});
+
+		// 업로드 모달
+		const uploaddModal = (type) => {
+			modal.confirm('#uploaddModal', function(result) {
+			    if (result) {
+			    
+			    }
+			});
+		}
+
+	</script>
+	<!-- 업로드 //  -->
+
+	<!-- modal -->
+	<div class="modal-dialog" id="subModal">
+		<div class="dim"></div>
+		<!-- 파일 확인 -->
+		<div class="modal-content modal-minify" id="validModal">
+			<div class="modal-header">
+				<h1>알림</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>파일 업로드 해주세요.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 파일 확인 // -->
+	</div>
+	<script type="text/javascript">
+		// 파일 확인
+		const modalSub = new ModalDialog('#subModal');
+		const validModal = (type) => {
+			modalSub.confirm('#validModal', function(result) {
+			    if (result) {
+			    
+			    }
+			});
+		}
+
+		const fileValid = () => {
+			if(fileInput.value){
+
+			} else {
+				validModal();
+			}
+		}
+	</script>
+
+
+	<script type="text/javascript">
+		
+		const downloadBtn = document.querySelectorAll('.btn_download');
+
+		downloadBtn.forEach(function(btn) {
+		    btn.addEventListener('click', function() {
+		        // 상태 변경 클래스 추가
+		        btn.classList.add('is-downloading');
+
+		        // 버튼 텍스트 변경
+		        const txt = btn.querySelector('span');
+		        if (txt) {
+		            txt.textContent = '다운로드중...';
+		        }
+
+		        // 아이콘 클래스 변경
+		        const icon = btn.querySelector('.icon');
+		        if (icon) {
+		            icon.classList.remove('icon_download');
+		            icon.classList.add('icon_spinner_green');
+		        }
+		    });
+		});
+	</script>
+</body>
+</html>

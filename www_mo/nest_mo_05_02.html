@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<button type="button" title="메뉴" class="header-button" id="headerGnbBtn">
+						<i class="icon icon_bugger"></i>
+					</button>
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_large.svg" alt="로고">
+					</a>
+					<div class="hd-right">
+						<!-- <a href="" class="btn btn_primary">로그인</a> -->
+						<button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="header_gnb_wrap">
+			<div class="header_gnb">
+				<div class="header_gnb_head">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_large.svg" alt="로고">
+					</a>
+					<div class="header_gnb_close">
+						<i class="icon icon_black quick_close"></i>
+					</div>
+				</div>
+				<div class="header_gnb_top">
+					<ul class="quick_menu">
+						<li>
+							<i class="icon quick_star"></i>
+							<span>즐겨찾기</span>
+						</li>
+						<li>
+							<i class="icon quick_guide"></i>
+							<span>이용가이드</span>
+						</li>
+						<li>
+							<i class="icon quick_notice"></i>
+							<span>공지사항</span>
+						</li>
+						<li>
+							<i class="icon quick_speaker"></i>
+							<span>광고문의</span>
+						</li>
+					</ul>
+				</div>
+				<ul class="header_gnb_menu">
+					<li><div class="header_gnb_title">법률위키</div></li>
+					<li><div class="header_gnb_title">판례</div></li>
+					<li>
+						<div class="header_gnb_title">법령</div>
+						<div class="header_bubble">
+							<img src="STATIC/img/banner/ai_bubble.svg">
+						</div>
+					</li>
+					<li><div class="header_gnb_title">Nest</div></li>
+					<li>
+						<div class="header_gnb_title">고객지원 <i class="icon icon_drop_dpwn"></i></div>
+						<ul class="header_gnb_depth">
+							<li><div class="header_gnb_title">이용가이드</div></li>
+							<li><div class="header_gnb_title">고객지원</div></li>
+						</ul>
+					</li>
+				</ul>
+				<div class="header_gnb_bot">
+					<a href="" class="btn btn_primary">
+						<span>로그인/회원가입</span>
+					</a>
+				</div>
+			</div>
+		</div>
+		<div class="vh-content-wrap">
+			<!-- 작성자 -->
+			<div class="content_writer">
+				<div class="content_writer_profile">
+					<div class="profile_thumb">
+						<img src="STATIC/img/profile/profile_thumbnail.png">
+					</div>
+					<div class="profile_meta">
+						<div class="profile_name">양진영 변호사</div>
+						<div class="profile_title">
+							<p>항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!--   -->
+			<div class="nest_consult_wrap">
+				<h4 class="text_center">상담하기</h4>
+				<div class="btn_area">
+					<button type="button" class="btn_kakao" onclick="opentalk()">
+						<i class="icon icon_btn_kakao"></i>
+						<span>카카오톡</span>
+					</button>
+					<button type="button" class="btn_call" onclick="openCall()">
+						<i class="icon icon_btn_call"></i>
+						<span>전화</span>
+					</button>
+					<button type="button" class="btn_message">
+						<i class="icon icon_btn_email"></i>
+						<span>이메일</span>
+					</button>
+				</div>
+			</div>
+
+			<!-- 소개 -->
+			<div class="nest_profile_wrap">
+				<div class="nest_profile_content">
+					<div class="nest_profile_head">
+						<h4 class="title_medium">소개</h4>
+						<a href="">
+							<i class="icon icon_edit"></i>
+						</a>
+					</div>
+					<div class="nest_profile_comment" id="comment">
+						<pre>
+							지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+
+							서울대학교 법학과
+							서울대학교 법학대학원 지식재산전공과정
+							고려대학교 법학전문대학원 데이터·인공지능법 전문과정 수료
+
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							대한변호사협회 대의원
+							제53회 사법시험 제1차시험 경제법(공정거래법, 소비자보호법) 검토위원
+
+							yang@naver.com
+						</pre>
+					</div>
+				</div>
+				<div class="nest_profile_content">
+					<div class="nest_profile_head">
+						<h4 class="title_medium">저와 만날 수 있는 곳</h4>
+						<a href="">
+							<i class="icon icon_edit"></i>
+						</a>
+					</div>
+					<div class="nest_profile_comment">
+						<ul class="contact_list">
+							<li>
+								<a href="" target="_blank" class="contact_link">
+									<i class="icon icon_clip"></i>
+									<span class="els">www.minwho.kr</span>
+								</a>
+							</li>
+							<li>
+								<a href="tel:02-555-3282" class="contact_link">
+									<i class="icon icon_phone"></i>
+									<span class="els">02-555-3282</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_message"></i>
+									<span class="els">abcd@gmail.com</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_cellphone"></i>
+									<span class="els">02-1234-5678</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_fax"></i>
+									<span class="els">02-1234-5678</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<!-- 상세 -->
+			<div class="nest_details_wrap">
+				<div class="tab_navigation">
+					<ul>
+						<li class="active">
+							<a href="">작성한 위키글 <span class="badge badge_new"></span></a>
+						</li>
+						<li>
+							<a href="">작성한네스트 자유글 <span class="badge badge_new"></span></a>
+						</li>
+						<li>
+							<a href="">오늘의 기록 <span class="badge badge_new"></span></a>
+						</li>
+						<li>
+							<a href="">좋아하는 글 <span class="badge badge_new"></span></a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="nest_details_head">
+					<div class="nest_head_title">작성한 위키글</div>
+					<div class="nest_head_amount">총 0개</div>
+
+					<select>
+						<option>최신순</option>
+						<option>오래된순</option>
+					</select>
+				</div>
+
+				<div class="nest_detail_content">
+					<div class="histoy_empty">
+						<h3 class="empty_title">아직 작성한 위키글이 없습니다</h3>
+						<div class="empty_message">
+							위키글을 작성하여<br>
+							다양한 사람들과 지식을 공유해보세요
+						</div>
+						<a href="" class="btn btn_bd btn_primary">
+							<span>위키글 작성하는 법 알아보기</span>
+						</a>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="맨위" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-top.svg" alt="top">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 :<a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 21층</span>
+							</div>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- 더보기  -->
+	<script type="text/javascript">
+		document.addEventListener('DOMContentLoaded', () => {
+		    const elements = document.querySelectorAll('.nest_profile_comment pre');
+		    const MAX_LINES = 5;
+
+		    elements.forEach(el => {
+		        const originalText = el.innerText.trim();
+
+		        const style = getComputedStyle(el);
+		        const lineHeight = parseFloat(style.lineHeight);
+
+		        function apply(lines, mode) {
+		            const maxHeight = lineHeight * lines;
+		            let text = originalText;
+
+		            function isOverflow() {
+		                return el.scrollHeight > maxHeight;
+		            }
+
+		            // 초기 세팅
+		            el.innerText = originalText;
+
+		            // 버튼 텍스트
+		            const btnText = mode === 'more' ? '더보기' : '접기';
+
+		            // 넘치지 않으면
+		            if (!isOverflow() && mode === 'more') {
+		                el.innerText = originalText;
+		                return;
+		            }
+
+		            // 핵심: 버튼 포함해서 계산
+		            while (isOverflow() && text.length > 0) {
+		                text = text.slice(0, -1);
+		                el.innerText = text + `… ${btnText}`;
+		            }
+
+		            el.innerHTML = text + ` <span class="btn_inline">...${btnText}</span>`;
+
+		            bind(mode);
+		        }
+
+		        function bind(mode) {
+		            const btn = el.querySelector('.btn_inline');
+		            if (!btn) return;
+
+		            btn.addEventListener('click', () => {
+		                if (mode === 'more') {
+		                    // 충분히 큰 값으로 전체 표시 (하지만 접기 위치 맞추려고 다시 계산)
+		                    apply(999, 'less');
+		                } else {
+		                    apply(MAX_LINES, 'more');
+		                }
+		            });
+		        }
+
+		        // 최초 실행
+		        apply(MAX_LINES, 'more');
+		    });
+		});
+	</script>
+	<script type="text/javascript">
+		// 헤더 드롭다운 메뉴 열기/닫기
+		const headerGnbBtn = document.getElementById('headerGnbBtn');
+		const headerGnbClose = document.querySelector('.header_gnb_close');
+		const headerGnbMenu = document.querySelector('.header_gnb_wrap');
+		headerGnbBtn.addEventListener('click', function(e){
+			headerGnbMenu.classList.toggle('open');
+		});
+		headerGnbClose.addEventListener('click', function(e){
+			headerGnbMenu.classList.toggle('open');
+		});
+		headerGnbMenu.addEventListener('click', function(e){
+			if(event.target === headerGnbMenu){
+				headerGnbMenu.classList.toggle('open');
+			}
+		});
+
+		document.addEventListener("DOMContentLoaded", function () {
+			const header_titles = document.querySelectorAll(".header_gnb_title");
+			header_titles.forEach(function (title) {
+				const parentLi = title.closest("li");
+				const depthMenu = parentLi.querySelector(".header_gnb_depth");
+				if (depthMenu) {
+					title.addEventListener("click", function () {
+						const isOpen = depthMenu.classList.contains("active");
+						document.querySelectorAll(".header_gnb_depth.active").forEach(function (openMenu) {
+							if (openMenu !== depthMenu) {
+								openMenu.classList.remove("active");
+							}
+						});
+						title.classList.toggle("active", !isOpen)
+						depthMenu.classList.toggle("active", !isOpen);
+					});
+				}
+			});
+		});
+
+		// 헤더 광고 
+		const headerAdv = new Swiper('#headerAdvSwiper', {
+			effect: 'fade',
+			slidesPerView: 1,
+			spaceBetween: 0,
+			observer: true,
+			observeParents: true,
+			loop: true,
+			autoplay : {
+				delay : 5000,
+			},
+			navigation: {
+				nextEl: ".swiper-button-next",
+				prevEl: ".swiper-button-prev",
+			},
+	    })
+
+	    const headerAdvRemove = document.getElementById('headerAdvRemove');
+	    headerAdvRemove.addEventListener('click', function(e){
+			headerAdvRemove.closest('.fixed-adv').remove();
+		});
+
+
+	    // 소식 메거진
+		var magazine_swiper = new Swiper('.magazine_slide .swiper-container', {
+			observer: true,
+			observeParents: true,
+	        slidesPerView: 1,
+			spaceBetween: 0,
+		  	pagination: {
+				el: ".magazine_slide .swiper-pagination",
+			},
+	    })
+
+	    console.log(Swiper.version);
+	</script>
+
+	<!-- bottom sheet  -->
+	<div class="bottomSheet-container" aria-hidden="true">
+        <div class="overlay"></div>
+        <div class="bottomSheet">
+            <div class="bs_head">
+                <div class="bs_dragable"></div>
+            </div>
+            <div class="bs_header">
+            	<h4>신지윤 변호사</h4>
+            </div>
+            <div class="bs_content">
+                <ul class="login_menu">
+                	<li>
+                		<a href="">
+                			<p>신지윤 변호사의 네스트로 바로가기</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                	<LI>
+                		<a href="">
+                			<p>내 정보 관리 바로가기</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</LI>
+                	<li>
+                		<a href="">
+                			<p>로그아웃</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                </ul>
+            </div>
+            <div class="bs_btn_area">
+            	<button type="button" class="btn cancel">취소</button>
+            </div>
+        </div>
+    </div>
+    <!-- bottom sheet // -->
+
+    <!-- bottom sheet js -->
+	<script type="text/javascript">
+		const botSheet = new bottomSheetJS();
+        let login_profile = document.querySelector('.login_profile');
+        let clsoeBtn = document.querySelector('.bs_btn_area .cancel');
+        login_profile.addEventListener('click', function() {
+        	if(botSheet.target.getAttribute('aria-hidden') == 'true'){
+	        	botSheet.open();
+        	} else {
+	        	botSheet.close();
+        	}
+        });
+
+        clsoeBtn.addEventListener('click', function() {
+        	botSheet.close();
+        });
+	</script>
+	<!-- bottom sheet js // -->
+
+
+	<!-- 상담 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <!-- 연락처문의 -->
+	    <div class="modal-content" id="callModal" style="display: none;">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+					<h4 class="text_center">양진영 법학교수 전화문의</h4>
+					<div class="counsel_info_area">
+						<div class="counsel_info">
+							<p class="counsel_info_tel primary">02-532-3483</p>
+							<p class="counsel_info_time">상담 가능 시간 - 평일 09:00 ~ 18:00<br>(점심시간 12:00 ~ 13:00 제외)</p>
+						</div>
+						<div class="counsel_guide">
+							<h4>이렇게 문의하세요</h4>
+							<ul>
+								<li>"네플라 보고 연락드립니다."</li>
+								<li>상담 분야 언급 (예: 자문, 저작권, 상속, 이혼 등)</li>
+								<li>간단한 상황 설명</li>
+							</ul>
+						</div>
+						<ul class="list_type_03">
+							<li class="modal-cpation">변호사님 또는 사무실 직원이 안내를 도와드립니다.</li>
+						</ul>
+					</div>
+					<div class="btn_area">
+						<div class="btn cancel">취소</div>
+						<button class="btn btn_primary submit">휴대폰으로 전화하기</button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	    <!-- 연락처문의 // -->
+
+	    <!-- 카톡문의 -->
+	    <div class="modal-content" id="tlakModal" style="display: none;">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+					<h4 class="text_center">양진영 법학교수 카카오톡 문의</h4>
+					<div class="counsel_info_area">
+						<div class="counsel_info">
+							<img src="STATIC/img/icon/common/share_kakaotalk.svg">
+						</div>
+						<div class="counsel_guide">
+							<h4>이렇게 문의하세요</h4>
+							<ul>
+								<li>"네플라 보고 연락드립니다."</li>
+								<li>상담 분야 언급 (예: 자문, 저작권, 상속, 이혼 등)</li>
+								<li>간단한 상황 설명</li>
+							</ul>
+						</div>
+						<ul class="list_type_03">
+							<li class="modal-cpation">변호사님 또는 사무실 직원이 안내를 도와드립니다.</li>
+						</ul>
+					</div>
+					<div class="btn_area">
+						<div class="btn cancel">취소</div>
+						<button class="btn btn_primary submit">카카오톡 문의하기</button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	     <!-- 카톡문의 // -->
+	</div>
+	<script type="text/javascript">
+		// 연락처문의 
+		const openCall = () => {
+			modalDialog.close('#counselModal');
+			modalDialog.confirm('#callModal', function (res) {
+	            if (res) {
+	            	              
+	            }
+	        });
+		}
+
+		// 카톡문의 
+		const opentalk = () => {
+			modalDialog.close('#counselModal');
+			modalDialog.confirm('#tlakModal', function (res) {
+	            if (res) {
+	            	           
+	            }
+	        });
+		}
+
+	</script>
+</body>
+</html>

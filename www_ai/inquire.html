@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">요금안내</a></li>
+						<li><a href="">도입문의</a></li>
+						<li><a href="">블로그</a></li>
+
+						<li><a href="">nepla.ai</a></li>
+					</ul>
+					<div class="hd-right">
+						<a href="" class="btn btn_rd btn_primary">간편 문의하기 <i class="icon icon_arrow_right_w"></i></a>
+					</div>
+				</div>	
+			</header>
+		</div>
+
+		<div class="vh-content-wrap">
+			<div class="inquire_content">
+				<form class="inquire_form_wrap">
+					<h1 class="text_center">간편 문의하기</h1>
+					<div class="description">썰트에 대해 궁금한 사항이 있으신가요? ​<br>문의를 남겨주시면 담당자가 확인 후 영업일 기준 3-5일 이내 답변 드립니다.</div>
+					<div class="form_fields">
+						<div class="field_area">
+							<div class="field_label">
+								<span class="field_label_d">[필수]</span>
+								<span class="field_label_text">로펌/기업명</span>
+							</div>
+							<div class="field_input">
+								<input type="" name="email" placeholder="로펌/기업명을 입력해주세요" required>
+							</div>
+							<div class="invalid_feedback"></div>
+						</div>
+						<div class="field_area">
+							<div class="field_label">
+								<span class="field_label_d">[필수]</span>
+								<span class="field_label_text">담당자 성함</span>
+							</div>
+							<div class="field_input">
+								<input type="" name="email" placeholder="로펌/기업명을 입력해주세요" required>
+							</div>
+							<div class="invalid_feedback"></div>
+						</div>
+						<div class="field_area">
+							<div class="field_label">
+								<span class="field_label_d">[필수]</span>
+								<span class="field_label_text">담당자 이메일</span>
+							</div>
+							<div class="field_input">
+								<input type="" name="email" placeholder="로펌/기업명을 입력해주세요" required>
+							</div>
+							<div class="invalid_feedback"></div>
+						</div>
+						<div class="field_area">
+							<div class="field_label">
+								<span class="field_label_d">[필수]</span>
+								<span class="field_label_text">담당자 연락처</span>
+							</div>
+							<div class="field_input">
+								<input type="" name="email" placeholder="연락처를 입력해주세요" required>
+							</div>
+							<div class="invalid_feedback"></div>
+						</div>
+						<div class="field_area field_count">
+							<div class="field_label">
+								<span class="field_label_text">문의 내용</span>
+							</div>
+							<div class="field_input">
+								<textarea placeholder="내용을 입력해주세요" id="countInp"></textarea>
+							</div>
+							<div class="field_bit">
+								<div>(<span class="current">0</span>/500)</div>
+							</div>
+							<div class="invalid_feedback"></div>
+						</div>
+					</div>
+
+					<ul class="inquire_terms_wrap">
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="terms">
+								<label class="text14"><span class="red">[필수] </span>개인정보 수집·이용 동의</label>
+							</div>
+							<div class="view-line" id="btn04">
+								<span>내용 확인하기</span>
+								<i class="icon icon_arrow_right_g"></i>
+							</div>
+						</li>
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="terms">
+								<label class="text14"><span class="gray">[선택] </span>마케팅 정보 수신 동의</label>
+							</div>
+							<div class="view-line" id="btn04">
+								<span>내용 확인하기</span>
+								<i class="icon icon_arrow_right_g"></i>
+							</div>
+						</li>
+					</ul>
+
+					<div class="btn_area">
+						<button class="btn btn_rd btn_primary" type="submit" id="submitBtn"><span>제출하기</span> <i class="icon icon_arrow_right_w"></i></button>
+					</div>
+				</form>
+			</div>
+
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo.svg">
+							</a>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">회사소개</a></li>
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<span>네플라 주식회사 대표 : 최주선(겸직허가 완료)</span> <em>|</em> <span>사업자등록번호 : 317-86-01949</span><br>
+							<span>문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a></span> <em>|</em> <span>주소 : 서울특별시 강남구 테헤란로134 11층</span><br>
+						</div>
+					</div>
+					<ul class="ft-gnb">
+						<li><a href="">이용약관</a></li>
+						<li><a href="">처리방침</a></li>
+						<li><a href="">공지사항</a></li>
+						<li><a href="">고객센터</a></li>
+					</ul>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+
+		function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+
+			console.log(length == 0);
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+	    let countInp = document.querySelector('#countInp');
+	    countInp.addEventListener("input", inputCount);
+
+	</script>
+</body>
+</html>

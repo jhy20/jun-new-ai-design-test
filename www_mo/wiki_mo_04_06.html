@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<button type="button" title="메뉴" class="header-button" id="headerGnbBtn">
+						<i class="icon icon_bugger"></i>
+					</button>
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_large.svg" alt="로고">
+					</a>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인/회원가입</a>
+						<!-- <button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button> -->
+					</div>
+				</div>
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="content_search_wrap">
+				<div class="search_field">
+					<input type="search" name="" id="keyWordField">
+					<div class="field-item">
+						<button title="검색" class="search_field_btn"></button>
+					</div>
+				</div>
+			</div>
+			<div class="content_filter_tab">
+				<li data-content-type="all">
+					<span>전체</span>
+					<span>15,135</span>
+				</li>
+				<li data-content-type="위키">
+					<span>위키</span>
+					<span>35,135</span>
+				</li>
+				<li data-content-type="판례" class="active">
+					<span>판례</span>
+					<span>15,135</span>
+				</li>
+				<li data-content-type="법령">
+					<span>법령</span>
+					<span>15,135</span>
+				</li>
+				<li data-content-type="인사이트">
+					<span>인사이트</span>
+					<span>25,135</span>
+				</li>
+			</div>
+			<div class="content_search_result" hidden>
+				<div class="search_result_alert">
+					<h4>#일문일답 검색결과</h4>
+					<span>총 10개</span>
+				</div>
+				<ul class="content_search_sort">
+					<li class="active">최신순</li>
+					<li>인기순</li>
+				</ul>
+			</div>
+			<div class="wiki_search_wrap">
+				<!-- 위키 -->
+				<div class="wiki_search_result" data-content-type="위키" hidden>
+					<div class="search_result_head">
+						<h4>위키</h4>
+						<p class="gray5">10</p>
+					</div>
+					<div class="search_result_content">
+						<ul class="wiki_search_list">
+							<li>
+								<ul class="wiki_location">
+									<li>
+										<a href="">ITㆍ정보ㆍ방송통신</a>
+									</li>
+									<li>
+										<a href="">개인정보ㆍ위치정보ㆍ신용정보</a>
+									</li>
+									<li>
+										<a href="">텍스트 길어지면</a>
+									</li>
+								</ul>
+								<a href="">
+									<span class="wiki_index">73.</span>
+									<div>
+										<p class="wiki_subject els2">[일문일답] 형법상 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드  범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드</p>
+										<p class="wiki_text els3">
+											개인정보의 처리에 관한 업무를 총괄해서 책임질 개인정보보호책임자(CPO)의 자격은 개인정보처리자의 유형과 규모에 따라 상이하다. (개인정보보호법 제31조, 시행령 제32조)
+											1) 민간기관
+
+											사업주 또는 대표자, 임원(임원이 없는 경우에는 개인정보 처리 관련 업무를 담당하는 부서의 장) 중에서 개인정보보호책임자(CPO)가 선정되어야 한다. 
+
+											다만 소상공인의 경우는 개인정보보호책임자(CPO)를 지정하지 않을 수 있다. 이 경우 사업주 또는 대표자가 개인정보보호책임자(CPO)가 된다. 
+
+											다만 아래 중 어느 하나에 해당하는 개인정보처리자의 경우는 개인정보보호 경력, 정보보호 경력, 정보기술 경력을 합하여 총 4년 이상 보유하고, 그 중 개인정보보호 경력을 최소 2년 이상 보유한 사람 중에서 개인
+										</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<ul class="wiki_location">
+									<li>
+										<a href="">ITㆍ정보ㆍ방송통신</a>
+									</li>
+									<li>
+										<a href="">개인정보ㆍ위치정보ㆍ신용정보</a>
+									</li>
+								</ul>
+								<a href="">
+									<span class="wiki_index">73.</span>
+									<div>
+										<p class="wiki_subject els2">[일문이답] 형법상 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드  범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드</p>
+										<p class="wiki_text els3">
+											개인정보의 처리에 관한 업무를 총괄해서 책임질 개인정보보호책임자(CPO)의 자격은 개인정보처리자의 유형과 규모에 따라 상이하다. (개인정보보호법 제31조, 시행령 제32조)
+											1) 민간기관
+
+											사업주 또는 대표자, 임원(임원이 없는 경우에는 개인정보 처리 관련 업무를 담당하는 부서의 장) 중에서 개인정보보호책임자(CPO)가 선정되어야 한다. 
+
+											다만 소상공인의 경우는 개인정보보호책임자(CPO)를 지정하지 않을 수 있다. 이 경우 사업주 또는 대표자가 개인정보보호책임자(CPO)가 된다. 
+
+											다만 아래 중 어느 하나에 해당하는 개인정보처리자의 경우는 개인정보보호 경력, 정보보호 경력, 정보기술 경력을 합하여 총 4년 이상 보유하고, 그 중 개인정보보호 경력을 최소 2년 이상 보유한 사람 중에서 개인
+										</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<ul class="wiki_location">
+									<li>
+										<a href="">ITㆍ정보ㆍ방송통신</a>
+									</li>
+									<li>
+										<a href="">개인정보ㆍ위치정보ㆍ신용정보</a>
+									</li>
+								</ul>
+								<a href="">
+									<span class="wiki_index">73.</span>
+									<div>
+										<p class="wiki_subject els2">형법상 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드  범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드</p>
+										<p class="wiki_text els3">
+											개인정보의 처리에 관한 업무를 총괄해서 책임질 개인정보보호책임자(CPO)의 자격은 개인정보처리자의 유형과 규모에 따라 상이하다. (개인정보보호법 제31조, 시행령 제32조)
+											1) 민간기관
+
+											사업주 또는 대표자, 임원(임원이 없는 경우에는 개인정보 처리 관련 업무를 담당하는 부서의 장) 중에서 개인정보보호책임자(CPO)가 선정되어야 한다. 
+
+											다만 소상공인의 경우는 개인정보보호책임자(CPO)를 지정하지 않을 수 있다. 이 경우 사업주 또는 대표자가 개인정보보호책임자(CPO)가 된다. 
+
+											다만 아래 중 어느 하나에 해당하는 개인정보처리자의 경우는 개인정보보호 경력, 정보보호 경력, 정보기술 경력을 합하여 총 4년 이상 보유하고, 그 중 개인정보보호 경력을 최소 2년 이상 보유한 사람 중에서 개인
+										</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<ul class="wiki_location">
+									<li>
+										<a href="">ITㆍ정보ㆍ방송통신</a>
+									</li>
+									<li>
+										<a href="">개인정보ㆍ위치정보ㆍ신용정보</a>
+									</li>
+									<li>
+										<a href="">개인정보ㆍ위치정보ㆍ신용정보</a>
+									</li>
+								</ul>
+								<a href="">
+									<span class="wiki_index">73.</span>
+									<div>
+										<p class="wiki_subject els2">형법상 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드  범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드</p>
+										<p class="wiki_text els3">
+											개인정보의 처리에 관한 업무를 총괄해서 책임질 개인정보보호책임자(CPO)의 자격은 개인정보처리자의 유형과 규모에 따라 상이하다. (개인정보보호법 제31조, 시행령 제32조)
+											1) 민간기관
+
+											사업주 또는 대표자, 임원(임원이 없는 경우에는 개인정보 처리 관련 업무를 담당하는 부서의 장) 중에서 개인정보보호책임자(CPO)가 선정되어야 한다. 
+
+											다만 소상공인의 경우는 개인정보보호책임자(CPO)를 지정하지 않을 수 있다. 이 경우 사업주 또는 대표자가 개인정보보호책임자(CPO)가 된다. 
+
+											다만 아래 중 어느 하나에 해당하는 개인정보처리자의 경우는 개인정보보호 경력, 정보보호 경력, 정보기술 경력을 합하여 총 4년 이상 보유하고, 그 중 개인정보보호 경력을 최소 2년 이상 보유한 사람 중에서 개인
+										</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<ul class="wiki_location">
+									<li>
+										<a href="">ITㆍ정보ㆍ방송통신</a>
+									</li>
+									<li>
+										<a href="">개인정보ㆍ위치정보ㆍ신용정보</a>
+									</li>
+								</ul>
+								<a href="">
+									<span class="wiki_index">73.</span>
+									<div>
+										<p class="wiki_subject els2">형법상 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드  범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드 범죄와 가중처벌의  작성 가이드</p>
+										<p class="wiki_text els3">
+											개인정보의 처리에 관한 업무를 총괄해서 책임질 개인정보보호책임자(CPO)의 자격은 개인정보처리자의 유형과 규모에 따라 상이하다. (개인정보보호법 제31조, 시행령 제32조)
+											1) 민간기관
+
+											사업주 또는 대표자, 임원(임원이 없는 경우에는 개인정보 처리 관련 업무를 담당하는 부서의 장) 중에서 개인정보보호책임자(CPO)가 선정되어야 한다. 
+
+											다만 소상공인의 경우는 개인정보보호책임자(CPO)를 지정하지 않을 수 있다. 이 경우 사업주 또는 대표자가 개인정보보호책임자(CPO)가 된다. 
+
+											다만 아래 중 어느 하나에 해당하는 개인정보처리자의 경우는 개인정보보호 경력, 정보보호 경력, 정보기술 경력을 합하여 총 4년 이상 보유하고, 그 중 개인정보보호 경력을 최소 2년 이상 보유한 사람 중에서 개인
+										</p>
+									</div>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="btn btn_rd btn_gray">
+						<span>더보기 (1/20)</span>
+						<i class="icon icon_arrow_down"></i>
+					</div>
+				</div>
+
+				<!-- 판례  -->
+				<div class="wiki_search_case_result" data-content-type="판례">
+					<div class="search_case_result_head">
+						<h4>판례</h4>
+						<span class="gray5">13,500</span>
+					</div>
+					<div class="search_result_content">
+						<ul class="wiki_search_case_list">
+							<li>
+								<div class="wiki_search_group">
+									<div class="wiki_search_group_block active">
+										<div class="wiki_meta_row">
+											<p class="wiki_meta_subject els2">텍스트 한 줄일때 이렇게 노출 됩니다.</p>
+											<div class="wiki_meta_caption els2">텍스트 한 줄일때 이렇게 노출 됩니다.</div>
+										</div>
+										<div class="wiki_previous els3">텍스트 한 줄일때 이렇게 노출 됩니다.</div>
+									</div>
+									<div class="wiki_search_group_block">
+										<div class="wiki_meta_row">
+											<p class="wiki_meta_subject els2">텍스트 한 줄일때 이렇게 노출 됩니다.</p>
+											<div class="wiki_meta_caption els2">텍스트 한 줄일때 이렇게 노출 됩니다.</div>
+										</div>
+										<div class="wiki_previous els3">텍스트 한 줄일때 이렇게 노출 됩니다.</div>
+									</div>
+									<div class="wiki_search_group_block">
+										<div class="wiki_meta_row">
+											<p class="wiki_meta_subject els2">텍스트 한 줄일때 이렇게 노출 됩니다.</p>
+											<div class="wiki_meta_caption els2">텍스트 한 줄일때 이렇게 노출 됩니다.</div>
+										</div>
+										<div class="wiki_previous els3">텍스트 한 줄일때 이렇게 노출 됩니다.</div>
+									</div>
+								</div>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_case_block">
+										<div class="wiki_meta_row">
+											<p class="wiki_meta_subject els2">텍스트 한 줄일때 이렇게 노출 됩니다.</p>
+											<div class="wiki_meta_caption els2">텍스트 두줄일때 이렇게 노출 됩니다. 텍스트 두줄일때 이렇게 노출 됩니다.텍스트 두줄일때 이렇게 노출 됩니다. 텍스트 두줄일때 이렇게 노출 됩니다.텍스트 두줄일때 이렇게 노출 됩니다. 텍스트 두줄일때 이렇게 노출 됩니다.</div>
+										</div>
+										<div class="wiki_previous els3">
+											텍스트 두줄일때 이렇게 노출 됩니다. 텍스트 두줄일때 이렇게 노출 됩니다.
+											텍스트 두줄일때 이렇게 노출 됩니다. 텍스트 두줄일때 이렇게 노출 됩니다.
+										</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_case_block">
+										<div class="wiki_meta_row">
+											<p class="wiki_meta_subject els2">대법원 2015. 7. 9. 선고 2015도3352 판결 [부정경쟁방지및영업비밀보호에관한법률위반(영업비밀누설등)·저작권법위반]</p>
+											<div class="wiki_meta_caption els2"><저작권법상 기술적 보호조치 사건></div>
+										</div>
+										<div class="wiki_previous els3">
+											위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다.
+										</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_case_block">
+										<div class="wiki_meta_row">
+											<p class="wiki_meta_subject els2">대법원 2015. 7. 9. 선고 2015도3352 판결 [부정경쟁방지및영업비밀보호에관한법률위반(영업비밀누설등)·저작권법위반]</p>
+											<div class="wiki_meta_caption els2"><저작권법상 기술적 보호조치 사건></div>
+										</div>
+										<div class="wiki_previous els3">
+											위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다.
+										</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_case_block">
+										<div class="wiki_meta_row">
+											<p class="wiki_meta_subject els2">대법원 2015. 7. 9. 선고 2015도3352 판결 [부정경쟁방지및영업비밀보호에관한법률위반(영업비밀누설등)·저작권법위반]</p>
+											<div class="wiki_meta_caption els2"><저작권법상 기술적 보호조치 사건></div>
+										</div>
+										<div class="wiki_previous els3">
+											위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다.
+										</div>
+									</div>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="btn btn_rd btn_gray">
+						<span>더보기 (1/20)</span>
+						<i class="icon icon_arrow_down"></i>
+					</div>
+				</div>
+
+				<!-- 법령 -->
+				<div class="wiki_search_result" data-content-type="법령" hidden>
+					<div class="search_result_head">
+						<h4>법령</h4>
+						<p class="gray5">
+							10
+							<span class="ai_lable">
+								<img src="STATIC/img/banner/ai_bubble.svg">
+							</span>
+						</p>
+					</div>
+					<div class="search_result_content">
+						<ul class="wiki_search_list">
+							<li>
+								<a href="">
+									<div class="wiki_search_block">
+										<div class="wiki_meta_row">
+											<div class="wiki_meta_col">
+												<div class="wiki_badge">현행</div>
+												<p class="wiki_meta_subject text15 els">텍스트 한 줄일때 이렇게 노출 됩니다.</p>
+											</div>
+											<div class="wiki_meta_caption els2">텍스트 한 줄일때 이렇게 노출 됩니다.</div>
+										</div>
+										<div class="wiki_previous els3">
+											텍스트 한 줄일때 이렇게 노출 됩니다.
+										</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_block">
+										<div class="wiki_meta_row">
+											<div class="wiki_meta_col">
+												<div class="wiki_badge">현행</div>
+												<p class="wiki_meta_subject text15 els">텍스트 한 줄일때 이렇게 노출 됩니다. 텍스트 한 줄일때 이렇게 노출 됩니다. 텍스트 한 줄일때 이렇게 노출 됩니다.</p>
+											</div>
+											<div class="wiki_meta_caption els2">텍스트 두 줄일때 이렇게 노출 됩니다. 텍스트 두 줄일때 이렇게 노출 됩니다. 텍스트 두 줄일때 이렇게 노출 됩니다.텍스트 두 줄일때 이렇게 노출 됩니다.텍스트 두 줄일때 이렇게 노출 됩니다.</div>
+										</div>
+										<div class="wiki_previous els3">
+											텍스트 두 줄일때 이렇게 노출 됩니다.텍스트 두 줄일때 이렇게 노출 됩니다.
+											텍스트 두 줄일때 이렇게 노출 됩니다.텍스트 두 줄일때 이렇게 노출 됩니다.
+										</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_block">
+										<div class="wiki_meta_row">
+											<div class="wiki_meta_col">
+												<div class="wiki_badge">현행</div>
+												<p class="wiki_meta_subject text15 els">저작권법 시행규칙</p>
+											</div>
+											<div class="wiki_meta_caption els2">[시행 2023.09.14.] [문화체육관광부령 제515호 2023.06.13. 일부개정]</div>
+										</div>
+										<div class="wiki_previous els3">
+											위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다.
+										</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_block">
+										<div class="wiki_meta_row">
+											<div class="wiki_meta_col">
+												<div class="wiki_badge">현행</div>
+												<p class="wiki_meta_subject text15 els">저작권법 시행규칙</p>
+											</div>
+											<div class="wiki_meta_caption els2">[시행 2023.09.14.] [문화체육관광부령 제515호 2023.06.13. 일부개정]</div>
+										</div>
+										<div class="wiki_previous els3">
+											위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다.
+										</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_search_block">
+										<div class="wiki_meta_row">
+											<div class="wiki_meta_col">
+												<div class="wiki_badge">현행</div>
+												<p class="wiki_meta_subject text15 els">저작권법 시행규칙</p>
+											</div>
+											<div class="wiki_meta_caption els2">[시행 2023.09.14.] [문화체육관광부령 제515호 2023.06.13. 일부개정]</div>
+										</div>
+										<div class="wiki_previous els3">
+											위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 위키는 여러 사람이 함께 작성하는 글입니다. 나의 전문지식을 널리 알리세요. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다. 이곳에서는 [저작권법]에 관한 여러가지를 논의하면 좋겠습니다.
+										</div>
+									</div>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="btn btn_rd btn_gray">
+						<span>더보기 (1/20)</span>
+						<i class="icon icon_arrow_down"></i>
+					</div>
+				</div>
+
+				<!-- 인사이트 -->
+				<div class="wiki_search_result" data-content-type="인사이트" hidden>
+					<div class="search_result_head">
+						<h4>인사이트</h4>
+						<p class="gray5">10</p>
+					</div>
+					<div class="search_result_content">
+						<ul class="wiki_search_list">
+							<li>
+								<div class="bbs_list_prev">
+									<div class="bbs_prev_body">
+										<div class="bbs_prev_row">
+											<div class="bbs_prev_col">
+												<div class="bbs_prev_head">
+													<div class="title_medium els">일문일답의 의미</div>
+												</div>
+												<p class="els3">한줄텍스트</p>
+											</div>
+										</div>
+										<ul class="bbs_hashtag">
+											<li class="bbs_hashtag_label">일문일답</li>
+											<li class="bbs_hashtag_label">일문일답방</li>
+											<li class="bbs_hashtag_label">일문일답리딩</li>
+											<li class="bbs_hashtag_label">일문일답사기</li>
+											<li class="bbs_hashtag_label">일문일답세력</li>
+											<li class="bbs_hashtag_label">일문일답주주들</li>
+											<li class="bbs_hashtag_label">일문일답방주주들</li>
+											<li class="bbs_hashtag_label">일문일답리딩방주주들</li>
+											<li class="bbs_hashtag_label">일문일답리딩방주주들</li>
+										</ul>
+										<div class="bbs_metadata">
+											<span>방금</span>
+											<span>좋아요 6</span>
+											<span>댓글 5</span>
+											<span>by 황푸름 변호사</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="bbs_review_prev">
+									<div class="swiper-container">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="bbs_list_prev">
+									<div class="bbs_prev_body">
+										<div class="bbs_prev_row">
+											<div class="bbs_prev_col">
+												<div class="bbs_prev_head">
+													<div class="title_medium els">일문일답 일문일답 일문일답일문일답 일문일답 일문일답일문일답 일문일답 일문일답</div>
+												</div>
+												<p class="els3">
+												여러줄 텍스트 여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트여러줄 텍스트
+												</p>
+											</div>
+											<div class="bbs_thumbnail">
+												<img src="STATIC/img/upload/bbs_thumbnail.png">
+											</div>
+										</div>
+										<ul class="bbs_hashtag">
+											<li class="bbs_hashtag_label">주식</li>
+											<li class="bbs_hashtag_label">주식방</li>
+											<li class="bbs_hashtag_label">주식리딩</li>
+											<li class="bbs_hashtag_label">주식사기</li>
+											<li class="bbs_hashtag_label">주식세력</li>
+											<li class="bbs_hashtag_label">주식주주들</li>
+											<li class="bbs_hashtag_label">주식방주주들</li>
+											<li class="bbs_hashtag_label">주식리딩방주주들</li>
+											<li class="bbs_hashtag_label">주식리딩방주주들</li>
+										</ul>
+										<div class="bbs_metadata">
+											<span>방금</span>
+											<span>좋아요 6</span>
+											<span>댓글 5</span>
+											<span>by 황푸름 변호사</span>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="bbs_list_prev">
+									<div class="bbs_prev_body">
+										<div class="bbs_prev_row">
+											<div class="bbs_prev_col">
+												<div class="bbs_prev_head">
+													<div class="title_medium els">일문일답 일문일답 일문일답</div>
+												</div>
+												<p class="els3">한줄 텍스트</p>
+											</div>
+											<div class="bbs_thumbnail">
+												<img src="STATIC/img/upload/bbs_thumbnail.png">
+											</div>
+										</div>
+										<ul class="bbs_hashtag">
+											<li class="bbs_hashtag_label">주식</li>
+											<li class="bbs_hashtag_label">주식방</li>
+											<li class="bbs_hashtag_label">주식리딩</li>
+											<li class="bbs_hashtag_label">주식사기</li>
+											<li class="bbs_hashtag_label">주식세력</li>
+											<li class="bbs_hashtag_label">주식주주들</li>
+											<li class="bbs_hashtag_label">주식방주주들</li>
+											<li class="bbs_hashtag_label">주식리딩방주주들</li>
+											<li class="bbs_hashtag_label">주식리딩방주주들</li>
+										</ul>
+										<div class="bbs_metadata">
+											<span>방금</span>
+											<span>좋아요 6</span>
+											<span>댓글 5</span>
+											<span>by 황푸름 변호사</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="bbs_review_prev">
+									<div class="swiper-container">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+											<div class="swiper-slide">
+												<a href="" class="simple_review_prev">
+													<span class="badge badge_re">RE</span>
+													<p class="els2">최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다 최신 댓글이 첫번째로 나온다</p>
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+					<div class="btn btn_rd btn_gray">
+						<span>더보기 (1/20)</span>
+						<i class="icon icon_arrow_down"></i>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let reviewSlide_obj = [];
+		let reviewSlides = document.querySelectorAll('.bbs_review_prev .swiper-container');
+		for (const slide of reviewSlides) {
+			let review_swiper = new Swiper(slide, {
+				slidesPerGroup: 1,
+				observer: true,
+				observeParents: true,
+				slidesPerView: 1.2,
+				spaceBetween: 10,
+			});
+			reviewSlide_obj.push(review_swiper);
+        }
+	</script>
+
+	<script type="text/javascript">
+		let filter_Tab = document.querySelectorAll('.content_filter_tab li');
+		let result = document.querySelectorAll('.wiki_search_result');
+		filter_Tab.forEach( (el, index) => {
+			el.addEventListener('click', function(e){
+				for (const tab of filter_Tab) {
+		        	tab.classList.remove('active');
+		        }
+				el.classList.add('active');
+
+				let type = el.dataset.contentType;
+				if(type == 'all'){
+					for (const target of result) {
+			        	target.hidden = false;
+			        }
+				} else {
+					for (const target of result) {
+			        	target.hidden = true;
+			        }
+					let target = document.querySelector(`.wiki_search_result[data-content-type="${type}"]`);
+					target.hidden = false;
+				}
+			});
+		})
+
+
+		// 검색 하이라이트 
+		const instance = new Mark(document.querySelectorAll(".wiki_search_list *"));
+		const instance_hashtag = new Mark(document.querySelectorAll(".bbs_hashtag_label"));
+		const keyWordField = document.querySelector('#keyWordField');
+
+		function higtlight_keyword(keyword){
+            instance.unmark();
+		    instance_hashtag.unmark();
+
+		    if (keyword.startsWith('#')) {
+		        // #로 시작하면 hashtag 영역만 하이라이트
+		        instance_hashtag.mark(keyword.slice(1));
+		    } else {
+		        // 일반 키워드는 wiki_search_list 영역에 하이라이트
+		        instance.mark(keyword);
+		    }
+		}
+
+		// 검색어입력 
+		keyWordField.addEventListener('input', function(e) {
+            higtlight_keyword(e.target.value);
+        });
+	</script>
+	<!-- select js -->
+</body>
+</html>

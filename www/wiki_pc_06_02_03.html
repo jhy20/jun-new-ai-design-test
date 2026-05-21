@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<!-- 상담 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+
+    	<!-- 위치 선택 -->
+    	<div class="modal-content" id="capterModal">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+					<div class="modal_capter">
+						<h1 class="text_center">위키 작성 위치 선택</h1>
+						<div class="modal_capter_area">
+							<p>어느 챕터에 새 위키를 작성하시겠어요?</p>
+							<ul class="modal_capter_list">
+								<li><p>인공지능과 윤리</p></li>
+								<li><p>인공지능 법제 정비</p></li>
+								<li><p>인공지능과 보안</p></li>
+								<li class="disabled"><p>인공지능의 학습</p></li>
+								<li><p>인공지능 서비스 제공 및 이용시 법적 이슈</p></li>
+							</ul>
+							<div class="modal_capter_guide">
+								<h5>* 원하시는 챕터가 없나요?</h5>
+								<p>하단의 '새 챕터명 제안하기'를 통해 관리자에게 요청해주세요. 제안이 반영되기 전까지는 'oooo과 기타 이슈' 챕터에 글을 작성할 수 있습니다.</p>
+							</div>
+							<button type="button" class="modal_capter_btn" onclick="openNewCapter()">
+								<i class="icon icon_send_capter"></i>
+								<span>새 챕터명 제안하기</span>
+							</button>
+						</div>
+
+						<div class="btn_area">
+							<div class="btn2 btn_bd2 cancel">취소</div>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	    <!-- 위치 선택 // -->
+
+	    <!-- 새 챕터명 제안하기  -->
+    	<div class="modal-content" id="newCapterModal">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+					<div class="modal_capter">
+						<h1 class="text_center">새 챕터명 제안하기</h1>
+						<div class="field_count">
+							<div class="field_input">
+								<input placeholder="제안할 챕터명을 입력해 주세요." id="countInp" data-maxlength="40">
+							</div>
+							<div class="field_bit">(<span class="current valid">0</span>/40)</div>
+						</div>
+						<div class="modal_capter_guide">
+							<p>* 제안해 주신 챕터명은 관리자에게 전달되어 검토 후 결과를 회신드립니다. 지금 당장 어디에 위키를 쓸지 고민된다면 'oooo과 기타 이슈' 챕터를 선택해 주시면 되세요. 빠르게 검토하고 회신드리겠습니다!</p>
+						</div>
+						<div class="btn_area">
+							<div class="btn2 cancel">취소</div>
+							<button class="btn2 btn_primary2 submit">다음</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	    <!--  새 챕터명 제안하기 // -->
+
+	    <!-- 새 위키 추가 -->
+	     <div class="modal-content" id="addCapterModal">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_wiki_add">
+						<h2 class="text_center">새 위키 추가</h2>
+						<div class="modal_wiki_form">
+							<div class="field_area field_count">
+								<div class="field_input">
+									<textarea type="" name="subject1" placeholder="위키페이지명을 입력해주세요." id="countInp2" data-maxlength="150" rows="1" data-action-btn="#modalBtn01" required></textarea>
+								</div>
+								<div class="field_row">
+									<div class="invalid_feedback"><!-- * 이미 사용 중인 이름입니다. --></div>
+									<div class="field_bit">(<span class="current">0</span>/150)</div>
+								</div>
+							</div>
+							<ul class="wiki_add_guide">
+								<li><p>위키페이지에는 자동으로 순번이 생성됩니다. ex. 1, 2, 3..</p></li>
+								<li><p>위키페이지 <span class="red">이름</span>은 <span class="red">생성자가 수정</span>할 수 있습니다.</p></li>
+								<li><p>위키페이지 <span class="red">내용</span>은 전문가회원, 로펌회원이 <span class="red">함께 작성</span>할 수 있습니다.</p></li>
+							</ul>
+							<div class="wiki_add_cpation">※ 관리자는 원활한 서비스를 위해 모든 위키 수정 권한을 가집니다.</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit" id="modalBtn01" disabled>추가하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	    <!-- 새 위키 추가  // -->
+	</div>
+	<script type="text/javascript">
+		const capterlist = document.querySelectorAll('.modal_capter_list li');
+		capterlist.forEach(function(el){
+			el.addEventListener('click', function(e){
+				capterlist.forEach(li => li.classList.remove('active'));
+			    this.classList.add('active');
+			})
+		})
+
+		// 위키 작성 위치 선택
+		const openCapter = () => {
+			modalDialog.confirm('#capterModal', function (res) {
+	            if (res) {
+	            	// callback		                
+	            }
+	        });
+		}
+
+		// 새 챕터명 제안하기 
+		const openNewCapter = () => {
+			modalDialog.close('#capterModal');
+			modalDialog.confirm('#newCapterModal', function (res) {
+	            if (res) {
+	            	openAddCapter();              
+	            }
+	        });
+		}
+
+		// 새 위키 추가 
+		const openAddCapter = () => {
+			modalDialog.confirm('#addCapterModal', function (res) {
+	            if (res) {
+	            	           
+	            }
+	        });
+		}
+
+		openCapter();
+	</script>
+
+	<!-- 새 위키 입력  -->
+	<script type="text/javascript">
+		const actionInput = document.querySelectorAll('[data-action-btn]');
+		actionInput.forEach(function(input){
+			input.addEventListener('input', function(e){
+				const actionName = input.dataset.actionBtn; 
+				const btn = document.querySelector(actionName)
+				if(btn){
+					btn.disabled = input.value.length == 0;
+				}
+			});
+		})
+	</script>
+
+	<!-- 입력 카운트 -->
+	<script type="text/javascript">
+		// resize
+		const fieldResizeHeight = (e) => {
+			e.target.style.height = '1.7em'; //height 초기화
+    		e.target.style.height = e.target.scrollHeight + 'px';
+		}
+		function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+
+			console.log(length == 0);
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+	    let countInp = document.querySelector('#countInp');
+	    let countInp2 = document.querySelector('#countInp2');
+
+	    countInp.addEventListener("input", inputCount);
+	    countInp2.addEventListener("input", inputCount);
+	    countInp2.addEventListener("input", fieldResizeHeight);
+	</script>
+</body>
+</html>

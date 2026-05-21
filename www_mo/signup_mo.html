@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign_container">
+				<div class="progress_steps">
+					<div class="progress_step_bar" style="width: 25%"></div>
+				</div>
+				<div class="sign_content">
+					<div class="sign_header">
+						<h1 class="sign_header_title">
+							가입 유형을<br>
+							선택해주세요
+						</h1>
+						<div class="sign_header_alert">전문가회원 / 기관회원은 별도의 인증 절차가 있어요.</div>
+					</div>
+					<ul class="sign_type_wrap">
+						<li>
+							<div class="sign_type_checker">
+								<input type="radio" name="signType">
+								<label>
+									<i class="icon sign_type_01"></i>
+									<div>
+										<div class="sign_type_name">일반회원</div>
+										<div class="sign_type_text">법률지식이나 법률전문가를<br>찾고 싶은 누구나</div>
+									</div>
+								</label>
+							</div>
+						</li>
+						<li>
+							<div class="sign_type_checker">
+								<input type="radio" name="signType">
+								<label>
+									<i class="icon sign_type_02"></i>
+									<div>
+										<div class="sign_type_name">전문가회원</div>
+										<div class="sign_type_text">변호사, 검사, 판사, 법학박사,<br>법학교수, 외국변호사, 특별전문가</div>
+									</div>
+								</label>
+							</div>
+						</li>
+						<li>
+							<div class="sign_type_checker">
+								<input type="radio" name="signType">
+								<label>
+									<i class="icon sign_type_03"></i>
+									<div>
+										<div class="sign_type_name">로펌회원</div>
+										<div class="sign_type_text">법률사무소, 법무법인,<br>법률전문가단체 등</div>
+									</div>
+								</label>
+							</div>
+						</li>
+					</ul>
+					<div class="btn_area">
+						<button class="btn btn_bd btn_white" type="submit">
+							<i class="icon icon-14 icon_arrow_left_g"></i>
+							<span>이전</span>
+						</button>
+						<button class="btn btn_primary" type="submit" disabled id="submitBtn">
+							<span>다음</span> 
+							<i class="icon icon-14 icon_arrow_right_w"></i>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let checkbox = document.querySelectorAll('input[name=signType]');
+		let submitBtn = document.querySelector('#submitBtn');
+		checkbox.forEach( function(input){
+            input.addEventListener('change', function(e){
+                 submitBtn.disabled = false;
+            });
+        });
+	</script>
+</body>
+</html>

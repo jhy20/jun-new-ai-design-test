@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>일반회원-회원유형검증및안내팝업</title>
+</head>
+<body class="mo_page">
+	<div class="mo_vh_container">
+		<div class="mo_vh_pop_container">
+			<div class="mo_pop_content">
+				<div class="mo_pop_title">
+					<h2>회원 유형 확인이 필요합니다</h2>
+				</div>
+
+				<div class="mo_pop_user_guide">
+					<h1>※ 서비스 이용 대상</h1>
+					<ul>
+						<li><p>현재 로그인하신 계정은 일반회원계정 입니다.</p></li>
+						<li><p>서비스 이용을 위해 네플라 전문가회원 또는 기관회원으로 가입하시거나, 기관회원에 소속되어 있으시다면 소속 기관을 통해 리걸독스 와이즈 사용 구성원 등록을 요청해 주세요.</p></li>
+					</ul>
+				</div>
+
+				<div class="mo_pop_btn_area">
+					<button type="button" class="btn btn_primary">
+						<span>전문가회원/기관회원 가입 바로가기</span>
+						<i class="icon icon_white icon_arrow_right_sm"></i>
+					</button>
+					<button type="button" class="btn btn_nepla">
+						<span>네플라 메인으로 바로가기</span>
+						<i class="icon icon_white icon_arrow_right_sm"></i>
+					</button>
+					<button type="button" class="btn btn_default">
+						<span>리걸독스 와이즈 소개로 돌아가기</span>
+						<i class="icon icon_black icon_arrow_right_sm"></i>
+					</button>
+				</div>
+			</div>
+		</div>	
+	</div>
+</body>
+</html>

@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<title>서면상세_증거목록만들기</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<p class="header_path">2023구합54253 개보위_메타 본사건</p>
+					<div class="header_tools">
+						<button type="button" class="icon_btn">
+							<i class="icon icon_ball"></i>
+						</button>
+						<button type="button" class="icon_btn">
+							<i class="icon icon_app"></i>
+						</button>
+						<button type="button" class="btn btn_mix btn_docs">
+							<i class="icon icon_white icon_help"></i>
+							<span>의견보내기</span>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_tool_wrap">
+			<div class="field_pre_area">
+				<span>준비서면_23-1045_개인정보보호위원회_시정명령등처분취소청구의소_2023구합54259_241203_김경환,최주선</span>
+			</div>
+		</div>
+		<div class="vh_content_wrap">
+
+
+			<!-- edit -->
+			<div class="docs_detail_wrap bg_gray">
+				<!-- editor tools -->
+				<div class="docs_edit_tool">
+				</div>
+				<!-- editor tools // -->
+				<!-- edit content -->
+				<div class="docs_edit_wrap">
+					<!-- edit aside -->
+					<aside class="docs_aside">
+						<div class="docs_aside_head">
+							<div class="field_input" data-collapse-item="true">
+								<input type="" name="" placeholder="증거를 검색하세요.">
+								<button type="button" class="icon_btn">
+									<i class="icon icon_search"></i>
+								</button>
+							</div>
+							<button type="button" class="icon_btn" title="접기" aria-expanded="true" id="asideToggleBtn">
+								<i class="icon icon_expand icon_36"></i>
+							</button>
+						</div>
+						<div class="docs_aside_tablist" data-collapse-item="true">
+							<ul>
+								<li class="active">기제풀 자료풀</li>
+								<li>미제출 자료풀</li>
+								<li>서면 목차</li>
+							</ul>
+						</div>
+						<div class="docs_aside_body" data-collapse-item="true">
+							<div class="docs_upload_list">
+								<div class="docs_upload_title active">
+									<p>갑 제 0호중</p>
+									<i class="icon icon_arrow_down"></i>
+								</div>
+								<ul>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+								</ul>
+							</div>
+							<div class="docs_upload_list">
+								<div class="docs_upload_title active">
+									<p>갑 제 0호중</p>
+									<i class="icon icon_arrow_down"></i>
+								</div>
+								<ul>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</aside>
+					<!-- edit aside // -->
+
+					<!-- edit conent -->
+					<div class="docs_edit_content">
+						<div class="edit_content">
+							<!-- 증거 목록 -->
+							<div class="edit_evi_list">
+								<h1>입증방법</h1>
+								<table>
+									<tbody>
+										<tr>
+											<td>을 제7호증의 1</td> <td>아시아 판결문 번역본</td>
+										</tr>
+										<tr>
+											<td>을 제7호증의 2</td> <td>동남아 판결문 번역본</td>
+										</tr>
+										<tr>
+											<td>을 제9호증</td> <td>북유럽 판결문 번역본</td>
+										</tr>
+										<tr>
+											<td>을 제10호증</td> <td>인도네시아 판결문 번역본</td>
+										</tr>
+										<tr>
+											<td>을 제11호증</td> <td>튀니지 판결문 번역본</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+							<div class="edit_evi_list">
+								<h1>참고자료</h1>
+								<table>
+									<tbody>
+										<tr>
+											<td>참고자료 1</td> <td>파일명 A</td>
+										</tr>
+										<tr>
+											<td>참고자료 2</td> <td>파일명 B</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+						<!-- 증거 목록 // -->
+
+						<div class="edit_quick_menu">
+							<ul>
+								<li>
+									<button type="botton" disabled id="referenceBtn" onclick="evidenceWidget();">
+										<i class="icon icon_quick_reference"></i>
+									</button>
+								</li>
+								<li>
+									<button type="botton" id="selectBtn">
+										<i class="icon icon_quick_notes"></i>
+									</button>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<!-- edit conent // -->
+
+
+					<!-- edit evidence pop -->
+					<div class="docs_evidence_widget show">
+						<div class="docs_evidence_head">
+							<div class="docs_evidence_head_txt">
+								<i class="icon icon_bang"></i>
+								<div>
+									<h1>추천 증거자료</h1>
+									<p>선택 문단에 대한 AI 추천 증거입니다.</p>
+								</div>
+							</div>
+							<button type="button" class="icon_btn" onclick="evidenceWidget(this)">
+								<i class="icon icon_close icon_36"></i>
+							</button>
+						</div>
+						<div class="docs_evidence_body">
+							<ul class="docs_evidence_list">
+								<li>
+									<div class="evidence_block_item">
+										<div class="evidence_block_head">
+											<span class="docs_evidence">갑 제1호증</span>
+											<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els2">선행사건 판결문 (서울행정법원 2023구합54259)</p>
+										</div>
+										<div class="evidence_block_text">
+											<p>이 증거는 선행사건 판결문으로서, 원고가 자신의 ‘관련’ 정보통신서비스 제공자가 아니라고 주장하였으나 법원이 그 주장을 배척한 내용을 담고 있습니다.</p>
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="evidence_block_item">
+										<div class="evidence_block_head">
+											<span class="docs_evidence">갑 제1호증</span>
+											<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els2">이 사건 의결서</p>
+										</div>
+										<div class="evidence_block_text">
+											<p>이 증거는 선행사건 판결문으로서, 원고가 자신의 ‘관련’ 정보통신서비스 제공자가 아니라고 주장하였으나 법원이 그 주장을 배척한 내용을 담고 있습니다.</p>
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="evidence_block_item">
+										<div class="evidence_block_head">
+											<span class="docs_evidence">갑 제1호증</span>
+											<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els2">선행사건 판결문 (서울행정법원 2023구합54259)</p>
+										</div>
+										<div class="evidence_block_text">
+											<p>이 증거는 선행사건 판결문으로서, 원고가 자신의 ‘관련’ 정보통신서비스 제공자가 아니라고 주장하였으나 법원이 그 주장을 배척한 내용을 담고 있습니다.</p>
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<!-- edit evidence pop // -->
+				</div>
+				<!-- edit content // -->
+			</div>
+			<!-- edit // -->
+
+			<!-- selec widget -->
+			<div class="select_widget">
+				<ul>
+					<li>증거번호 정리하기</li>
+					<li onclick="prevAddListModal()">증거목록 만들기</li>
+					<li onclick="submitConfirmModal()">서면편집 완료하기</li>
+				</ul>
+			</div>
+			<!-- selec widget // -->
+
+		</div>
+	</div>
+
+	<!-- accordion -->
+	<script type="text/javascript">
+		const accordion = document.querySelectorAll(".docs_upload_title");
+		accordion.forEach(function(el){
+			el.addEventListener("click", function() {
+				el.classList.toggle('active');
+			    slideToggle(el.nextElementSibling, 300); // 300ms 동안 토글
+			})
+		})
+	</script>
+
+	<script type="text/javascript">
+		// 텍스트 
+		let text = document.querySelectorAll('.docs_upload_subject[data-tooltip-content]');
+		for(target of text){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "text2",
+				allowHTML: true, // html 마크업 여부
+				placement: 'bottom-start', // 표시 위치
+		        followCursor: false, // 마우스 커서 팔로우
+		        arrow: false, // 화살표 표시 
+		        content: content,
+		        // trigger: 'click', // 토글 표시
+		    });
+		}
+	</script>
+
+	<!-- docs aside -->
+	<script type="text/javascript">
+		const aside = document.querySelector('.docs_aside');
+		const asideBtn = document.getElementById("asideToggleBtn");
+		asideBtn.addEventListener("click", () => {
+		    const isExpanded = asideBtn.getAttribute("aria-expanded") === "true";
+
+		    asideBtn.setAttribute("aria-expanded", String(!isExpanded));
+		    aside.classList.toggle("aside_collapse", isExpanded);
+		});
+
+		const aside_tablist = document.querySelectorAll('.docs_aside_tablist li');
+		aside_tablist.forEach(item => {
+		    item.addEventListener('click', () => {
+		        aside_tablist.forEach(el => el.classList.remove('active'));
+		        item.classList.add('active');
+		    });
+		});
+
+
+		const subject = document.querySelectorAll('.docs_upload_subject');
+		subject.forEach(item => {
+			item.addEventListener('click', () => {
+			     alert('라이브러리 팝업이 호출됩니다.');
+			});
+		});
+	</script>
+	<!-- docs aside // -->
+
+	<!-- edit -->
+	<script type="text/javascript">
+		const editContent = document.querySelector('.edit_content');
+		const insertBtn = document.querySelectorAll('.btn_insert');
+		const referenceBtn = document.getElementById('referenceBtn');
+
+		let activeElement = null; // 현재 편집 중인 요소
+		let savedRange = null;    // 커서 위치
+
+		// referenceBtn 활성화
+		const updateButtonState = () => {
+		    const sel = window.getSelection();
+		    const hasText = sel && !sel.isCollapsed && editContent.contains(sel.anchorNode);
+		    referenceBtn.disabled = !hasText;		    
+		}
+
+		// edit_content 클릭 이벤트 (event delegation)
+		editContent.addEventListener('click', (e) => {
+		    const target = e.target;
+
+		    // 클릭한 요소를 편집 가능하게 설정
+		    activeElement = target;
+		    activeElement.setAttribute('contenteditable', 'true');
+		    activeElement.focus();
+
+		    // 클릭한 위치 커서 저장
+		    const sel = window.getSelection();
+		    if (sel.rangeCount > 0) {
+		        savedRange = sel.getRangeAt(0).cloneRange();
+		    }
+		});
+
+		// 커서 이동 시 항상 위치 저장
+		editContent.addEventListener('keyup', () => {
+		    const sel = window.getSelection();
+		    if (sel.rangeCount > 0) {
+		        savedRange = sel.getRangeAt(0).cloneRange();
+		    }
+
+		    updateButtonState();
+		});
+
+		editContent.addEventListener('mouseup', () => {
+		    const sel = window.getSelection();
+		    if (sel.rangeCount > 0) {
+		        savedRange = sel.getRangeAt(0).cloneRange();
+		    }
+
+		    updateButtonState();
+		});
+
+		//버튼 클릭 시 텍스트 삽입
+		insertBtn.forEach(el => {
+			el.addEventListener('click', () => {
+				if(!activeElement) return;
+
+			    const parent = el.closest('li'); // 버튼 부모 요소
+			    if (!parent) return;
+
+			    const subjectEl = parent.querySelector('.docs_upload_subject');
+			    if (!subjectEl) return;
+
+			    const textToInsert = subjectEl.textContent.trim();
+
+			    // textNode 생성
+			    const textNode = document.createTextNode(textToInsert);
+
+			    // span 생성 + 클래스 추가
+			    const span = document.createElement('span');
+			    span.classList.add('docs_push_text');
+			    span.appendChild(textNode);
+
+			    if (savedRange) {
+			        // 현재 저장된 커서 위치에 삽입
+			        savedRange.deleteContents(); // 선택된 내용이 있으면 삭제
+			        savedRange.insertNode(span);
+
+			        // 삽입 후 커서 위치 조정 (span 뒤로 이동)
+			        const newRange = document.createRange();
+			        newRange.setStartAfter(span);
+			        newRange.setEndAfter(span);
+
+			        const sel = window.getSelection();
+			        sel.removeAllRanges();
+			        sel.addRange(newRange);
+
+			        // savedRange도 업데이트
+			        savedRange = newRange;
+			    } else if (activeElement) {
+			        // 커서 위치 정보 없으면 끝에 삽입
+			        activeElement.appendChild(span);
+			    }
+
+			    activeElement.focus();
+			});
+		});
+
+		// 페이지 전체 선택 변화 감지 (선택이 다른 곳으로 옮겨지는 경우 대비)
+		document.addEventListener('selectionchange', updateButtonState);
+	</script>
+	<!-- edit // -->
+
+	<!-- select widget -->
+	<script type="text/javascript">
+		// 제출확인
+		const submitConfirmModal = () => {
+			modal.confirm('#submitConfirmModal', function(result) {
+			    if (result) {
+			    	 alert('서면목록 이동');
+			    }
+			});
+		}
+
+		const select = document.querySelector('.select_widget'); // 위젯
+		const selectBtn = document.getElementById('selectBtn');
+
+		const selectWidget = (e) => {
+			select.classList.toggle('show');
+			selectBtn.classList.toggle('active');
+
+			const rect = e.target.getBoundingClientRect();
+		    const widgetHeight = select.offsetHeight; // 위젯 높이
+
+		    select.style.position = 'absolute';
+		    select.style.top = `${rect.bottom - widgetHeight + window.scrollY}px`; 
+		    select.style.left = `${rect.right + window.scrollX}px`;
+		}
+
+		selectBtn.addEventListener('click', (e) => {
+		    selectWidget(e);
+		});
+
+		select.addEventListener('click', (e) => {
+		    select.classList.remove('show');
+		    selectBtn.classList.remove('active');
+		});
+
+		document.addEventListener('click', (e) => {
+		    if (!select.contains(e.target) && !selectBtn.contains(e.target)) {
+		        select.classList.remove('show');
+		        selectBtn.classList.remove('active');
+		    }
+		});
+
+		window.addEventListener('resize', () => {
+		    select.classList.remove('show');
+		    selectBtn.classList.remove('active');
+		});
+	</script>
+	<!-- select widget // -->
+
+	<!-- evidence wdiget -->
+	<script type="text/javascript">
+		const evidence_wdiget = document.querySelector('.docs_evidence_widget');
+		const evidenceWidget = () => {
+			evidence_wdiget.classList.toggle('show');
+		}
+	</script>
+	<!-- evidence wdiget// -->
+
+	<!-- 증거목록 만들기 -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<div class="modal-content" id="prevAddListModal">
+			<div class="prevAdd_modal">
+				<div class="modal-header">
+					<h5>증거목록 만들기</h5>
+					<p>ⓘ 이 서면에 인용된 새 증거/참고자료의 번호를 확인하고 목록을 만드세요.</p>
+
+					<button type="button" class="modal-button-cancel" title="닫기">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<div class="dosc_quick_edit_wrap">
+						<div class="dosc_quick_edit">
+							<div class="dosc_quick_edit_tit">
+								<input type="" name="" required placeholder="명칭을 입력해주세요.(예. ‘입증방법’, ‘ 소명방법’, ‘증거자료’ 등)" value="입증방법">
+								<p>
+									ⓘ 증거목록의 명칭을 '입증방법', '소명방법', '증거자료' 등 적절한 명칭으로 입력하세요.<br>
+									ⓘ 아래의 증거목록에서 기존 증거번호를 가지번호 형식으로 변경하고 '증거번호 확정하기' 버튼을 누르면, 서면 본문의 증거번호에 그대로 반영됩니다.
+								</p>
+							</div>
+							<div class="docs_upload_list">
+								<ul>
+									<li class="failed">
+										<input type="" name="" value="갑 제1호증의 1">
+										<div class="docs_upload_state" data-tooltip-content="가지번호는 '1'로 끝날 수 없습니다.">
+											<i class="icon icon_fail"></i>
+										</div>
+										<button type="button" class="btn btn_gray">
+											<i class="icon icon_revert"></i>
+											<span>가지번호취소</span>
+										</button>
+										<div class="field_input" data-tooltip-content="이 사건 심의의결서">
+											<input type="" name="" value="이 사건 심의의결서">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="호증">
+										<div class="docs_upload_state" data-tooltip-content="가지번호는 '1'부터 시작해야 합니다.">
+											<i class="icon icon_fail"></i>
+										</div>
+										<button type="button" class="btn btn_gray">
+											<i class="icon icon_revert"></i>
+											<span>가지번호취소</span>
+										</button>
+										<div class="field_input" data-tooltip-content="이 사건 심의의결서">
+											<input type="" name="" value="이 사건 심의의결서">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<button 
+											type="button" 
+											class="btn" 
+											data-tooltip-content="
+												<ul>
+													<li><p>일반 클릭: 연속 가지번호 만들기</p></li>
+													<li><p><i>Ctrl</i> + 클릭: 새 번호로 시작</p></li>
+												</ul>
+											"
+										>
+											<span>+ 가지번호 만들기</span>
+										</button>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<button 
+											type="button" 
+											class="btn" 
+											data-tooltip-content="
+												<ul>
+													<li><p>일반 클릭: 연속 가지번호 만들기</p></li>
+													<li><p><i>Ctrl</i> + 클릭: 새 번호로 시작</p></li>
+												</ul>
+											"
+										>
+											<span>+ 가지번호 만들기</span>
+										</button>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<button 
+											type="button" 
+											class="btn" 
+											data-tooltip-content="
+												<ul>
+													<li><p>일반 클릭: 연속 가지번호 만들기</p></li>
+													<li><p><i>Ctrl</i> + 클릭: 새 번호로 시작</p></li>
+												</ul>
+											"
+										>
+											<span>+ 가지번호 만들기</span>
+										</button>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<button 
+											type="button" 
+											class="btn" 
+											data-tooltip-content="
+												<ul>
+													<li><p>일반 클릭: 연속 가지번호 만들기</p></li>
+													<li><p><i>Ctrl</i> + 클릭: 새 번호로 시작</p></li>
+												</ul>
+											"
+										>
+											<span>+ 가지번호 만들기</span>
+										</button>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<button 
+											type="button" 
+											class="btn" 
+											data-tooltip-content="
+												<ul>
+													<li><p>일반 클릭: 연속 가지번호 만들기</p></li>
+													<li><p><i>Ctrl</i> + 클릭: 새 번호로 시작</p></li>
+												</ul>
+											"
+										>
+											<span>+ 가지번호 만들기</span>
+										</button>
+										<div class="field_input" data-tooltip-content="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+											<input type="" name="" value="픽셀코드와 12,300여 줄의 fbevents.js(동영상)">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+								</ul>
+							</div>
+							<div class="btn_area">
+								<button type="button" class="btn btn_white btn_blink">
+									<i class="icon icon_list_refresh"></i>
+									<span>재정렬 필요!</span>
+								</button>
+								<button type="button" class="btn btn_primary">
+									<i class="icon icon_check_solid"></i>
+									<span>증거번호 확정하기</span>
+								</button>
+							</div>
+						</div>
+						<div class="dosc_quick_edit">
+							<div class="dosc_quick_edit_tit">
+								<input type="" name="" required placeholder="명칭을 입력해주세요.(예. ‘입증방법’, ‘ 소명방법’, ‘증거자료’ 등)" value="참고자료">
+							</div>
+							<div class="docs_upload_list">
+								<ul>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<div class="field_input" data-tooltip-content="타이틀">
+											<input type="" name="" value="타이틀">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<div class="field_input" data-tooltip-content="타이틀">
+											<input type="" name="" value="타이틀">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증">
+										<div class="field_input" data-tooltip-content="타이틀">
+											<input type="" name="" value="타이틀">
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_blue">
+												<span>보기</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange" onclick="memoModal()">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+								</ul>
+							</div>
+							<div class="btn_area">
+								<button type="button" class="btn btn_white">
+									<i class="icon icon_list"></i>
+									<span>전체번호 재정렬</span>
+								</button>
+								<button type="button" class="btn btn_primary">
+									<i class="icon icon_check_solid"></i>
+									<span>자료번호 확정하기</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn modal-button-submit">
+						<i class="icon icon_plus icon_24"></i>
+						<span>목록 생성하기</span>
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">
+		// 증거목록 만들기
+		const prevAddListModal = () => {
+			modal.confirm('#prevAddListModal', function(result) {
+			    if (result) {
+			    		        
+			    }
+			});
+		}
+		prevAddListModal();
+	</script>
+	<!-- 증거목록 만들기 // -->
+
+
+	<!-- 툴팁 -->
+	<script type="text/javascript">
+		// 텍스트 
+		let modal_tooltip = document.querySelectorAll('.prevAdd_modal .field_input[data-tooltip-content]');
+		for(target of modal_tooltip){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "text",
+				allowHTML: true, 
+				placement: 'bottom-start', 
+		        followCursor: false, 
+		        arrow: false, 
+		        content: content,
+		    });
+		}
+
+		// 가지순서
+		let modal_tooltip2 = document.querySelectorAll('.prevAdd_modal .docs_upload_state[data-tooltip-content]');
+		for(target of modal_tooltip2){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "text2",
+				allowHTML: true, 
+				placement: 'bottom', 
+		        followCursor: false, 
+		        arrow: false, 
+		        content: content,
+		    });
+		}
+
+		// 가지번호 만들기
+		let modal_tooltip3 = document.querySelectorAll('.prevAdd_modal button[data-tooltip-content]');
+		for(target of modal_tooltip3){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "text3",
+				allowHTML: true, 
+				placement: 'bottom', 
+		        followCursor: false, 
+		        arrow: false, 
+		        content: content,
+		    });
+		}
+	</script>
+</body>
+</html>

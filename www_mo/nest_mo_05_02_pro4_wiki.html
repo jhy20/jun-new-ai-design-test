@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<!-- <a href="" class="btn btn_primary">로그인</a> -->
+						<button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<!-- 작성자 -->
+			<div class="content_writer">
+				<div class="content_writer_profile">
+					<div class="profile_thumb">
+						<img src="STATIC/img/profile/profile_thumbnail.png">
+					</div>
+					<div class="profile_meta">
+						<div class="profile_name">양진영 변호사</div>
+						<div class="profile_title">
+							<p>항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- 소개 -->
+			<div class="nest_profile_wrap">
+				<div class="nest_profile_content">
+					<div class="nest_profile_head">
+						<h4 class="title_medium">소개</h4>
+						<a href="">
+							<i class="icon icon_edit"></i>
+						</a>
+					</div>
+					<div class="nest_profile_comment" id="comment">
+						<pre>
+							지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+
+							서울대학교 법학과
+							서울대학교 법학대학원 지식재산전공과정
+							고려대학교 법학전문대학원 데이터·인공지능법 전문과정 수료
+
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							대한변호사협회 대의원
+							제53회 사법시험 제1차시험 경제법(공정거래법, 소비자보호법) 검토위원
+
+							yang@naver.com
+						</pre>
+					</div>
+				</div>
+				<div class="nest_profile_content">
+					<div class="nest_profile_head">
+						<h4 class="title_medium">저와 만날 수 있는 곳</h4>
+						<a href="">
+							<i class="icon icon_edit"></i>
+						</a>
+					</div>
+					<div class="nest_profile_comment">
+						<ul class="contact_list">
+							<li>
+								<a href="" target="_blank" class="contact_link">
+									<i class="icon icon_clip"></i>
+									<span class="els">www.minwho.kr</span>
+								</a>
+							</li>
+							<li>
+								<a href="tel:02-555-3282" class="contact_link">
+									<i class="icon icon_phone"></i>
+									<span class="els">02-555-3282</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_message"></i>
+									<span class="els">abcd@gmail.com</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_cellphone"></i>
+									<span class="els">02-1234-5678</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_fax"></i>
+									<span class="els">02-1234-5678</span>
+								</a>
+							</li>
+						</ul>
+						<div class="btn_area">
+							<button type="button" class="btn" id="list_more_button">
+								<span>더보기</span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- 상세 -->
+			<div class="nest_details_wrap">
+				<div class="tab_navigation">
+					<ul>
+						<li>
+							<a href="">작성한 위키글 <span class="badge badge_new"></span></a>
+						</li>
+						<li>
+							<a href="">네스트 자유글 <span class="badge badge_new"></span></a>
+						</li>
+						<li>
+							<a href="">오늘의 기록 <span class="badge badge_new"></span></a>
+						</li>
+						<li class="active">
+							<a href="">좋아하는 글 <span class="badge badge_new"></span></a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="nest_details_head">
+					<div class="nest_head_title">좋아하는 글</div>
+					<div class="nest_head_amount">총 0개</div>
+				</div>
+
+				<div class="nest_detail_content">
+					<div class="nset-tab-container">
+						<ul>
+							<li>
+								<div class="category_tab thema_1h active">
+									<span>위키글</span>
+									<span class="medium">0000개</span>
+								</div>
+							</li>
+							<li>
+								<div class="category_tab thema_1h">
+									<span>자유글</span>
+									<span class="medium">0000개</span>
+								</div>
+							</li>
+						</ul>
+					</div>
+
+					<ul class="nest_list">
+						<li>
+							<ul class="nest_list_tag">
+								<li class="thema_1c">형법</li>
+							</ul>
+							<div class="nest_list_head">
+								<span class="nest_list_index thema_1c">1.</span>
+								<div class="nest_list_title">
+									<p class="els2">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가</p>
+									<span class="text_xsmall medium gray">쟁점 8개</span>
+								</div>
+							</div>
+							<div class="nset_list_body">
+								<div class="els4 text_small">
+									자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다. 첫 번째는 목표 설정과 시간 관리입니다. 이는 개인적 성취와 전문적 성장을 위한 기초를 마련합니다. 두 번째 습관은 긍정적 사고를 통한 자기 격려입니다. 이는 도전을 극복하고 성공으로 나아가는 데 중요합니다. 세 번째는 건강 유지를 위한 일상적인 운동과 균형 잡힌 식단입니다. 건강한 몸은 능률적인 마음의 기초입니다. 네 번째는 지속적인 학습과 자기 계발입니다. 새로운 기술과 지식은 경쟁력을
+								</div>
+							</div>
+							<div class="nest_lsit_metadata">
+								<span class="gray">5분 전</span>
+								<span class="gray">좋아요 6</span>
+							</div>
+						</li>
+						<li>
+							<ul class="nest_list_tag">
+								<li class="thema_2c">형법</li>
+								<li class="thema_2c">형법총칙</li>
+							</ul>
+							<div class="nest_list_head">
+								<span class="nest_list_index thema_2c">2.1.</span>
+								<div class="nest_list_title">
+									<p class="els2">헌법의 적용범위 - 누구에게 적용되는가, 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가 대한민국의 영역은 어디까지인가</p>
+									<span class="text_xsmall medium gray">쟁점 8개</span>
+								</div>
+							</div>
+							<div class="nset_list_body">
+								<div class="els4 text_small">
+									자기 개발은 목표를 설정하고 달성하기 위한 여정입니다. 이 블로그 포스트에서는 일상 생활에 쉽게 통합할 수 있는 5가지 핵심 습관을 소개합니다.
+								</div>
+							</div>
+							<div class="nest_lsit_metadata">
+								<span class="gray">5분 전</span>
+								<span class="gray">좋아요 6</span>
+							</div>
+						</li>
+					</ul>
+				</div>
+
+			</div>
+
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="맨위" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-top.svg" alt="top">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 :<a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 21층</span>
+							</div>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- bottom sheet  -->
+	<div class="bottomSheet-container" aria-hidden="true">
+        <div class="overlay"></div>
+        <div class="bottomSheet">
+            <div class="bs_head">
+                <div class="bs_dragable"></div>
+            </div>
+            <div class="bs_header">
+            	<h4>신지윤 변호사</h4>
+            </div>
+            <div class="bs_content">
+                <ul class="login_menu">
+                	<li>
+                		<a href="">
+                			<p>신지윤 변호사의 네스트로 바로가기</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                	<li>
+                		<a href="">
+                			<p>로그아웃</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                </ul>
+            </div>
+            <div class="bs_btn_area">
+            	<button type="button" class="btn cancel">취소</button>
+            </div>
+        </div>
+    </div>
+    <!-- bottom sheet // -->
+
+    <!-- bottom sheet js -->
+	<script type="text/javascript">
+		const botSheet = new bottomSheetJS();
+        let login_profile = document.querySelector('.login_profile');
+        let clsoeBtn = document.querySelector('.bs_btn_area .cancel');
+        login_profile.addEventListener('click', function() {
+        	if(botSheet.target.getAttribute('aria-hidden') == 'true'){
+	        	botSheet.open();
+        	} else {
+	        	botSheet.close();
+        	}
+        });
+
+        clsoeBtn.addEventListener('click', function() {
+        	botSheet.close();
+        });
+	</script>
+	<!-- bottom sheet js // -->
+
+	<script type="text/javascript">
+		let moreBtn = document.querySelector('#list_more_button');
+		let moreComment = document.querySelector('#comment');
+		let contact_list = document.querySelector('.contact_list');
+
+		moreBtn.addEventListener('click', function(){
+			moreComment.classList.toggle('expanded');
+			contact_list.classList.toggle('open');
+			moreBtn.classList.toggle('active');
+
+			if(moreBtn.classList.contains('active')){
+				moreBtn.innerText = '접기';
+			} else {
+				moreBtn.innerText = '더보기';
+			}
+		});
+	</script>
+</body>
+</html>

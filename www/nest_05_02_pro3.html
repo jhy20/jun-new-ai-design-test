@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_beta.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-head">
+			<div class="vw-inner">
+				<div class="content_writer">
+					<div class="content_writer_profile">
+						<div class="profile_thumb">
+							<img src="STATIC/img/profile/profile_thumbnail.png">
+						</div>
+						<div class="profile_meta">
+							<div class="profile_name">양진영 변호사</div>
+							<div class="profile_title">
+								<p>항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+							</div>
+						</div>
+					</div>
+					<div class="btn_area">
+						<div role="button" class="wiki_copy_btn">
+							<span>링크복사</span>
+							<i class="icon icon_copy_b"></i>
+						</div>
+						<a href="" class="btn btn_bd btn_primary">
+							<span class="medium">내 정보 관리</span>
+							<i class="icon icon_gear_p"></i>
+						</a>
+					</div>
+				</div>
+
+				<ul class="tab_navigation">
+					<li>
+						<a href="">작성한 위키글 <span class="badge_new"></span></a>
+					</li>
+					<li>
+						<a href="">네스트 자유글 <span class="badge_new"></span></a>
+					</li>
+					<li  class="active">
+						<a href="">오늘의 기록 <span class="badge_new"></span></a>
+					</li>
+					<li>
+						<a href="">좋아하는 글 <span class="badge_new"></span></a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				
+				<div class="nest_container g_12">
+
+					<!-- // aside -->
+					<aside class="nest_aside_wrap">
+						<div class="nest_aside_content">
+							<div class="aside_head">
+								<h4 class="title_medium">소개</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body aside_scroller">
+								<div class="aside_comment"><pre>지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다.</pre> 
+								</div>
+							</div>
+						</div>
+						<div class="nest_aside_content aside_minimum">
+							<div class="aside_head">
+								<h4 class="title_medium">저와 만날 수 있는 곳</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body">
+								<ul class="contact_list aside_scroller">
+									<li>
+										<a href="" target="_blank" class="contact_link disabled">
+											<i class="icon icon_link"></i>
+											<span class="els">www.minwho.kr</span>
+										</a>
+									</li>
+									<li>
+										<a href="tel:02-555-3282" class="contact_link">
+											<i class="icon icon_phone"></i>
+											<span class="els">02-555-3282</span>
+										</a>
+									</li>
+									<li>
+										<a href="mailto:﻿" class="contact_link">
+											<i class="icon icon_email"></i>
+											<span class="els">himinwhonepla2021020209000@gail.com</span>
+										</a>
+									</li>
+									<li>
+										<a href="mailto:﻿" class="contact_link">
+											<i class="icon icon_email"></i>
+											<span class="els">himinwhonepla2021020209000@gail.com</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</aside>
+					<!-- aside //-->
+
+					<div class="nest_content">
+						<!-- // snackbar -->
+						<div class="nest_snackbar">
+							<p>오늘은 무슨 일이 있었나요? 소중한 일상을 남겨보세요.</p>
+							<a href="" class="btn btn_bd btn_primary">
+								<span>오늘의 기록</span>
+								<i class="icon icon_edit_p"></i>
+							</a>
+						</div>
+						<!-- snackbar // -->
+						<div class="nest_content_head">
+							<div class="title_medium">오늘의 기록</div>
+							<div class="title_small primary">총 0개</div>
+
+							<ul class="tab_sort">
+								<li tabindex="1" class="active">최신순</li>
+								<li tabindex="1">과거순</li>
+							</ul>
+						</div>
+						<div class="nest_detail_content">
+							<div class="histoy_empty">
+								<h3 class="empty_title">아직 오늘의 기록이 없습니다</h3>
+								<div class="empty_message">오늘의 기록을 작성해 보세요.</div>
+								<a href="" class="empty_direction">오늘의 기록 작성법 알아보기</a>
+							</div>
+						</div>
+						<div class="wiki_footer">
+							<footer id="footer">
+								<div class="footer-inner vw-inner">
+									<div class="ft-company">
+										<div class="ft-company-tit">
+											<div class="ft-logo">
+												<img src="STATIC/img/logo/logo_gray.png">
+											</div>
+											<div class="ft-copyright">
+												COPYRIGHT© NEPLA CORP.<br>
+												ALL RIGHTS RESERVED.
+											</div>
+										</div>
+										<ul class="ft-company-gnb">
+											<li><a href="">서비스 이용약관</a></li>
+											<li><a href="">개인정보 처리방침</a></li>
+										</ul>
+									</div>
+									<div class="ft-company-info">
+										네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+										통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+										주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+										대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+									</div>
+									<ul class="ft-social-list">
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+									</ul>
+								</div>
+							</footer>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="floating_wrap">
+			<div class="vw-inner">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="맨위로" id="pageTop">
+							<img src="STATIC/img/icon/common/icon-page-top.svg" alt="맨위로">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn btn_primary" title="자유글 작성">
+							<img src="STATIC/img/icon/common/icon-floating-04.svg" alt="자유글 작성">
+							<div class="hover_text"><span>자유글<br>작성</span></div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// floating
+		function scrollAni(offset) {
+			window.scrollTo({
+				top: offset,
+				left: 0,
+				behavior: 'smooth',
+			});
+		}
+		let pageTop = document.querySelector('#pageTop'); // 맨위
+		pageTop.addEventListener('click', function(e) {
+			pageIndex = 0;
+            scrollAni(0);              
+        });
+
+	</script>
+</body>
+</html>

@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<title>서면상세_증거목록만들기</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<p class="header_path">2023구합54253 개보위_메타 본사건</p>
+					<div class="header_tools">
+						<button type="button" class="icon_btn">
+							<i class="icon icon_ball"></i>
+						</button>
+						<button type="button" class="icon_btn">
+							<i class="icon icon_app"></i>
+						</button>
+						<button type="button" class="btn btn_mix btn_docs">
+							<i class="icon icon_white icon_help"></i>
+							<span>의견보내기</span>
+						</button>
+					</div>
+					<div class="header_right">
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<p class="profile_name" data-tooltip-content="최주선 법률 자문 변호사">최주선 법률 자문 변호사</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_tool_wrap">
+			<div class="field_pre_area">
+				<span>준비서면_23-1045_개인정보보호위원회_시정명령등처분취소청구의소_2023구합54259_241203_김경환,최주선</span>
+			</div>
+
+			<div class="btn_area">
+				<button type="button" class="btn btn_mix btn_evi">
+					<i class="icon icon_folder_check"></i>
+					<span>자료풀 관리</span>
+				</button>
+				<button type="button" class="btn btn_mix btn_docs">
+					<i class="icon icon_docs_edit"></i>
+					<span>서면 관리</span>
+				</button>
+				<button type="button" class="btn btn_mix btn_purple2">
+					<i class="icon icon_docs_save"></i>
+					<span>서면 저장</span>
+				</button>
+				<button type="button" class="btn btn_mix btn_green">
+					<i class="icon icon_docs_download"></i>
+					<span>다운로드</span>
+				</button>
+			</div>
+		</div>
+		<div class="vh_content_wrap">
+
+
+			<!-- edit -->
+			<div class="docs_detail_wrap bg_gray">
+				<!-- editor tools -->
+				<div class="docs_edit_tool">
+				</div>
+				<!-- editor tools // -->
+				<!-- edit content -->
+				<div class="docs_edit_wrap">
+					<!-- edit aside -->
+					<aside class="docs_aside">
+						<div class="docs_aside_head">
+							<div class="field_search_right" data-collapse-item="true">
+								<input type="search" name="" placeholder="증거를 검색하세요.">
+							</div>
+							<button type="button" class="icon_btn" title="접기" aria-expanded="true" id="asideToggleBtn">
+								<i class="icon icon_expand icon_36"></i>
+							</button>
+						</div>
+						<div class="docs_aside_tablist" data-collapse-item="true">
+							<ul>
+								<li class="active">기제풀 자료풀</li>
+								<li>미제출 자료풀</li>
+							</ul>
+						</div>
+						<div class="docs_aside_body" data-collapse-item="true">
+							<div class="docs_upload_list">
+								<div class="docs_upload_title active">
+									<p>갑 제 0호중</p>
+									<i class="icon icon_arrow_down"></i>
+								</div>
+								<ul>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+								</ul>
+							</div>
+							<div class="docs_upload_list">
+								<div class="docs_upload_title active">
+									<p>갑 제 0호중</p>
+									<i class="icon icon_arrow_down"></i>
+								</div>
+								<ul>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+									<li>
+										<input type="" name="" value="갑 제1호증" readonly>
+										<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els">이 사건 심의의결서 텍스트가 길어지면 이 사건 심의의결서 텍스트가 길어지면</p>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</aside>
+					<!-- edit aside // -->
+
+					<!-- edit conent -->
+					<div class="docs_edit_content">
+						<div class="edit_written">
+							<div class="edit_written_tool">
+								<button type="button">
+									<i class="icon icon_docs"></i>
+									<span>소장</span>
+								</button>
+								<button type="button">
+									<i class="icon icon_docs"></i>
+									<span>준비서면</span>
+								</button>
+								<button type="button">
+									<i class="icon icon_18 icon_more"></i>
+									<span>더보기</span>
+								</button>
+							</div>
+							<pre>
+소    장
+ 
+원 고 1. 개인당사자 성명
+    경기 용인시 수지구 도로명 주소
+  2. 법인당사자 명칭
+    경기 용인시 수지구 도로명 주소
+    대표이사 대표이사 성명
+  위 원고들의 소송대리인 법무법인 명칭
+  담당 변호사 담당변호사 성명
+  서울 강남구 도로명 주소
+  전화) 법무법인 전화번호, 팩스) 법무법인 팩스번호
+   
+  *소송대리인이 법률사무소 개인변호사인 경우
+  위 원고들의 소송대리인
+  변호사 변호사 성명
+  서울 강남구 도로명 주소
+  전화) 법무법인 전화번호, 팩스) 법무법인 팩스번호
+   
+피 고 법인당사자 명칭
+  경기 용인시 수지구 도로명 주소
+  대표이사 대표이사 성명
+   
+사건명 (예: 대여금청구의 소, 손해배상(자)청구의 소, 시정명령 등 
+처분 취소청구의 소 등)
+							</pre>
+						</div>
+					</div>
+					<!-- edit conent // -->
+
+
+					<!-- quick menu -->
+					<div class="edit_quick_menu">
+						<ul>
+							<li>
+								<button 
+									type="botton"
+									type="button" 
+									data-tooltip-content="
+										<ul>
+											<li><p>1쪽으로  보기</p></li>
+										</ul>
+									"
+								>
+									<i class="icon icon_quick_page_single"></i>
+								</button>
+							</li>
+							<li>
+								<button 
+									type="botton"
+									type="button" 
+									data-tooltip-content="
+										<ul>
+											<li><p>2쪽으로  보기</p></li>
+										</ul>
+									"
+								>
+									<i class="icon icon_quick_page_half"></i>
+								</button>
+							</li>
+							<li>
+								<button
+									type="botton"
+									type="button" 
+									data-tooltip-content="
+										<ul>
+											<li><p>증거번호 미리만들기</p></li>
+											<li><p>증거목록 만들기</p></li>
+											<li><p>서면 제출 확정하기</p></li>
+										</ul>
+									"
+									id="selectBtn"
+								>
+									<i class="icon icon_quick_notes"></i>
+								</button>
+							</li>
+						</ul>
+					</div>
+					<!-- quick menu //-->
+					<!-- edit evidence pop -->
+					<div class="docs_evidence_widget">
+						<div class="docs_evidence_head">
+							<div class="docs_evidence_head_txt">
+								<i class="icon icon_bang"></i>
+								<div>
+									<h1>추천 증거자료</h1>
+									<p>선택 문단에 대한 AI 추천 증거입니다.</p>
+								</div>
+							</div>
+							<button type="button" class="icon_btn" onclick="evidenceWidget(this)">
+								<i class="icon icon_close icon_36"></i>
+							</button>
+						</div>
+						<div class="docs_evidence_body">
+							<ul class="docs_evidence_list">
+								<li>
+									<div class="evidence_block_item">
+										<div class="evidence_block_head">
+											<span class="docs_evidence">갑 제1호증</span>
+											<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els2">선행사건 판결문 (서울행정법원 2023구합54259)</p>
+										</div>
+										<div class="evidence_block_text">
+											<p>이 증거는 선행사건 판결문으로서, 원고가 자신의 ‘관련’ 정보통신서비스 제공자가 아니라고 주장하였으나 법원이 그 주장을 배척한 내용을 담고 있습니다.</p>
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="evidence_block_item">
+										<div class="evidence_block_head">
+											<span class="docs_evidence">갑 제1호증</span>
+											<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els2">이 사건 의결서</p>
+										</div>
+										<div class="evidence_block_text">
+											<p>이 증거는 선행사건 판결문으로서, 원고가 자신의 ‘관련’ 정보통신서비스 제공자가 아니라고 주장하였으나 법원이 그 주장을 배척한 내용을 담고 있습니다.</p>
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="evidence_block_item">
+										<div class="evidence_block_head">
+											<span class="docs_evidence">갑 제1호증</span>
+											<p data-tooltip-content="툴팁 텍스트" class="docs_upload_subject els2">선행사건 판결문 (서울행정법원 2023구합54259)</p>
+										</div>
+										<div class="evidence_block_text">
+											<p>이 증거는 선행사건 판결문으로서, 원고가 자신의 ‘관련’ 정보통신서비스 제공자가 아니라고 주장하였으나 법원이 그 주장을 배척한 내용을 담고 있습니다.</p>
+										</div>
+										<div class="btn_area">
+											<button type="button" class="btn_mix btn_green2 btn_insert">
+												<span>삽입</span>
+											</button>
+											<button type="button" class="btn_mix btn_orange">
+												<span>메모</span>
+											</button>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<!-- edit evidence pop // -->
+
+					<!-- template widget -->
+					<div class="docs__widget show">
+						<div class="docs__widget__head">
+							<h1>
+								<i class="icon icon_post_add"></i>
+								<span>템플릿</span>
+							</h1>
+							<button type="button" class="icon_btn" onclick="evidenceWidget(this)">
+								<i class="icon icon_close icon_36"></i>
+							</button>
+						</div>
+						<div class="docs__widget__tool">
+							<div class="field_search_right">
+								<input type="search" name="" placeholder="템플릿을 검색하세요.">
+							</div>
+						</div>
+						<div class="docs__widget__body">
+							<div class="docs_template_list">
+								<ul>
+									<li>
+										<div class="accordion_head docs_template_title">
+											<i class="icon icon_arrow_down"></i>
+											<p>추천</p>
+										</div>
+										<div class="accordion_body">
+											<ul class="accordion_depth">
+												<li>
+													<div class="docs_template_title">
+														<i class="icon icon_file_doc"></i>
+														<p>소장</p>
+													</div>
+												</li>
+												<li>
+													<div class="docs_template_title">
+														<i class="icon icon_file_doc"></i>
+														<p>준비서면</p>
+													</div>
+												</li>
+											</ul>
+										</div>
+									</li>
+									<li>
+										<div class="accordion_head docs_template_title">
+											<i class="icon icon_arrow_down"></i>
+											<p>민사 본안사건</p>
+										</div>
+										<div class="accordion_body">
+											<ul class="accordion_depth">
+												<li>
+													<div class="docs_template_title">
+														<i class="icon icon_file_doc"></i>
+														<p>고소장</p>
+													</div>
+												</li>
+											</ul>
+										</div>
+									</li>
+
+									<li>
+										<div class="accordion_head docs_template_title">
+											<i class="icon icon_arrow_down"></i>
+											<p>민사 신청사건</p>
+										</div>
+										<div class="accordion_body">
+											<ul class="accordion_depth">
+												<li>
+													<div class="docs_template_title">
+														<i class="icon icon_file_doc"></i>
+														<p>고소장</p>
+													</div>
+												</li>
+											</ul>
+										</div>
+									</li>
+									<li>
+										<div class="accordion_head docs_template_title">
+											<i class="icon icon_arrow_down"></i>
+											<p>형사 수사단계</p>
+										</div>
+										<div class="accordion_body">
+											<ul class="accordion_depth">
+												<li>
+													<div class="docs_template_title">
+														<i class="icon icon_file_doc"></i>
+														<p>고소장</p>
+													</div>
+												</li>
+											</ul>
+										</div>
+									</li>
+									<li>
+										<div class="accordion_head docs_template_title">
+											<i class="icon icon_arrow_down"></i>
+											<p>형사 법원단계</p>
+										</div>
+										<div class="accordion_body">
+											<ul class="accordion_depth">
+												<li>
+													<div class="docs_template_title">
+														<i class="icon icon_file_doc"></i>
+														<p>고소장</p>
+													</div>
+												</li>
+											</ul>
+										</div>
+									</li>
+								</ul>
+								<div class="btn_area">
+									<button type="button" class="btn btn_primary">
+										<span>+ 템플릿 추가하기</span>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- template widget end -->
+				</div>
+				<!-- edit content // -->
+			</div>
+			<!-- edit // -->
+
+			<!-- selec widget -->
+			<div class="select_widget">
+				<ul>
+					<li data-option="organize">증거번호 정리하기</li>
+					<li data-option="add">증거목록 만들기</li>
+					<li data-option="confirm" onclick="submitConfirmModal()">서면편집 완료하기</li>
+				</ul>
+			</div>
+			<!-- selec widget // -->
+
+		</div>
+	</div>
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 서면 제출 확정하기 -->
+		<div class="modal-content" id="submitConfirmModal">
+			<div class="modal-header">
+				<h1>서면 제출 확정하기</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul left">
+					<li><p>서면 제출을 확정하시면 이 서면에 첨부된 모든 증거자료와 참고자료가 미제출 자료풀에서 기제출 자료풀로 이관됩니다. 
+						<br>서면 제출을 확정하시겠습니까?</p></li>
+					<li><p>자료풀 이관이 완료된 후 취소하시려면 자료풀 관리에서 진행해주세요.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>취소</span>
+				</button>
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>네</span>
+				</button>
+			</div>
+		</div>
+		<!-- 취소확인 // -->
+	</div>
+
+	<!-- template accordion -->
+	<script type="text/javascript">
+		const temp_accordion = document.querySelectorAll(".accordion_head");
+		temp_accordion.forEach(function(el){
+			el.addEventListener("click", function() {
+				el.classList.toggle('active');
+			    slideToggle(el.nextElementSibling, 300); // 300ms 동안 토글
+			})
+		})
+	</script>
+
+	<!-- accordion -->
+	<script type="text/javascript">
+		const accordion = document.querySelectorAll(".docs_upload_title");
+		accordion.forEach(function(el){
+			el.addEventListener("click", function() {
+				el.classList.toggle('active');
+			    slideToggle(el.nextElementSibling, 300); // 300ms 동안 토글
+			})
+		})
+	</script>
+
+	<!-- tooltip -->
+	<script type="text/javascript">
+		// 프로필 이름 
+		let tooltip_name = document.querySelectorAll('.profile_name[data-tooltip-content]');
+		for(target of tooltip_name){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "text2",
+				allowHTML: true, // html 마크업 여부
+				placement: 'bottom-start', // 표시 위치
+		        followCursor: false, // 마우스 커서 팔로우
+		        arrow: false, // 화살표 표시 
+		        content: content,
+		        // trigger: 'click', // 토글 표시
+		    });
+		}
+
+		// 텍스트 
+		let text = document.querySelectorAll('.docs_upload_subject[data-tooltip-content]');
+		for(target of text){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "text2",
+				allowHTML: true, // html 마크업 여부
+				placement: 'bottom-start', // 표시 위치
+		        followCursor: false, // 마우스 커서 팔로우
+		        arrow: false, // 화살표 표시 
+		        content: content,
+		        // trigger: 'click', // 토글 표시
+		    });
+		}
+
+		// quick menu 
+		let quickMenu_tooltip = document.querySelectorAll('.edit_quick_menu button[data-tooltip-content]');
+		for(target of quickMenu_tooltip){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "quick_menu",
+				allowHTML: true, 
+				placement: 'left', 
+		        followCursor: false, 
+		        arrow: false, 
+		        content: content,
+		        // trigger: 'click', // 토글 표시
+		    });
+		}
+	</script>
+	<!-- tooltip // -->
+
+	<!-- docs aside -->
+	<script type="text/javascript">
+		const aside = document.querySelector('.docs_aside');
+		const asideBtn = document.getElementById("asideToggleBtn");
+		asideBtn.addEventListener("click", () => {
+		    const isExpanded = asideBtn.getAttribute("aria-expanded") === "true";
+
+		    asideBtn.setAttribute("aria-expanded", String(!isExpanded));
+		    aside.classList.toggle("aside_collapse", isExpanded);
+		});
+
+		const aside_tablist = document.querySelectorAll('.docs_aside_tablist li');
+		aside_tablist.forEach(item => {
+		    item.addEventListener('click', () => {
+		        aside_tablist.forEach(el => el.classList.remove('active'));
+		        item.classList.add('active');
+		    });
+		});
+
+
+		const subject = document.querySelectorAll('.docs_upload_subject');
+		subject.forEach(item => {
+			item.addEventListener('click', () => {
+			     alert('라이브러리 팝업이 호출됩니다.');
+			});
+		});
+	</script>
+	<!-- docs aside // -->
+
+	<!-- edit -->
+	<script type="text/javascript">
+		const editContent = document.querySelector('.edit_content');
+		const insertBtn = document.querySelectorAll('.btn_insert');
+		const referenceBtn = document.getElementById('referenceBtn');
+
+		let activeElement = null; // 현재 편집 중인 요소
+		let savedRange = null;    // 커서 위치
+
+		// referenceBtn 활성화
+		const updateButtonState = () => {
+		    const sel = window.getSelection();
+		    const hasText = sel && !sel.isCollapsed && editContent.contains(sel.anchorNode);
+		    referenceBtn.disabled = !hasText;		    
+		}
+
+		// edit_content 클릭 이벤트 (event delegation)
+		editContent.addEventListener('click', (e) => {
+		    const target = e.target;
+
+		    // 클릭한 요소를 편집 가능하게 설정
+		    activeElement = target;
+		    activeElement.setAttribute('contenteditable', 'true');
+		    activeElement.focus();
+
+		    // 클릭한 위치 커서 저장
+		    const sel = window.getSelection();
+		    if (sel.rangeCount > 0) {
+		        savedRange = sel.getRangeAt(0).cloneRange();
+		    }
+		});
+
+		// 커서 이동 시 항상 위치 저장
+		editContent.addEventListener('keyup', () => {
+		    const sel = window.getSelection();
+		    if (sel.rangeCount > 0) {
+		        savedRange = sel.getRangeAt(0).cloneRange();
+		    }
+
+		    updateButtonState();
+		});
+
+		editContent.addEventListener('mouseup', () => {
+		    const sel = window.getSelection();
+		    if (sel.rangeCount > 0) {
+		        savedRange = sel.getRangeAt(0).cloneRange();
+		    }
+
+		    updateButtonState();
+		});
+
+		//버튼 클릭 시 텍스트 삽입
+		insertBtn.forEach(el => {
+			el.addEventListener('click', () => {
+				if(!activeElement) return;
+
+			    const parent = el.closest('li'); // 버튼 부모 요소
+			    if (!parent) return;
+
+			    const subjectEl = parent.querySelector('.docs_upload_subject');
+			    if (!subjectEl) return;
+
+			    const textToInsert = subjectEl.textContent.trim();
+
+			    // textNode 생성
+			    const textNode = document.createTextNode(textToInsert);
+
+			    // span 생성 + 클래스 추가
+			    const span = document.createElement('span');
+			    span.classList.add('docs_push_text');
+			    span.appendChild(textNode);
+
+			    if (savedRange) {
+			        // 현재 저장된 커서 위치에 삽입
+			        savedRange.deleteContents(); // 선택된 내용이 있으면 삭제
+			        savedRange.insertNode(span);
+
+			        // 삽입 후 커서 위치 조정 (span 뒤로 이동)
+			        const newRange = document.createRange();
+			        newRange.setStartAfter(span);
+			        newRange.setEndAfter(span);
+
+			        const sel = window.getSelection();
+			        sel.removeAllRanges();
+			        sel.addRange(newRange);
+
+			        // savedRange도 업데이트
+			        savedRange = newRange;
+			    } else if (activeElement) {
+			        // 커서 위치 정보 없으면 끝에 삽입
+			        activeElement.appendChild(span);
+			    }
+
+			    activeElement.focus();
+			});
+		});
+
+		// 페이지 전체 선택 변화 감지 (선택이 다른 곳으로 옮겨지는 경우 대비)
+		document.addEventListener('selectionchange', updateButtonState);
+	</script>
+	<!-- edit // -->
+
+	<!-- select widget -->
+	<script type="text/javascript">
+		// 제출확인
+		const submitConfirmModal = () => {
+			modal.confirm('#submitConfirmModal', function(result) {
+			    if (result) {
+			    	 alert('서면목록 이동');
+			    }
+			});
+		}
+
+		const select = document.querySelector('.select_widget'); // 위젯
+		const selectBtn = document.getElementById('selectBtn');
+
+		const selectWidget = (e) => {
+			select.classList.toggle('show');
+			selectBtn.classList.toggle('active');
+
+			const rect = e.target.getBoundingClientRect();
+			const widgetWidth = select.offsetWidth; // 위젯 높이
+		    const widgetHeight = select.offsetHeight; // 위젯 높이
+
+		    select.style.position = 'absolute';
+		    select.style.top = `${rect.bottom - widgetHeight + window.scrollY}px`; 
+		    select.style.left = `${rect.left - widgetWidth - window.scrollX}px`;
+		}
+
+		selectBtn.addEventListener('click', (e) => {
+		    selectWidget(e);
+		});
+
+		select.addEventListener('click', (e) => {
+		    select.classList.remove('show');
+		    selectBtn.classList.remove('active');
+		});
+
+		document.addEventListener('click', (e) => {
+		    if (!select.contains(e.target) && !selectBtn.contains(e.target)) {
+		        select.classList.remove('show');
+		        selectBtn.classList.remove('active');
+		    }
+		});
+
+		window.addEventListener('resize', () => {
+		    select.classList.remove('show');
+		    selectBtn.classList.remove('active');
+		});
+	</script>
+	<!-- select widget // -->
+
+	<!-- evidence wdiget -->
+	<script type="text/javascript">
+		const evidence_wdiget = document.querySelector('.docs_evidence_widget');
+		const evidenceWidget = () => {
+			evidence_wdiget.classList.toggle('show');
+		}
+	</script>
+	<!-- evidence wdiget// -->
+</body>
+</html>

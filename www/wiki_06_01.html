@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner">
+				<div class="content_tab_wrap">
+					<ul class="content_tab">
+						<li class="active">
+							<a href="">오늘의 전문가</a>
+						</li>
+						<li>
+							<a href="">전체 위키 목록</a>
+						</li>
+					</ul>
+				</div>
+				<div class="wiki_banner_wrap">
+					<h2 class="wiki_banner_tit">오늘의 위키 모음</h2>
+					<div class="swiper-container">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_01.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_02.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_03.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_04.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_05.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_06.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_07.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_08.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_09.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_10.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_11.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/img_wiki_1080_12.png"></a>
+							</div>
+						</div>
+					</div>
+					<div class="swiper-controls">
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+				<div class="wiki_latest_inner">
+					<div class="wiki_latest_col">
+						<h2 class="wiki_latest_tit">실시간 위키 작성 전문가</h2>
+						<div class="wiki_latest_content">
+							<ul class="latest_writer">
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md" href="">
+											<div class="profile_md_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+											<div class="profile-meta">
+												<div class="profile-name text16">양진영 법학교수</div>
+											</div>
+										</a>
+										<a class="latest_feed" href="">
+											<p class="latest_feed_tag"><span class="thema_1c">형사 > 형법범죄와 가중처벌 > 정당방위</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els" data-tooltip-content="자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?">자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+												<span class="latest_feed_time gray">6분전</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md" href="">
+											<div class="profile_md_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+											<div class="profile-meta">
+												<div class="profile-name text16">양진영 법학교수</div>
+											</div>
+										</a>
+										<a class="latest_feed" href="">
+											<p class="latest_feed_tag"><span class="thema_3c">근로·직업·자격 > 노사분쟁</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+												<span class="latest_feed_time gray">6분전</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md" href="">
+											<div class="profile_md_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+											<div class="profile-meta">
+												<div class="profile-name text16">양진영 법학교수</div>
+											</div>
+										</a>
+										<a class="latest_feed" href="">
+											<p class="latest_feed_tag"><span class="thema_4c">형사</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+												<span class="latest_feed_time gray">6분전</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md disabled" href="">
+											<div class="profile_md_thumb" title="프로필 사진">
+												<img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘">
+											</div>
+											<div class="profile-meta">
+												<div class="profile-name text16">전문가, 로펌</div>
+											</div>
+										</a>
+										<a class="latest_feed disabled" href="">
+											<p class="latest_feed_tag"><span>분야</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">위키 타이틀</p>
+												<span class="latest_feed_time gray">작성일자</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md disabled" href="">
+											<div class="profile_md_thumb" title="프로필 사진">
+												<img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘">
+											</div>
+											<div class="profile-meta">
+												<div class="profile-name text16">전문가, 로펌</div>
+											</div>
+										</a>
+										<a class="latest_feed disabled" href="">
+											<p class="latest_feed_tag"><span>분야</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">위키 타이틀</p>
+												<span class="latest_feed_time gray">작성일자</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md disabled" href="">
+											<div class="profile_md_thumb" title="프로필 사진">
+												<img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘">
+											</div>
+											<div class="profile-meta">
+												<div class="profile-name text16">전문가, 로펌</div>
+											</div>
+										</a>
+										<a class="latest_feed disabled" href="">
+											<p class="latest_feed_tag"><span>분야</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">위키 타이틀</p>
+												<span class="latest_feed_time gray">작성일자</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md disabled" href="">
+											<div class="profile_md_thumb" title="프로필 사진">
+												<img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘">
+											</div>
+											<div class="profile-meta">
+												<div class="profile-name text16">전문가, 로펌</div>
+											</div>
+										</a>
+										<a class="latest_feed disabled" href="">
+											<p class="latest_feed_tag"><span>분야</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">위키 타이틀</p>
+												<span class="latest_feed_time gray">작성일자</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md disabled" href="">
+											<div class="profile_md_thumb" title="프로필 사진">
+												<img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘">
+											</div>
+											<div class="profile-meta">
+												<div class="profile-name text16">전문가, 로펌</div>
+											</div>
+										</a>
+										<a class="latest_feed disabled" href="">
+											<p class="latest_feed_tag"><span>분야</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">위키 타이틀</p>
+												<span class="latest_feed_time gray">작성일자</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md disabled" href="">
+											<div class="profile_md_thumb" title="프로필 사진">
+												<img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘">
+											</div>
+											<div class="profile-meta">
+												<div class="profile-name text16">전문가, 로펌</div>
+											</div>
+										</a>
+										<a class="latest_feed disabled" href="">
+											<p class="latest_feed_tag"><span>분야</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">위키 타이틀</p>
+												<span class="latest_feed_time gray">작성일자</span>
+											</div>
+										</a>
+									</div>
+								</li>
+								<li>
+									<div class="latest_writer_row">
+										<a class="profile_md disabled" href="">
+											<div class="profile_md_thumb" title="프로필 사진">
+												<img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘">
+											</div>
+											<div class="profile-meta">
+												<div class="profile-name text16">전문가, 로펌</div>
+											</div>
+										</a>
+										<a class="latest_feed disabled" href="">
+											<p class="latest_feed_tag"><span>분야</span></p>
+											<div class="latest_feed_row">
+												<p class="latest_feed_subject els">위키 타이틀</p>
+												<span class="latest_feed_time gray">작성일자</span>
+											</div>
+										</a>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="wiki_latest_col">
+						<h2 class="wiki_latest_tit">많이 찾은 전문가</h2>
+						<div class="most_content">
+							<div class="most_card">
+								<div class="most_card_row">
+									<a class="profile_hv" href="">
+										<div class="profile_hv_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+										<div class="profile-meta">
+											<div class="profile-name text16">양진영 법학교수</div>
+											<div class="profile-comment" data-tooltip-content="항상 의뢰인의 이익을 위해 최선을 다하겠습니다.">항상 의뢰인의 이익을 위해 최선을 다하겠습니다. </div>
+										</div>
+									</a>
+									<a href="" class="btn btn_rd btn_primary"><span>Nest 바로가기</span><i class="icon icon-arrow-right-p"></i></a>
+								</div>
+								<div class="most_card_row">
+									<a class="most_feed" href="">
+										<p class="most_feed_tag"><span class="thema_1c">형사 &gt; 형법범죄와 가중처벌 &gt; 정당방위</span></p>
+										<div class="most_feed_row">
+											<p class="most_feed_subject els" data-tooltip-content="자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?">자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										</div>
+									</a>
+									<div class="fav_btn">
+										<i class="icon icon_like"></i>
+										<span>52</span>
+									</div>
+								</div>
+							</div>
+							<div class="most_card">
+								<div class="most_card_row">
+									<a class="profile_hv" href="">
+										<div class="profile_hv_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+										<div class="profile-meta">
+											<div class="profile-name text16">양진영 법학교수</div>
+											<div class="profile-comment" data-tooltip-content="항상 의뢰인의 이익을 위해 최선을 다하겠습니다.">항상 의뢰인의 이익을 위해 최선을 다하겠습니다. </div>
+										</div>
+									</a>
+									<a href="" class="btn btn_rd btn_primary"><span>Nest 바로가기</span><i class="icon icon-arrow-right-p"></i></a>
+								</div>
+								<div class="most_card_row">
+									<a class="most_feed" href="">
+										<p class="most_feed_tag"><span class="thema_1c">형사 &gt; 형법범죄와 가중처벌 &gt; 정당방위</span></p>
+										<div class="most_feed_row">
+											<p class="most_feed_subject els" data-tooltip-content="자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?">자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										</div>
+									</a>
+									<div class="fav_btn">
+										<i class="icon icon_like"></i>
+										<span>52</span>
+									</div>
+								</div>
+							</div>
+							<div class="most_card">
+								<div class="most_card_row">
+									<a class="profile_hv" href="">
+										<div class="profile_hv_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+										<div class="profile-meta">
+											<div class="profile-name text16">양진영 법학교수</div>
+											<div class="profile-comment" data-tooltip-content="항상 의뢰인의 이익을 위해 최선을 다하겠습니다.">항상 의뢰인의 이익을 위해 최선을 다하겠습니다. </div>
+										</div>
+									</a>
+									<a href="" class="btn btn_rd btn_primary"><span>Nest 바로가기</span><i class="icon icon-arrow-right-p"></i></a>
+								</div>
+								<div class="most_card_row">
+									<a class="most_feed" href="">
+										<p class="most_feed_tag"><span class="thema_1c">형사 &gt; 형법범죄와 가중처벌 &gt; 정당방위</span></p>
+										<div class="most_feed_row">
+											<p class="most_feed_subject els" data-tooltip-content="자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?">자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										</div>
+									</a>
+									<div class="fav_btn">
+										<i class="icon icon_like"></i>
+										<span>52</span>
+									</div>
+								</div>
+							</div>
+							<div class="most_card">
+								<div class="most_card_row">
+									<a class="profile_hv" href="">
+										<div class="profile_hv_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+										<div class="profile-meta">
+											<div class="profile-name text16">양진영 법학교수</div>
+											<div class="profile-comment" data-tooltip-content="항상 의뢰인의 이익을 위해 최선을 다하겠습니다.">항상 의뢰인의 이익을 위해 최선을 다하겠습니다. </div>
+										</div>
+									</a>
+									<a href="" class="btn btn_rd btn_primary"><span>Nest 바로가기</span><i class="icon icon-arrow-right-p"></i></a>
+								</div>
+								<div class="most_card_row">
+									<a class="most_feed" href="">
+										<p class="most_feed_tag"><span class="thema_1c">형사 &gt; 형법범죄와 가중처벌 &gt; 정당방위</span></p>
+										<div class="most_feed_row">
+											<p class="most_feed_subject els" data-tooltip-content="자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?">자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										</div>
+									</a>
+									<div class="fav_btn">
+										<i class="icon icon_like"></i>
+										<span>52</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let banner_option = {
+			slidesPerGroup: 1,
+			observer: true,
+			observeParents: true,
+			slidesPerView: 4,
+			spaceBetween: 20,
+			navigation: {
+			    nextEl: '.wiki_banner_wrap .swiper-button-next',
+			    prevEl: '.wiki_banner_wrap .swiper-button-prev',
+			},
+		}
+		let banner_swiper = new Swiper(".wiki_banner_wrap .swiper-container", banner_option);
+
+	</script>
+	<script type="text/javascript">
+		let likeBtn = document.querySelectorAll('.fav_btn');
+		(function(){
+			for(const btn of likeBtn){
+				btn.addEventListener('click', function(e){
+					btn.classList.toggle('active');
+				});
+			}
+		})();
+	</script>
+	<script type="text/javascript">
+		let tooltip = document.querySelectorAll('[data-tooltip-content]');
+		console.log(tooltip);
+		for(target of tooltip){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "custom",
+				placement: 'bottom-start',
+		        followCursor: true,
+		        arrow: false,
+		        content: content,
+		    });
+		}
+
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+			
+
+		let categorySwiper_option = {
+			slidesPerGroup: 1,
+			observer: true,
+			observeParents: true,
+			slidesPerView: "auto",
+			freeMode: true,
+			navigation: {
+			    nextEl: '.swiper-button-next',
+			    prevEl: '.swiper-button-prev',
+			},
+		}
+
+		let categorySwiper = new Swiper("#category_tab", categorySwiper_option);
+
+		// 탭 클릭 활성화 이벤트
+		let $categoryTab = $('.category-tab');
+		$categoryTab.on('click', function(e){
+			$this = $(this);
+			$categoryIndex = $this.data('category_index');
+
+			$target = $(`[data-category_index="${$categoryIndex}"]`);
+			$target.removeClass('active');
+			$this.addClass('active');
+		})
+	</script>
+</body>
+</html>

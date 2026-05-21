@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>사건명 검색결과</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<div class="header_search">
+						<input type="search" name="" placeholder="사건, 서면, 자료의 제목 또는 메모 내용을 검색하세요." id="keyWordField">
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 통합검색결과 -->
+			<div class="result_area" style="background: #eee;">
+				<style type="text/css">
+					.btn_mix { padding: 8px 10px; }
+				</style>
+				<div class="vw_inner" style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; max-width: 800px; gap: 20px; margin: 50px auto;">
+					
+
+					<button class="btn">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_default">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_primary">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_second">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_delete">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_gray">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_cancel">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_white">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn btn_white">
+						<span>버튼</span>
+					</button>
+
+					<button class="btn_mix btn_evi">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_docs">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_upload">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_orange">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_orange2">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_green">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_green2">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_purple">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_purple2">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_red">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_blue">
+						<span>버튼</span>
+					</button>
+					<button class="btn_mix btn_blue2">
+						<span>버튼</span>
+					</button>
+			</div>
+			<!-- 통합검색결과 // -->
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// 검색 하이라이트 
+		const instance = new Mark(document.querySelectorAll(".result_list *"));
+		const keyWordField = document.querySelector('#keyWordField');
+
+		// 검색어입력 
+		keyWordField.addEventListener('input', function(e) {
+            let keyword = e.target.value;
+
+            instance.unmark(); // 하이라이트 제거 
+            instance.mark(keyword); // 하이라이트 추가
+        });
+	</script>
+</body>
+</html>

@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/lib/swiper/swiper-bundle.min.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/custom.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+						<li class="active">
+							<a href="">대선</a>
+							<span class="ball"></span>
+						</li>
+					</ul>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<!-- content -->
+			<div class="election_banner">
+				<img src="./STATIC/img/vote/election_background_02.png">
+			</div>
+			
+			<div class="wiki_content">
+				<div class="election_title_wrap">
+					<div>
+						<h2>대한민국 제21대 대통령 선거</h2>
+						<h3>함께 만드는 우리의 미래:<br>공약 비교하고 한 줄 평 쓰기!</h3>
+					</div>
+				</div>
+
+				<div class="election_header_wrap">
+					<div class="election_guide_area">
+						<ul>
+							<li><p>네플라는 법률과 정책 지식을 한눈에 볼 수 있는 지식 플랫폼이에요.</p></li>
+							<li><p>후보별로 공약을 비교하기 쉽게 위키 형태로 나란히 정리 해놓았어요.</p></li>
+							<li><p>공약을 읽고 떠오른 생각을 한 줄 평으로 짧고 간단히 적어주세요.</p></li>
+						</ul>
+						<div class="election_tip">
+							<span>TIP</span>
+							<ul>
+								<li>하단 공유하기 버튼으로 SNS 등에 공유해보세요.</li>
+								<li>하단 좋아요 버튼으로 관심 공약은 북마크 해두고 다시 확인해보세요.</li>
+								<li>공약을 다 본 뒤 "[2025 대선 특집] 후보별 공약 모음 한눈에 살펴보기” 버튼을 누르면 모든 분야 공약 카드를 다시 볼 수 있어요.</li>
+							</ul>
+						</div>
+					</div>
+					<div class="election_vote_wrap">
+						<div class="swiper-container election_vote_list">
+							<ul class="swiper-wrapper">
+								<li class="swiper-slide">
+									<div class="election_vote_card2">
+										<div class="election_vote_profile">
+											<div class="election_vote_thumb">
+												<img src="STATIC/img/vote/profile_thumb_bg.svg">
+											</div>
+											<div class="election_vote_symbol">
+												<img src="STATIC/img/vote/election_symbol_01.svg" alt="민주당">
+											</div>
+											<div class="election_vote_num">기호 1번</div>
+											<div class="election_vote_name">OOO</div>
+										</div>
+										<a href="" class="btn">
+											<span>한 줄 평 작성하기</span>
+											<i class="icon icon_arrow_right"></i>
+										</a>
+									</div>
+								</li>
+								<li class="swiper-slide">
+									<div class="election_vote_card2">
+										<div class="election_vote_profile">
+											<div class="election_vote_thumb">
+												<img src="STATIC/img/vote/profile_thumb_bg.svg">
+											</div>
+											<div class="election_vote_symbol">
+												<img src="STATIC/img/vote/election_symbol_02.svg" alt="국민의힘">
+											</div>
+											<div class="election_vote_num">기호 2번</div>
+											<div class="election_vote_name">OOO</div>
+										</div>
+										<a href="" class="btn">
+											<span>한 줄 평 작성하기</span>
+											<i class="icon icon_arrow_right"></i>
+										</a>
+									</div>
+								</li>
+								<li class="swiper-slide">
+									<div class="election_vote_card2">
+										<div class="election_vote_profile">
+											<div class="election_vote_thumb">
+												<img src="STATIC/img/vote/candidate_03.jpg">
+											</div>
+											<div class="election_vote_symbol">
+												<img src="STATIC/img/vote/election_symbol_03.svg" alt="개혁신당">
+											</div>
+											<div class="election_vote_num">기호 3번</div>
+											<div class="election_vote_name">이준석</div>
+										</div>
+										<a href="" class="btn">
+											<span>한 줄 평 작성하기</span>
+											<i class="icon icon_arrow_right"></i>
+										</a>
+									</div>
+								</li>
+								<li class="swiper-slide">
+									<div class="election_vote_card2">
+										<div class="election_vote_profile">
+											<div class="election_vote_thumb">
+												<img src="STATIC/img/vote/candidate_04.jpg">
+											</div>
+											<div class="election_vote_symbol">
+												<img src="STATIC/img/vote/election_symbol_04.svg" alt="진보당">
+											</div>
+											<div class="election_vote_num">기호 4번</div>
+											<div class="election_vote_name">김재연</div>
+										</div>
+										<a href="" class="btn">
+											<span>한 줄 평 작성하기</span>
+											<i class="icon icon_arrow_right"></i>
+										</a>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="swiper-scrollbar"></div>
+					</div>
+				</div>
+
+				<div class="wiki_detail_content">
+					<div class="wiki_content_access">
+						<i class="icon icon_pin"></i>
+						<p>관리자만 수정 가능한 위키입니다.</p>
+					</div>
+					<h3 class="wiki_content_head">
+						<div class="wiki_content_tit">
+							<a href="" class="thema_3c">1.</a>
+							<p class="char-clamp">
+								더불어민주당 디지털경제 공약
+							</p>
+						</div>
+						<div class="wiki_control">
+							<div class="wiki_pannel">
+								<div class="drop_select wiki_menu">
+									<!-- 선택됨 -->
+									<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+									<!-- 선택됨 -->
+									<!-- 목록 -->
+									<ul class="drop_select_list">
+										<li class="option" data-option="새 탭 열기">새 탭 열기</li>
+										<li class="option" data-option="작성 이력 보기">작성 이력 보기</li>
+										<li class="option" data-option="위키 삭제하기">위키 삭제하기</li>
+									</ul>
+									<!-- 목록 // -->
+								</div>
+							</div>
+						</div>
+					</h3>
+					<div class="wiki_content_depth">
+						<div class="wiki_part_wrap">
+							<div class="wiki_part">
+								<div class="wiki_part_tit">생성자</div>
+								<a class="profile_thumb" href="">
+									<img src="STATIC/img/profile/dump.png">
+								</a>
+							</div>
+						</div>
+						<div class="wiki_detail wiki-ck-content">
+							<!-- 대선  -->
+							<div class="election_table_area">
+								<table class="election_table">
+									<thead>
+										<tr>
+											<th></th>
+											<th>
+												<div class="election_title election_thema_01">
+													<img src="STATIC/img/vote/election_symbol_01.svg" alt="민주당">
+													<span>OOO 후보</span>
+												</div>
+											</th>
+											<th>
+												<div class="election_title election_thema_02">
+													<img src="STATIC/img/vote/election_symbol_02.svg" alt="국민의힘">
+													<span>OOO 후보</span>
+												</div>
+											</th>
+											<th>
+												<div class="election_title election_thema_04">
+													<img src="STATIC/img/vote/election_symbol_03.svg" alt="개혁신당">
+													<span>이준석 후보</span>
+												</div>
+											</th>
+											<th>
+												<div class="election_title election_thema_05">
+													<img src="STATIC/img/vote/election_symbol_04.svg" alt="진보당">
+													<span>김재연 후보</span>
+												</div>
+											</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<th>
+												<p>한줄공약</p>
+											</th>
+											<td>
+												<p>인공지능(AI) 활성화로 세계 디지털 경제의 게임 체인저가 되겠습니다.</p>
+											</td>
+											<td>
+												<p>초격자 · 초연결 · 혁신으로 과학기술 5대 강국으로 도약하겠습니다.</p>
+											</td>
+											<td>
+												<p>초격자 · 초연결 · 혁신으로 과학기술 5대 강국으로 도약하겠습니다.</p>
+											</td>
+											<td>
+												<p>초격자 · 초연결 · 혁신으로 과학기술 5대 강국으로 도약하겠습니다.</p>
+											</td>
+										</tr>
+										<tr>
+											<th>
+												<p>산업진흥</p>
+											</th>
+											<td>
+												<p>AI+X를 넘어 X+AI로 융합산업 활성화</p>
+												<ul>
+													<li>대규모 AI 학습 데이터를 활용한 X+AI 신규 유망 서비스 발굴 및 지원 강화</li>
+													<li>AI 기술 기반의 스타트업 · 벤처기업 활성화 지원 확대</li>
+													<li>AI 기반 사회문제 해결 솔루션 개발·활용</li>
+													<li>특화 산업형 AI 지역집적단지 조성 확대와 입주기업의 사업화 및 AI 응용기술 고도화 지원</li>
+												</ul>
+											</td>
+											<td>
+												<p>국가 난제 해결에 정부 R&D 집중 투자 및 민간 투자 적극 유도</p>
+												<ul>
+													<li>국가 난제(감염병 · 미세먼지 · 저출산 · 탄소중립 · 고령화 등)와 디지털(A|, 반도체, 디스플레이), 바이오 에너지, 모빌리티, 뿌리기술 등 국가전략기술에 대규모 투자</li>
+													<li>관련 분야 민간 투자 적극 유도</li>
+												</ul>
+											</td>
+											<td></td>
+											<td></td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+
+							<!-- 경선  -->
+							<div class="election_table_area" id="table02">
+								<table class="election_table">
+									<thead>
+										<tr>
+											<th>
+												<div class="election_smybol election_thema_01">
+													<img src="STATIC/img/vote/election_symbol_01.svg" alt="민주당">
+												</div>
+											</th>
+											<th>
+												<div class="election_profile election_thema_01">
+													<div class="election_thumb">
+														<img src="STATIC/img/vote/profile_thumb.png">
+													</div>
+													<span>고길동</span>
+												</div>
+											</th>
+											<th>
+												<div class="election_profile election_thema_01">
+													<div class="election_thumb">
+														<img src="STATIC/img/vote/profile_thumb.png">
+													</div>
+													<span>고길동</span>
+												</div>
+											</th>
+											<th>
+												<div class="election_profile election_thema_01">
+													<div class="election_thumb">
+														<img src="STATIC/img/vote/profile_thumb.png">
+													</div>
+													<span>고길동</span>
+												</div>
+											</th>
+											<th>
+												<div class="election_profile election_thema_01">
+													<div class="election_thumb">
+														<img src="STATIC/img/vote/profile_thumb.png">
+													</div>
+													<span>고길동</span>
+												</div>
+											</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<th>
+												<p>한줄공약</p>
+											</th>
+											<td>
+												<p>인공지능(AI) 활성화로 세계 디지털 경제의 게임 체인저가 되겠습니다.</p>
+											</td>
+											<td>
+												<p>초격자 · 초연결 · 혁신으로 과학기술 5대 강국으로 도약하겠습니다.</p>
+											</td>
+											<td>
+												<p>초격자 · 초연결 · 혁신으로 과학기술 5대 강국으로 도약하겠습니다.</p>
+											</td>
+											<td>
+												<p>초격자 · 초연결 · 혁신으로 과학기술 5대 강국으로 도약하겠습니다.</p>
+											</td>
+										</tr>
+										<tr>
+											<th>
+												<p>산업진흥</p>
+											</th>
+											<td>
+												<p>AI+X를 넘어 X+AI로 융합산업 활성화</p>
+												<ul>
+													<li>대규모 AI 학습 데이터를 활용한 X+AI 신규 유망 서비스 발굴 및 지원 강화</li>
+													<li>AI 기술 기반의 스타트업 · 벤처기업 활성화 지원 확대</li>
+													<li>AI 기반 사회문제 해결 솔루션 개발·활용</li>
+													<li>특화 산업형 AI 지역집적단지 조성 확대와 입주기업의 사업화 및 AI 응용기술 고도화 지원</li>
+												</ul>
+											</td>
+											<td>
+												<p>국가 난제 해결에 정부 R&D 집중 투자 및 민간 투자 적극 유도</p>
+												<ul>
+													<li>국가 난제(감염병 · 미세먼지 · 저출산 · 탄소중립 · 고령화 등)와 디지털(A|, 반도체, 디스플레이), 바이오 에너지, 모빌리티, 뿌리기술 등 국가전략기술에 대규모 투자</li>
+													<li>관련 분야 민간 투자 적극 유도</li>
+												</ul>
+											</td>
+											<td></td>
+											<td></td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+							<p>
+								개인정보처리자는&nbsp;개인정보보호법&nbsp;제15조제3항&nbsp;또는&nbsp;제17조제4항에 따라 정보주체의 동의 없이 개인정보를 추가적으로 이용 또는 제공하려면,
+								당초 수집 목적과 관련성이 있는지 여부
+								개인정보를 수집한 정황 또는 처리 관행에 비추어 볼 때 개인정보의 추가적인 이용 또는 제공에 대한 예측 가능성이 있는지 여부
+								정보주체의 이익을 부당하게 침해하는지 여부
+								가명처리 또는 암호화 등 안전성 확보에 필요한 조치를 하였는지 여부
+								를 먼저 고려하여 이 판단기준을 충족한 경우에 한하여 추가적인 이용ㆍ제공을 하여야 한다.
+							</p>
+						</div>
+						<div class="wiki_timeline">최근 작성일시: 1일 전</div>
+						<div class="wiki_detail_tool">
+							<div class="wiki_like_btn">52</div>
+							<div class="wiki_share_btn">공유하기 <i class="icon icon_share"></i></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- content // -->
+
+			<!-- 특집 배너 -->
+			<a class="vote_banner" href="">
+				<p><strong>2025 대선 특집</strong> 각 정당별 후보 공약 살펴보기</p>
+				<i class="icon icon_arrow_right"></i>				
+			</a>
+			<!-- 특집 배너 // -->
+
+			<!-- statistics -->
+			<div class="comment_statistics">
+				<h1>한 줄 평 작성 통계</h1>
+				<div class="comment_statistics_row">
+					<div class="comment_statistics_chart">
+						<h2>한 줄 평 작성 통계</h2>
+						<div class="chart_area" id="pieChart">
+							<svg viewBox="0 0 100 100" width="120px"></svg>
+							<div class="chart_legend"></div>
+						</div>
+					</div>
+					<div class="comment_statistics_chart">
+						<h2>연령대</h2>
+						<div class="chart_area" id="barChart">
+							<svg viewBox="0 0 148 100" width="100%"></svg>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- statistics // -->
+
+			<!-- comment -->
+			<div class="summary_comment_area">
+				<div class="comment_wrap expanded">
+					<div class="comment_write_wrap">
+						<div class="comment_write_head">
+							<div class="comment_write_title">한 줄 평</div>
+							<div class="comment_write_amount">총 45개</div>
+
+							<div class="comment_write_tooltip" id="tooltip">
+								<i class="icon icon_tooltip"></i>
+								<div class="tooltip_box">
+									<strong>공약 한 줄 평 운영정책</strong>
+									<p>욕설·비방 등 법령 위반·권리 침해 한 줄 평은 즉시 삭제·제재하며, 신고·임시조치로 이용자 권리를 보호해 건강한 공약 토론 환경을 만듭니다.</p>
+									<a href="">[자세히 보기]</a>
+								</div>
+							</div>
+							<select>
+								<option>최신순</option>
+								<option>오래된순</option>
+							</select>
+						</div>
+						
+						<div class="summary_comment">
+							<p>한 줄 평을 작성하려면 <strong>로그인</strong> 해주세요.</p>
+							<a href="" class="btn">
+								<span>로그인/회원가입</span>
+								<i class="icon icon_arrow_right"></i>
+							</a>
+						</div>
+
+						<div class="summary_comment">
+							<p>다양한 의견이 존중될 수 있도록 욕설·혐오·비하 표현이나 타인의 권리를 침해하는 내용은 삼가해 주세요.</p>
+							<p>모든 한 줄 평은 작성자 본인이 법적 책임을 지며, 근거를 밝힌 예의 있는 한 줄 평이 건강한 토론 문화를 만듭니다.</p>
+							<button type="button" class="btn">
+								<span>한 줄 평 작성하기</span>
+								<i class="icon icon_arrow_right"></i>
+							</button>
+						</div>
+					</div>
+					<div class="comment_view_wrap">
+						<div class="comment_box">
+							<div class="comment_box_node">
+								<div class="comment_box">
+									<div class="comment_box_head">
+										<div class="comment_author">
+											<a href="" class="profile_md">
+												<div class="profile_md_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</a>
+											<div class="comment_author_row">
+												<div class="profile_name">법률위키좋아님</div>
+												<p class="gray">2024-05-03 11:02</p>
+											</div>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select comment_menu">
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<ul class="drop_select_list">
+													<li class="option" data-option="modify">수정하기</li>
+													<li class="option" data-option="delete">삭제하기</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="comment_box_body">
+										<p>정부‑민간 매칭 펀드 방식이라 실행 가능성이 높아 보여요.</p>
+									</div>
+									<div class="comment_box_tool">
+										<button role="button" class="wiki_like_btn">52</button>
+									</div>
+								</div>
+							</div>
+							<div class="comment_box_node">
+								<div class="comment_box">
+									<div class="comment_box_head">
+										<div class="comment_author">
+											<a href="" class="profile_md">
+												<div class="profile_md_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</a>
+											<div class="comment_author_row">
+												<div class="profile_name">법률위키좋아님</div>
+												<p class="gray">2024-05-03 11:02</p>
+											</div>
+										</div>
+										<div class="wiki_pannel">
+											<div class="drop_select comment_menu">
+												<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+												<ul class="drop_select_list">
+													<li class="option" data-option="modify">수정하기</li>
+													<li class="option" data-option="delete">삭제하기</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="comment_write_form field_count">
+										<div class="comment_input field_input">
+											<textarea placeholder="한 줄 평을 작성해주세요." rows="2" data-maxlength="300" id="countInp"></textarea>
+											<button>게시</button>
+										</div>
+										<div class="field_row">
+											<div class="field_bit">(<span class="current">0</span>/300)</div>
+										</div>
+									</div>
+									<div class="comment_box_tool">
+										<button role="button" class="wiki_like_btn">52</button>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- comment // -->
+
+			<hr>
+			<!-- pacination -->
+			<ul class="wiki_pagination">
+				<li class="wiki_pagination_prev">
+					<button type="button" class="custom-button-prev">
+						<span>이전</span>
+					</button>
+					<a href="">
+						<div class="els2">
+							<span class="thema_3c">1.</span>
+							<span>유럽연합의 인공지능 법률(EU AI ACT) 소개</span>
+						</div>
+					</a>
+				</li>
+				<li class="wiki_pagination_next">
+					<button type="button" class="custom-button-next">
+						<span>다음</span>
+					</button>
+					<a href="">
+						<div class="els2">
+							<span class="thema_3c">3.</span>
+							<span>인공지능(AI) LLM 프롬프트 해킹에 대한 형사처벌</span>
+						</div>
+					</a>
+				</li>
+			</ul>
+			<!-- pacination // -->
+
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="메뉴" id="pageMenu">
+							<img src="STATIC/img/icon/common/icon-bugger.svg" alt="메뉴">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+
+			<div class="vh-foooter-wrap">
+				<ul class="footer-social-list">
+					<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+					<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+					<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+				</ul>
+				<footer id="footer">
+					<div class="footer-inner vw-inner">
+						<div class="ft-company">
+							<ul class="ft-company-gnb">
+								<li><a href="">이용약관</a></li>
+								<li><a href="">개인정보처리방침</a></li>
+								<li><a href="">공지사항</a></li>
+								<li><a href="">고객센터</a></li>
+							</ul>
+							<div class="ft-company-info">
+								<div class="ft-info-tit">네플라 주식회사</div>
+								<div>
+									<span>대표 : 최주선(겸직허가 완료)</span> | <span>사업자등록번호 : 317-86-01949</span>
+									<span> 문의 : <a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 11층</span>
+								</div>
+								<ul>
+									<li>
+										네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+									</li>
+									<li>
+										네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+									</li>
+								</ul>
+							</div>
+							<div class="ft-company-tit">
+								<a class="ft-logo" href="">
+									<img src="STATIC/img/logo/logo_gray.svg">
+								</a>
+								<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+							</div>
+						</div>
+					</div>
+				</footer>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let background_arr = ['election_background_01.png', 'election_background_02.png'];
+		let background_target = document.querySelector('.election_banner')
+		let background_random = (target, arr) => {
+			let path = './STATIC/img/vote/' + arr[Math.floor(Math.random() * arr.length)];
+			target.style.cssText = `background-image: url(${path})`;
+		}
+		background_random(background_target, background_arr);
+
+		let white_tooltip = document.querySelector('#tooltip');
+		let tooltipHanlder = () => {
+			white_tooltip.classList.toggle('open');
+		}
+		white_tooltip.addEventListener('click', tooltipHanlder);
+	</script>
+
+	<!-- chart -->
+	<script type="text/javascript">
+		const pieData = {
+			data : [50, 50],
+			colors : ['#00B796','#FB467C'],
+			labels : ['남성', '여성']
+		} 
+		const pieChart = (target, dataset) => {
+			const total = dataset.data.reduce((a, b) => a + b, 0);
+			const element = document.getElementById(target);
+			const svg = element.querySelector('svg');
+			const legend = element.querySelector('.chart_legend');
+			const strokeWidth = 10;
+			const radius = 50 - (strokeWidth/2);
+			const cx = 50;
+			const cy = 50;
+			const circumference = 2 * Math.PI * radius;
+			let offset = 0;
+
+			dataset.data.forEach((value, i) => {
+				const percent = value / total;
+				const dash = percent * circumference;
+
+				const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+				circle.setAttribute('r', radius);
+				circle.setAttribute('cx', cx);
+				circle.setAttribute('cy', cy);
+				circle.setAttribute('fill', 'none');
+				circle.setAttribute('stroke', dataset.colors[i]);
+				circle.setAttribute('stroke-width', strokeWidth);
+				circle.setAttribute('stroke-dasharray', `${dash} ${circumference - dash}`);
+				circle.setAttribute('stroke-dashoffset', -offset);
+				circle.setAttribute('transform', 'rotate(-90 50 50)'); // 중심도 50,50로 변경
+
+				svg.appendChild(circle);
+				offset += dash;
+
+				const legendItem = document.createElement('div');
+			    legendItem.className = 'legend-item';
+
+			    const colorBox = document.createElement('div');
+			    colorBox.className = 'legend-color';
+			    colorBox.style.color = dataset.colors[i];
+			    colorBox.textContent = dataset.labels[i];
+
+			    const label = document.createElement('div');
+			    label.innerHTML = `<p>${value}</p><p>%</p>`;
+
+			    legendItem.appendChild(colorBox);
+			    legendItem.appendChild(label);
+			    legend.appendChild(legendItem);
+			});
+		}
+		pieChart('pieChart', pieData);
+
+
+		const barData = {
+			data : [20, 35, 50, 15, 80],
+			colors : ['#DCDCDC', '#F5AD22'],
+			labels : ['20대', '30대', '40대', '50대', '60대'],
+		}
+
+		const barChart = (target, dataset) => {
+			const element = document.getElementById(target);
+			const svg = element.querySelector('svg');
+			const chartHeight = 100;
+			const chartWidth = 100; 
+
+			const barWidth = 18;
+			const barGap = 12;  
+			const maxData = Math.max(...dataset.data);
+			const paddingBottom = 14;
+
+			dataset.data.forEach((value, i) => {
+				const barHeight = (value / maxData) * 75;
+				const x = i * (barWidth + barGap) + 5; 
+				const y = chartHeight - barHeight - paddingBottom;
+
+				// 바(bar) - 라운드 추가
+				const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+				rect.setAttribute('x', x);
+				rect.setAttribute('y', y);
+				rect.setAttribute('width', barWidth);
+				rect.setAttribute('height', barHeight);
+				rect.setAttribute('rx', '5'); 
+				rect.setAttribute('ry', '5');
+				if(value === maxData){
+					rect.setAttribute('fill', dataset.colors[1]);
+				} else {
+					rect.setAttribute('fill', dataset.colors[0]);
+				}
+				svg.appendChild(rect);
+
+				const yscale = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+			    yscale.setAttribute('x', x + barWidth / 2); // 막대의 중앙에 위치
+			    yscale.setAttribute('y', y - 3);            // 막대 위쪽으로 이동 (막대의 상단 위에 배치)
+			    yscale.setAttribute('class', 'bar-label');
+			    yscale.textContent = `${value}%`;
+			    svg.appendChild(yscale);
+
+				// x축 라벨 (막대 가로 중앙에 정렬)
+				const xAxisLabel = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+				xAxisLabel.setAttribute('x', x + barWidth / 2); // 막대의 가로 중앙
+				xAxisLabel.setAttribute('y', chartHeight);      // 차트 하단 위치
+				xAxisLabel.setAttribute('class', 'x-axis-label');
+				xAxisLabel.textContent = dataset.labels[i];
+				svg.appendChild(xAxisLabel);
+			});
+		}
+		barChart('barChart', barData);
+	</script>
+
+	<script type="text/javascript">
+		// resize
+		const fieldResizeHeight = (e) => {
+			e.target.style.height = '50px'; //height 초기화
+    		e.target.style.height = e.target.scrollHeight + 'px';
+		}
+		function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+
+			console.log(length == 0);
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+	    let countInp = document.querySelector('#countInp');
+	    countInp.addEventListener("input", inputCount);
+	    countInp.addEventListener("input", fieldResizeHeight);
+	</script>
+
+	<!-- slider -->
+	<script type="text/javascript">
+		let subSlide_arr = [];
+		let subSlide = document.querySelectorAll('.wiki_detial_sub .swiper-container');
+		for (const slide of subSlide) {
+			let slidesPerView, 
+				slidesPerColumn, 
+				slidesPerGroup,
+				spaceBetween;
+
+			// 같이 읽으면 좋은 글
+			if(slide.closest('.wiki_connect_slide')){
+				slidesPerView = 2.4;
+				slidesPerColumn = 1;
+				slidesPerGroup = 1;
+				spaceBetween = 10;
+			}
+
+			// 이 페이지 전문가의 다른 글
+			if(slide.closest('.wiki_expert_slide')){
+				slidesPerView = 1.14;
+				slidesPerColumn = 1;
+				slidesPerGroup = 1;
+				spaceBetween = 10;
+			}
+
+			// 새로 나온 위키
+			if(slide.closest('.wiki_latest_slide')){
+				slidesPerView = 1.1;
+				slidesPerColumn = 3;
+				slidesPerGroup = 3;
+				spaceBetween = 12;
+			}
+
+			let new_swiper = new Swiper(slide, {
+				slidesPerView: slidesPerView,
+			    slidesPerColumn: slidesPerColumn,
+			    slidesPerGroup : slidesPerGroup,
+				spaceBetween: 10,
+				observer: true,
+				observeParents: true,
+				navigation: {
+				    nextEl: slide.closest('.wiki_detial_sub').querySelector('.swiper-button-next'),
+				    prevEl: slide.closest('.wiki_detial_sub').querySelector('.swiper-button-prev'),
+				},
+				pagination: {
+					el: slide.closest('.wiki_detial_sub').querySelector('.swiper-pagination'),
+				},
+			});
+
+			subSlide_arr.push(new_swiper);
+	    }
+	</script>
+	<!-- slider // -->
+
+
+	<!-- modal -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="expert_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">전문가 목록</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-profile-row">
+	    				<p class="modal-profile-label">생성자</p>
+	    				<a href="" class="modal-profile-col">
+	    					<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_info">
+								<p class="profile_name">민후 변호사</p>
+								<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+							</div>
+						</a>
+	    			</div>
+	    			<div class="modal-profile-list">
+	    				<p class="modal-profile-label">기여자</p>
+	    				<ul class="modal-scroll-container">
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment els">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    				</ul>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="etc_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">더보기</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<ul class="modal-etc-menu modal-scroll-container">
+	    				<li><a href="">새 탭 열기</a></li>
+	    				<li><a href="">작성 이력 보기</a></li>
+	    				<li><a href="">링크 복사하기</a></li>
+	    				<li><a href="">삭제</a></li>
+	    			</ul>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="menu_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">목록</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap">
+	    					<div class="category-selected">
+	    						<i class="thema_ball thema_1b"></i>
+	    						<span>형사</span>
+	    					</div>
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_1b"></i>
+	    								<span>형사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_2b"></i>
+	    								<span>민사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_3b"></i>
+	    								<span>ITㆍ정보ㆍ방송통신</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_4b"></i>
+	    								<span>지식재산ㆍ문화ㆍ언론</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_5b"></i>
+	    								<span>근로ㆍ직업ㆍ자격</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_6b"></i>
+	    								<span>금융ㆍ투자ㆍ외국환</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_7b"></i>
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_8b"></i>
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_9b"></i>
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_7b"></i>
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_8b"></i>
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_9b"></i>
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    				<div class="category-selector-wrap">
+	    					<div class="category-selected">
+	    						<span>인공지능ㆍ자율주행</span>
+	    					</div>
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+	    							<li class="category-option">
+	    								<span>인공지능ㆍ자율주행</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>민사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>ITㆍ정보ㆍ방송통신</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>지식재산ㆍ문화ㆍ언론</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>근로ㆍ직업ㆍ자격</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>금융ㆍ투자ㆍ외국환</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    				<div class="categroy-wiki-list">
+	    					<ul>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="categroy-wiki-label">
+		    								<span class="badge badge_gradient">경선특집</span>
+		    								<i class="icon icon_pin"></i>
+		    								<span class="badge badge_red">New</span>
+		    							</div>
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="categroy-wiki-label">
+		    								<span class="badge badge_gradient">경선특집</span>
+		    								<i class="icon icon_pin"></i>
+		    								<span class="badge badge_red">New</span>
+		    							</div>
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+		    						</div>
+	    						</li>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+		    						</div>
+	    						</li>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+		    						</div>
+	    						</li>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+		    						</div>
+	    						</li>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+		    						</div>
+	    						</li>
+	    						<li>
+	    							<div class="categroy-wiki-option">
+		    							<div class="els2">
+	    									<span class="thema_3c">1.</span>
+	    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+		    							</div>
+		    						</div>
+	    						</li>
+	    					</ul>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn cancel">취소</div>
+					<div class="btn btn_primary submit">이동</div>
+				</div>
+	    	</div>
+	    </div>
+
+	    <!-- 공유하기 -->
+	    <div class="modal-content" id="shareWiki" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_wiki_share">
+						<h4 class="text_center">공유하기</h4>
+						<ul class="share_list">
+							<li>
+								<a href="">
+									<i class="icon symbolic_kakao"></i>
+									<p>카카오톡</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i class="icon symbolic_facebook"></i>
+									<p>페이스북</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i class="icon symbolic_twitter"></i>
+									<p>X</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i class="icon symbolic_linkdein"></i>
+									<p>링크드인</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i class="icon symbolic_band"></i>
+									<p>밴드</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i class="icon symbolic_sms"></i>
+									<p>문자</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<i class="icon symbolic_email"></i>
+									<p>이메일</p>
+								</a>
+							</li>
+						</ul>
+						<div class="field_area">
+							<div class="field_request">
+								<div class="field_input">
+									<input type="" name="" required value="https://www.nepla.ai/wiki/민사/민사소송/-일문일답-법인으로-소제기해야-하는데-대표-개인으로-소제기한-경우-정정-방법은-j3wnko65p8y6%EC%99%B8%EA%B5%AD%ED%99%98/%ED%95%80%ED%85%8C%ED%81%AC-%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0/%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0%EC%9D%B4-%EA%B3%BC%EB%8B%A4-%EB%B0%9C%ED%96%89%EB%90%98%EB%A9%B4-%EA%B0%80%EC%B9%98%EA%B0%80-%ED%95%98%EB%9D%BD%ED%95%98%EB%8A%94%EA%B0%80-%EB%B9%84%EC%83%81%EC%9E%A5%EC%BD%94%EC%9D%B8%EC%9D%98-%EA%B0%80%EC%B9%98-%EC%82%B0%EC%A0%95-%EB%B0%A9%EB%B2%95%EC%9D%80-mo59y6xyr81v" id="copyText">
+								</div>
+								<button type="button" class="btn btn_rd btn_primary" id="copyBtn">링크복사</button>
+							</div>
+						</div>
+						<div class="btn_area">
+							<button class="btn btn_primary cancel">닫기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	    <!--  -->
+
+	    <!-- 댓글 메뉴 -->
+	    <div class="modal-content" id="etc_modal2" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">더보기</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<ul class="modal-etc-menu modal-scroll-container">
+	    				<li><a>수정하기</a></li>
+	    				<li><a id="removeBtn">삭제하기</a></li>
+	    			</ul>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+
+	    <!-- 위키 삭제 -->
+	    <div class="modal-content" id="remove_comment" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+					<h2 class="modal-title">한 줄 평을 삭제하시겠습니까?</h2>
+					<div class="modal-body-content">
+						<ul class="list_type_03">
+							<li><p>삭제한 한 줄 평은<span class="primary">복구가 불가능</span>합니다.</p></li>
+						</ul>
+					</div>
+					<div class="btn_area">
+						<div class="btn cancel">취소</div>
+						<button class="btn btn_primary submit">삭제하기</button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+
+	</div>
+
+	<!-- taost -->
+	<div class="taost-container">
+		<div class="taost-content">
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		var vote_swiper = new Swiper(".election_vote_wrap .swiper-container", {
+			slidesPerView: "auto",
+			autoplay: {
+				delay: 5000,
+				disableOnInteraction: false,
+			},
+			scrollbar: {
+				el: ".election_vote_wrap .swiper-scrollbar",
+				hide: false,
+			},
+		});
+
+		let election_header = document.querySelector('.election_title_wrap');
+		let election_offset = window.pageYOffset + election_header.getBoundingClientRect().top - 65;
+
+		window.addEventListener('scroll', function() {
+			console.log(window.scrollY, election_offset)
+			if (window.scrollY >= election_offset) {
+				election_header.classList.add('scrollDown')
+				election_header.style.cssText = 'margin-bottom: 20px';
+			} else {
+				election_header.classList.remove('scrollDown')
+				election_header.style.cssText = 'margin-bottom: 0px';
+			}
+		});
+
+		// comment 더보기
+		_showModal('.comment_menu', '#etc_modal2', null);
+
+	</script>
+
+	<script type="text/javascript">
+		// toast - click remove
+		let toastMessage = new ToastMessage('.taost-content', 2500); // 2.5sec
+		let shareBtn = document.querySelectorAll('.wiki_share_btn');
+		shareBtn.forEach((el, index) => {
+            el.addEventListener('click', function(e) {
+            	let modalId = '#shareWiki';
+            	modalDialog.confirm(modalId, function (res) {
+		            
+		        });
+            }, false);
+        });
+
+		let copyBtn = document.getElementById("copyBtn");
+		let copyText = document.getElementById("copyText");
+		copyBtn.addEventListener('click', function(){
+			window.navigator.clipboard.writeText(copyText.value).then(() => {
+				toastMessage.toastAdd('링크가 복사되었습니다. 링크가 복사되었습니다.', 'success');
+			});
+		})
+	</script>
+	<!-- 공유하기 // -->
+
+	<script type="text/javascript">
+		// 150자 제한 공백 포함
+		String.prototype.tringClamp = function (length) {
+			return this.length > length ? this.substring(0, length) + "..." : this;
+		}
+		let clampTarget = document.querySelector('.char-clamp');
+		clampTarget.innerText = clampTarget.innerText.tringClamp(150);
+	</script>
+	<!-- select js -->
+	<script type="text/javascript">
+
+		function categoryToggle(e){
+			let target = e.currentTarget.closest('.category-selector-wrap');
+			console.log(target);
+			// show & hide
+			if( !target.classList.contains('open')){
+				target.classList.add('open');
+			} else {
+				target.classList.remove('open');
+			}
+		}	
+
+		function optionSelected(e){
+			let parent = e.currentTarget.closest('.category-selector-wrap');
+			let selected = parent.querySelector('.category-selected');
+			let option = e.currentTarget.innerHTML;
+			siblingsRemove(e.currentTarget, 'selected');
+			categoryToggle(e);
+
+			selected.innerHTML = option;
+		}
+		
+		let categorySelect = document.querySelectorAll('.category-selected');
+		let categoryOption = document.querySelectorAll('.category-option');
+		for(const selector of categorySelect){
+			selector.addEventListener('click', categoryToggle);
+		}
+
+		for(const option of categoryOption){
+			option.addEventListener('click', function(e){
+				e.preventDefault();
+				optionSelected(e);
+			});
+		}
+
+
+		let categroy_wiki_list = document.querySelectorAll('.categroy-wiki-list li');
+		for(const menu of categroy_wiki_list){
+			menu.addEventListener('click', function(e){
+				siblingsRemove(menu, 'selected');
+			});
+		}
+	</script>
+
+	<!-- modal js -->
+	<script type="text/javascript">
+		// 전문가 목록
+		_showModal('.wiki_part', '#expert_modal', null);
+
+		// 더보기
+		_showModal('.wiki_menu', '#etc_modal', null);
+
+		// 위키 메뉴
+		_showModal('#pageMenu', '#menu_modal', null)
+
+	</script>
+
+	<script type="text/javascript">
+		// // toast - click remove
+		// let toastMessage = new ToastMessage('.taost-content', 2500); // 2.5sec
+
+		// //  링크 복사
+		// let copyBtn = document.querySelector('.wiki_copy_btn');
+		// copyBtn.addEventListener('click', function(){
+		// 	toastMessage.toastAdd('링크가 복사되었습니다..', 'toast-success');			
+		// })
+
+		// // slider
+		// let expert_swiper = new Swiper("#expert_swiper", {
+		// 	observer: true,
+		// 	observeParents: true,
+		// 	slidesPerView: "auto",
+		// 	navigation: {
+		// 	    prevEl: '.swiper-button-prev',
+		// 	    nextEl: '.swiper-button-next',
+		// 	},
+		// });
+	</script>
+</body>
+</html>

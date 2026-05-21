@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/fileReader.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/election_landing.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+						<li class="active"><a href=""><span>경선</span><span class="badge badge_gradient">NEW</span></a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="법률지식, 법률전문가를 검색하세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="election_landing_area">
+
+				<div class="landing_visual">
+					<div class="landing_background">
+						<img src="STATIC/img/vote/landing_bg.png">
+					</div>
+					<div class="landing_visual_content">
+						<h1>
+							2025 우리의 선택은?<br>
+							공약 비교부터!<br>
+							후보별 공약을 비교하고 평가해주세요
+						</h1>
+					</div>
+					<div class="scroll-down">
+						<div class="scroll-down-button">
+							<img src="STATIC/img/vote/mousewheel.svg" class="bounce">
+							<span>scroll down</span>
+						</div>
+					</div>
+				</div>
+
+				<div class="election_group_area">
+					<div class="title">
+						<h1>대한민국 제21대 대통령 후보 경선 </h1>
+						<p>* 원내 의석수 기준으로 배열</p>
+					</div>
+					<ul class="election_group">
+						<li>
+							<a href="">
+								<img src="STATIC/img/vote/election_symbol_lg_01.png">
+								<h5>더불어민주당</h5>
+								<p>
+									<span>공약 자세히 보기</span>
+									<i class="icon icon-arrow-right"></i>
+								</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<img src="STATIC/img/vote/election_symbol_lg_02.png">
+								<h5>국민의힘</h5>
+								<p>
+									<span>공약 자세히 보기</span>
+									<i class="icon icon-arrow-right"></i>
+								</p>
+							</a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="election_guide">
+					<h2>🚦 공약을 보고 신호등을 켜주세요!</h2>
+					<div class="election_guide_area">
+						<ul>
+							<li>
+								<p>정당별로 경선후보들의 공약을 비교하기 쉽게 모아 놓았어요. </p>
+							</li>
+							<li>
+								<p>정당을 선택한 뒤 각 공약마다 빨간불 신호등, 노랑불 신호등, 초록불 신호등을 선택해 켜 주세요. </p>
+							</li>
+							<li>
+								<p>여러분의 의견은 익명으로 정당에 전달돼요. 더 좋은 정책이 모일 수 있게 함께해 주세요!</p>
+							</li>
+						</ul>
+					</div>
+					<div class="election_vote_wrap">
+						<div class="election_vote_list">
+							<div class="election_vote_card">
+								<div class="election_vote_resulte">
+									<ul class="traffic_light">
+										<li class="on"></li>
+										<li class="on"></li>
+										<li class="on"></li>
+									</ul>
+									<ul class="election_vote_data">
+										<li>
+											<div class="election_vote_bar" style="width: 70%"></div>
+											<p>
+												<span>아쉬워요</span>
+												<span>70%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 17%"></div>
+											<p>
+												<span>무난해요</span>
+												<span>17%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 13%"></div>
+											<p>
+												<span>좋아요</span>
+												<span>13%</span>
+											</p>
+										</li>
+									</ul>
+
+									<div class="election_vote_overlay">
+										<div class="btn btn_primary">
+											<span>평가하기</span>
+											<i class="icon icon-arrow-right-w"></i>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="arrow">
+								<img src="STATIC/img/vote/arrow.png">
+							</div>
+							<div class="election_vote_card">
+								<div class="election_vote_resulte">
+									<ul class="traffic_light">
+										<li class="on"></li>
+										<li></li>
+										<li></li>
+									</ul>
+									<ul class="election_vote_data">
+										<li>
+											<div class="election_vote_bar" style="width: 70%"></div>
+											<p>
+												<span>아쉬워요</span>
+												<span>70%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 17%"></div>
+											<p>
+												<span>무난해요</span>
+												<span>17%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 13%"></div>
+											<p>
+												<span>좋아요</span>
+												<span>13%</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<div class="election_vote_card">
+								<div class="election_vote_resulte">
+									<ul class="traffic_light">
+										<li></li>
+										<li class="on"></li>
+										<li></li>
+									</ul>
+									<ul class="election_vote_data">
+										<li>
+											<div class="election_vote_bar" style="width: 17%"></div>
+											<p>
+												<span>아쉬워요</span>
+												<span>17%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 70%"></div>
+											<p>
+												<span>무난해요</span>
+												<span>70%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 13%"></div>
+											<p>
+												<span>좋아요</span>
+												<span>13%</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<div class="election_vote_card">
+								<div class="election_vote_resulte">
+									<ul class="traffic_light">
+										<li></li>
+										<li></li>
+										<li class="on"></li>
+									</ul>
+									<ul class="election_vote_data">
+										<li>
+											<div class="election_vote_bar" style="width: 17%"></div>
+											<p>
+												<span>아쉬워요</span>
+												<span>17%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 13%"></div>
+											<p>
+												<span>무난해요</span>
+												<span>13%</span>
+											</p>
+										</li>
+										<li>
+											<div class="election_vote_bar" style="width: 70%"></div>
+											<p>
+												<span>좋아요</span>
+												<span>70%</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="landing_visual">
+					<div class="landing_background">
+						<img src="STATIC/img/vote/landing_bg.png">
+					</div>
+					<div class="landing_visual_content">
+						<pre>
+							위 공약 비교 및 평가를 위해 게시되는 정보는  
+							각 정당 및 후보가 발표한 공식자료를 그대로 사용합니다.
+							따라서 공식자료 이외의 출처에 근거하여서는 게시 정보가 수정되지 않으며,  
+							공약 내용이 변경되거나 보완될 시에는,  
+							네플라 회원이 공식자료 자체의 변경을 제보하여 주시는 경우 등과 같이  
+							확정적인 근거가 있는 경우에 한하여, 공약 정보의 수정이 있을 수 있습니다.
+							이에 따라 공약 정보가 수정되는 경우에는, 수정된 공약에 대해 새로운 평가를 할 수 있도록  
+							기존에 평가에 참여한 회원들에게 알림을 보내드립니다.
+						</pre>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선(겸직허가 완료) | 사업자등록번호 : 317-86-01949<br>
+							문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a> | 주소 : 서울특별시 강남구 테헤란로134 11층
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+				<div class="ft-doc vw-inner">
+					<p>
+						네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. <br>
+						회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+					</p>
+					<p>
+						네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. <br>
+						회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+					</p>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+</body>
+</html>

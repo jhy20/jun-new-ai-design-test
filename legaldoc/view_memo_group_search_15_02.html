@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>메모 모아 보기</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 사건 생성 -->
+			<div class="memo_group_area bg_gray">
+				<div class="memo_group">
+					<h1>이 사건의 자료풀에 저장된 자료별 메모 보기</h1>
+					<div class="field_search">
+						<input type="search" name="" placeholder="search">
+  					</div>
+
+  					<h2>기제출 자료풀</h2>
+  					<div class="memo_group_row">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_label">
+									<span><mask>갑</mask> 제1호증의 1</span><span>“<mask>갑</mask>” 증거 파일명 노출</span>
+								</div>						
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<p class="field_readonly">“<mask>갑</mask>”기제출 자료풀의 자료번호 순으로 노출</p>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>“갑”텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+					<div class="memo_group_row">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_label">
+									<span><mask>갑</mask> 제1호증의 1</span><span>“<mask>갑</mask>” 증거 파일명 노출</span>
+								</div>						
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<p class="field_readonly">“<mask>갑</mask>”기제출 자료풀의 자료번호 순으로 노출</p>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+
+					<h2>미제출 자료풀</h2>
+					<div class="memo_group_row">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_label">
+									<span><mask>갑</mask> 제1호증의 1</span><span>“<mask>갑</mask>” 증거 파일명 노출</span>
+								</div>						
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<p class="field_readonly">“<mask>갑</mask>”기제출 자료풀의 자료번호 순으로 노출</p>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+					<div class="memo_group_row">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_label">
+									<span><mask>갑</mask> 제1호증의 1</span><span>“<mask>갑</mask>” 증거 파일명 노출</span>
+								</div>						
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<p class="field_readonly">“<mask>갑</mask>”기제출 자료풀의 자료번호 순으로 노출</p>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- 새 사건 생성 // -->
+		</div>
+	</div>
+</body>
+</html>

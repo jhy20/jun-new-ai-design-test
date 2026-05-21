@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>결제내역</title>
+</head>
+<body class="sub_page">
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+					<div class="header_right">
+						<button type="button" class="btn btn_primary">
+							<span>리걸독스 와이즈 시작하기</span>
+						</button>
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<p class="profile_name" data-tooltip-content="최주선 법률 자문 변호사">최주선 법률 자문 변호사</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<div class="sub_content_wrap">
+				<div class="sub_content_inner vw_inner">
+					<aside class="sub_aside">
+						<div class="sub_aside_menu">
+							<h1 class="sub_aside_title">내 구독 관리</h1>
+							<ul class="sub_side_ul">
+								<li>구독정보</li>
+								<li>결제하기</li>
+								<li class="active">결제내역</li>
+								<li>구성원 관리</li>
+							</ul>
+						</div>
+					</aside>
+					<div class="sub_content">
+						<div class="sub_content_title">
+							<h1>결제내역</h1>
+							<div class="sub_content_title_desc">
+								<p>계좌 이체의 경우 입금이 확인되면 거래 담당자님에게 구독 안내 연락을 드립니다.</p>
+								<span id="copyText" hidden>279601-04-204766</span>
+								<button type="button" class="link_btn" onclick="copyClipBoard('copyText')">
+									<span>결제 계좌번호 복사</span>
+								</button>
+							</div>
+						</div>
+						<div class="sub_table sub_pament_table">
+							<table>
+								<colgroup>
+									<col width="70px">
+									<col width="">
+									<col width="167px">
+									<col width="100px">
+									<col width="167px">
+									<col width="120px">
+								</colgroup>
+								<thead>
+									<th>순번</th>
+									<th>상품명</th>
+									<th>결제일시</th>
+									<th>결제 수단</th>
+									<th>결제금액</th>
+									<th>결제상태</th>
+								</thead>
+								<tbody>
+									<tr>
+										<td><span>230</span></td>
+										<td><p>기관회원 월 구독(출시 기념 할인)(출시 기념 할인)</p></td>
+										<td><span>2025-01-01 10:00</span></td>
+										<td><span>계좌 이체</span></td>
+										<td><span>49,900</span></td>
+										<td><span>입금대기</span></td>
+									</tr>
+									<tr>
+										<td><span>230</span></td>
+										<td><p>기관회원 월 구독(출시 기념 할인</p></td>
+										<td><span>2025-01-01 10:00</span></td>
+										<td><span>계좌 이체</span></td>
+										<td><span>49,900</span></td>
+										<td><span class="red">결제실패</span></td>
+									</tr>
+									<tr>
+										<td><span>230</span></td>
+										<td><p>기관회원 월 구독(출시 기념 할인</p></td>
+										<td><span>2025-01-01 10:00</span></td>
+										<td><span>계좌 이체</span></td>
+										<td><span>49,900</span></td>
+										<td><span class="primary underline">결제완료</span></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="sub_pagination">
+							<ul>
+								<li class="disabled"><i class="icon icon_paginate_left"></i></li>
+								<li class="active">1</li>
+								<li>2</li>
+								<li>3</li>
+								<li>4</li>
+								<li>5</li>
+								<li>6</li>
+								<li>7</li>
+								<li>8</li>
+								<li>9</li>
+								<li>10</li>
+								<li><i class="icon icon_paginate_right"></i></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh_footer_wrap">
+			<footer id="footer">
+				<div class="footer_inner vw_inner">
+					<div class="footer_row">
+						<div class="footer_info">
+							<div class="footer_info_tit">
+								<div class="footer_logo">
+									<img src="STATIC/img/logo/logo_nepla.svg">
+								</div>
+								<div class="footer_copyright">
+									COPYRIGHT© NEPLA Co., Ltd.<br>
+									ALL RIGHTS RESERVED.
+								</div>
+							</div>
+							<ul class="footer_info_gnb">
+								<li><a href="">서비스 이용약관</a></li>
+								<li><a href="">개인정보 처리방침</a></li>
+							</ul>
+							<address class="footer_info_address">
+								네플라 주식회사 | 대표 : 최주선(겸직허가 완료) | 사업자등록번호 : 317-86-01949<br>
+								문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a> | 주소 : 서울특별시 강남구 테헤란로134 11층
+							</address>
+						</div>
+						<div class="footer_menu">
+							<div class="footer_menu_tit">
+								<span>공지사항</span>
+								<i class="icon icon_arrow_right"></i>
+							</div>
+							<ul>
+								<li>
+									<a href="">
+										<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+										<p class="date">2023.10.17</p>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="subject">자율주행 트럭 시범 운영,운송 업계의 변화 시작</p>
+										<p class="date">2023.10.17</p>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="subject">양자 컴퓨팅의 상용화,문제 해결 속도 지수적으로 증가</p>
+										<p class="date">2023.10.17</p>
+									</a>
+								</li>
+							</ul>
+						</div>
+						<div class="footer_menu">
+							<div class="footer_menu_tit">고객센터</div>
+							<ul>
+								<li><a href="">네플라 이용가이드</a></li>
+								<li><a href="">자주 묻는 질문</a></li>
+							</ul>
+						</div>
+						<ul class="footer_social">
+							<li><a href="" alt="카카오톡"><i class="icon icon_28 icon_social_kakaotalk"></i></a></li>
+							<li><a href="" alt="트위터X"><i class="icon icon_social_twitter"></i></a></li>
+							<li><a href="" alt="인스타그램"><i class="icon icon_social_instagram"></i></a></li>
+							<li><a href="" alt="링크드인"><i class="icon icon_social_linkdein"></i></a></li>
+						</ul>
+					</div>
+					<div class="footer_row">
+						<div class="footer_policy">
+							네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. <br>
+							회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.<br>
+							<br>
+							네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. <br>
+							회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- toast -->
+	<div class="taost-container">
+		<div class="taost-content">
+		</div>
+	</div>
+	<!-- toast // -->
+
+	<script type="text/javascript">
+		// toast
+		let toastMessage = new ToastMessage('.taost-content', 2500); // 2.5sec
+
+		// 복사
+		const copyClipBoard = (id) => {
+		    if(!id) return toastMessage.toastAdd('not found', 'fail');
+
+		    const text = document.getElementById(id).textContent;
+		    navigator.clipboard.writeText(text).then(() => {
+		        toastMessage.toastAdd('복사되었습니다.', 'success');
+		    }).catch(err => {
+		        toastMessage.toastAdd('실패', 'fail');
+		    });
+		}
+
+	</script>
+</body>
+</html>

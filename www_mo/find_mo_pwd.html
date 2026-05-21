@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign_container">
+				<div class="sign_content">
+					<div class="sign_header">
+						<h1 class="sign_header_title">비밀번호 찾기</h1>
+						<div class="sign_header_alert">
+							가입 시 등록하신 아이디(이메일) 입력 후<br>
+							휴대전화번호로 본인 인증해주세요.<br>
+							비밀번호 재설정 이메일을 보내드립니다.
+						</div>
+					</div>
+					<form class="" novalidate onsubmit="return validCheck(this)" id="form">
+						<div class="form_fields">
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_text">아이디</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="email" placeholder="아이디(이메일)를 입력해주세요" required>
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_text"><b>휴대전화번호</b>  <span class="gray">※기관회원은 담당자 휴대전화번호</span></span>
+								</div>
+								<div class="field_request">
+									<div class="field_input">
+										<input type="" name="" placeholder="01012345678">
+									</div>
+									<button type="button" class="btn btn_rd btn_primary" id="vertifyBtn">인증번호 전송</button>
+								</div>
+								<div class="field_request" aria-hidden="true" id="verifyField">
+									<div class="field_input">
+										<input type="" name="code" placeholder="인증번호">
+										<div class="field_timer">00:00</div>
+									</div>
+									<button type="button" class="btn btn_rd btn_primary" id="vertifyBtn2">인증번호 확인</button>
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+						</div>
+						<div class="btn_area">
+							<button class="btn btn_primary btn_lg" type="submit" id="submitBtn" disabled><span>이메일로 받기</span> <i class="icon icon_arrow_right_w"></i></button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let vertifyBtn = document.querySelector('#vertifyBtn'); // 인증번호 요청
+		let vertifyBtn2 = document.querySelector('#vertifyBtn2');  // 인증번호 확인
+		let vertifyField = document.querySelector('#verifyField'); // 인증번호 입력
+
+		// timeout callback
+		function TimerAlert(){
+			alert('인증시간 초과');
+			ariaHandler(vertifyField, 'hidden', 'true');
+		}
+		// 인증번호 요청
+		vertifyBtn.addEventListener('click', function(e) {
+			vertifyBtn.innerText = '인증번호 재전송';
+			ariaHandler(vertifyField, 'hidden', 'false');
+			validTimer(vertifyBtn, vertifyField, 300, TimerAlert);
+		});
+
+		// 인증확인.
+		vertifyBtn2.addEventListener('click', function(e) {
+			let field = vertifyBtn2.previousElementSibling;
+			let input = field.querySelector('input');
+			let getvalue = '인증코드'; // get api code
+			let vertify = _valid(input.name, input.value, getvalue);
+
+			if(vertify){
+				vertifySuccess(vertifyBtn.previousElementSibling);
+				vertifyBtn.innerText = '인증완료';
+				vertifyBtn.disabled = true;
+			} else {
+				vertifyfailed(vertifyBtn2.previousElementSibling);
+				vertifyBtn.disabled = false;
+			}
+			ariaHandler(vertifyField, 'hidden', vertify);
+		});
+	</script>
+</body>
+</html>

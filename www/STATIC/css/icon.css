@@ -1,0 +1,180 @@
+.icon { flex-shrink: 0; display: flex; justify-content: center; align-items: center; }
+.icon:before { content: ""; display: block; background-repeat: no-repeat; background-position: center; background-size: contain; width: 1em; height: 1em; max-width: 100%; max-height: 100%; }
+.icon img { width: 1em; height: 1em; }
+.icon-14 { font-size: 14px; }
+.icon-24 { font-size: 24px !important; }
+.icon_black { filter: brightness(0); -webkit-filter: brightness(0); }
+
+.page_prev:before {  background-image: url(../img/icon/common/pagination_prev.svg);  }
+.page_next:before {  background-image: url(../img/icon/common/pagination_next.svg);  }
+
+
+/* symbol */
+.symbol-kakao:before { background-image: url(../img/icon/common/symbol-kakao.svg); border-radius: 50%; }
+.symbol-google:before { background-image: url(../img/icon/common/symbol-google.svg); border-radius: 50%; }
+.symbol-naver:before { background-image: url(../img/icon/common/symbol-naver.svg); border-radius: 50%; }
+
+/* arrow */
+.icon-arrow-down:before { background-image: url(../img/icon/common/arrow-down.svg); }
+.icon-arrow-down-w:before { background-image: url(../img/icon/common/arrow-down-white.svg); }
+.icon-arrow-down-p:before { background-image: url(../img/icon/common/arrow-down-p.svg); }
+.icon-arrow-left:before { background-image: url(../img/icon/common/arrow-left.svg); }
+.icon-arrow-left-w:before { background-image: url(../img/icon/common/arrow-left-white.svg); }
+.icon-arrow-left-g:before { background-image: url(../img/icon/common/arrow-left-gray.svg); background-position: left center; }
+.icon-arrow-right:before { background-image: url(../img/icon/common/arrow-right.svg); }
+.icon-arrow-right-w:before { background-image: url(../img/icon/common/arrow-right-white.svg); background-position: right center; }
+.icon-arrow-right-g:before { background-image: url(../img/icon/common/arrow-right-gray.svg); width: 0.5em; }
+.icon-arrow-right-p:before { background-image: url(../img/icon/common/arrow-right-primary.svg); }
+.icon_arrow_link:before { background-image: url(../img/icon/common/icon-arrow-link.svg); }
+.icon_anchor_left_g:before { background-image: url(../img/icon/common/anchor-left-gray.svg);}
+.icon-drop-down:before { background-image: url(../img/icon/common/icon-drop-down.svg); }
+.icon-drop-right:before { background-image: url(../img/icon/common/icon-drop-right.svg); }
+
+/*tools */
+.icon_loading:before { background-image: url(../img/icon/common/icon-loading.svg); } 
+.icon_not_found:before { background-image: url(../img/icon/common/icon-not-found.svg); } 
+.icon_clip:before { background-image: url(../img/icon/common/icon-clip.svg); } 
+.icon_download:before { background-image: url(../img/icon/common/icon-download.svg); } 
+.icon_bugger:before { background-image: url(../img/icon/common/icon-bugger.svg); } 
+.icon_remove:before { background-image: url(../img/icon/common/icon-remove-gray.svg); } 
+.icon_remove_b:before { background-image: url(../img/icon/common/icon-remove.svg); } 
+.icon_remove_w:before { background-image: url(../img/icon/common/icon-remove-white.svg); } 
+.icon_add_w:before { background-image: url(../img/icon/common/icon-add-white.svg); width: 0.5em; }
+.icon_add_p:before { background-image: url(../img/icon/common/icon-add-primary.svg); width: 0.5em; }
+.icon-info:before { background-image: url(../img/icon/common/icon-info.svg); }
+.icon-info-p:before { background-image: url(../img/icon/common/icon-info-primary.svg); }
+.icon-fail:before { background-image: url(../img/icon/common/icon-fail.svg); }
+.icon-success:before { background-image: url(../img/icon/common/icon-success.svg); }
+.icon_etc_g:before { background-image: url(../img/icon/common/icon-etc-gray.svg); }
+.icon_add2:before { background-image: url(../img/icon/common/icon-add2.svg); }
+.icon_add2_p:before { background-image: url(../img/icon/common/icon-add2-primary.svg); }
+.icon_edit_w:before { background-image: url(../img/icon/common/icon-edit-white.svg); }
+.icon_edit_g:before { background-image: url(../img/icon/common/icon-edit-gray.svg); }
+.icon_edit_p:before { background-image: url(../img/icon/common/icon-edit-primary.svg); }
+.icon_edit_wiki:before { background-image: url(../img/icon/common/icon-edit-wiki.svg); }
+.icon_delete_wiki:before { background-image: url(../img/icon/common/icon-delete-wiki.svg); }
+.icon_selec_down:before { background-image: url(../img/icon/common/icon-select-down.svg); }
+.icon_law_01:before { background-image: url(../img/icon/common/icon-law-01.svg); }
+.icon_law_02:before { background-image: url(../img/icon/common/icon-law-02.svg); }
+.icon_refesh:before { background-image: url(../img/icon/common/icon-refesh.svg); }
+.icon_refesh_g:before { background-image: url(../img/icon/common/icon-refesh-gray.svg); }
+.icon_like:before { background-image: url(../img/icon/common/icon-like.svg); }
+.icon_liked:before { background-image: url(../img/icon/common/icon-like-full.svg); }
+.icon_copy:before { background-image: url(../img/icon/common/icon-copy.svg); }
+.icon_copy_b:before { background-image: url(../img/icon/common/icon-copy-b.svg); }
+.icon_clock:before { background-image: url(../img/icon/common/icon-clock.svg); }
+.icon_gear_p:before { background-image: url(../img/icon/common/icon-gear-p.svg); }
+.icon_link:before { background-image: url(../img/icon/common/icon-link.svg); }
+.icon_fax:before { background-image: url(../img/icon/common/icon-fax.svg); }
+.icon_phone:before { background-image: url(../img/icon/common/icon-phone.svg); }
+.icon_cellphone:before { background-image: url(../img/icon/common/icon-cellphone.svg); }
+.icon_email:before { background-image: url(../img/icon/common/icon-email.svg); }
+.icon_ping:before { background-image: url(../img/icon/common/icon-ping.svg); }
+.icon_lock:before { background-image: url(../img/icon/common/icon-lock-off.svg); }
+.icon_locked:before { background-image: url(../img/icon/common/icon-lock-on.svg); }
+.icon_comment:before { background-image: url(../img/icon/common/icon-comment.svg); }
+.icon_comment_b:before { background-image: url(../img/icon/common/icon-comment-b.svg); }
+.icon_tooltip:before { background-image: url(../img/icon/common/icon-tooltip.svg); }
+.icon_doc:before { background-image: url(../img/icon/common/icon-document.svg); }
+.icon_quotes:before { background-image: url(../img/icon/common/icon-quotes.svg); }
+.icon_quotes2:before { background-image: url(../img/icon/common/icon-quotes2.svg); }
+.icon_pin:before { background-image: url(../img/icon/common/icon-pin.svg); }
+.icon_share:before { background-image: url(../img/icon/common/icon-share.svg); }
+.icon_headphone:before { background-image: url(../img/icon/common/icon-headphone.svg); }
+.icon_phone_solid:before { background-image: url(../img/icon/common/icon-phone-solid.svg); }
+.icon_email_solid:before { background-image: url(../img/icon/common/icon-email-solid.svg); }
+.icon_kakao_talk:before { background-image: url(../img/icon/common/icon-kakao-talk.svg); }
+.icon_send_capter:before { background-image: url(../img/icon/common/icon-send-capter.svg); }
+.icon_pdf:before { background-image: url(../img/icon/common/icon-pdf.svg); }
+.icon_caption:before { background-image: url(../img/icon/common/icon-caption.svg); } 
+.icon_bookmark:before { background-image: url(../img/icon/common/icon-bookmark.svg); } 
+.icon_docs:before { background-image: url(../img/icon/common/icon-docs.svg); } 
+.icon_gavel:before { background-image: url(../img/icon/common/icon-gavel.svg); } 
+.icon_reference:before { background-image: url(../img/icon/common/icon-reference.svg); }
+.icon_checked:before { background-image: url(../img/icon/common/icon-checked.svg); } 
+
+
+.icon_set_phone:before { background-image: url(../img/icon/common/icon-btn-call.svg); background-size: 100%; }
+.icon_set_email:before { background-image: url(../img/icon/common/icon-btn-message.svg); background-size: 100%; }
+.icon_set_kakao:before { background-image: url(../img/icon/common/icon-btn-kakaotalk.svg); background-size: 100%; }
+.icon_set_phone.disabled:before { background-image: url(../img/icon/common/icon-btn-call-disabled.svg); }
+.icon_set_email.disabled:before { background-image: url(../img/icon/common/icon-btn-message-disabled.svg); }
+.icon_set_kakao.disabled:before { background-image: url(../img/icon/common/icon-btn-kakaotalk-disabled.svg); }
+
+
+/* social */
+.icon-social-01:before { background-image: url(../img/icon/common/icon-social-01.svg); }	 /* footer linkedin */
+.icon-social-02:before { background-image: url(../img/icon/common/icon-social-02.svg); }	 /* footer instagram */
+.icon-social-03:before { background-image: url(../img/icon/common/icon-social-03.svg); }	 /* footer twitter x */
+.icon-social-04:before { background-image: url(../img/icon/common/icon-social-04.svg); }	 /* footer kakao x */
+
+
+.icon-blog:before { background-image: url(../img/icon/common/icon-social-blog.svg); } 			 /* naver blog */
+.icon-kakao:before { background-image: url(../img/icon/common/icon-social-kakao.svg); }			 /* kakao talk */
+.icon-facebook:before { background-image: url(../img/icon/common/icon-social-facebook.svg); }	 /* facebook */
+.icon-instagram:before { background-image: url(../img/icon/common/icon-social-instagram.svg); }	 /* instagram fill */
+.icon-linkdein:before { background-image: url(../img/icon/common/icon-social-linkdein.svg); }	 /* nlinkdein */
+.icon-twitter:before { background-image: url(../img/icon/common/icon-social-twitter.svg); } 	 /* twitter */
+.icon-kakao-fill:before { background-image: url(../img/icon/common/icon-kakao-talk-fill.svg); }
+.icon-naver-fill:before { background-image: url(../img/icon/common/icon-naver-fill.svg); }
+.icon-google-fill:before { background-image: url(../img/icon/common/icon-google-fill.svg); }
+
+/* sign type */
+.sign-type-01:before { background-image: url(../img/icon/common/sign-type-default.svg); }
+.sign-type-02:before { background-image: url(../img/icon/common/sign-type-specialty.svg); width: 1.132em; height: 1em; }
+.sign-type-03:before { background-image: url(../img/icon/common/sign-type-law.svg); }
+	
+/*categorty*/
+.category_md_icon:after { content: ""; position: absolute; inset: 0; z-index: 10; background-image: rgba(0,0,0,0); background-size: cover; background-repeat: no-repeat; -webkit-transition: all 0.3s; opacity: 0; visibility: hidden; }
+.category_md_icon:hover:after { opacity: 1; visibility: visible; }
+.category_md_icon[title="형사"]:after { background-image: url(../img/icon/md/icon_1_md_hover.svg); }
+.category_md_icon[title="민사"]:after { background-image: url(../img/icon/md/icon_2_md_hover.svg); }
+.category_md_icon[title="IT·정보·방송통신"]:after { background-image: url(../img/icon/md/icon_3_md_hover.svg); }
+.category_md_icon[title="지식재산·문화·언론"]:after { background-image: url(../img/icon/md/icon_4_md_hover.svg); }
+.category_md_icon[title="근로, 직업과 자격"]:after { background-image: url(../img/icon/md/icon_5_md_hover.svg); }
+.category_md_icon[title="금융ㆍ투자ㆍ외국환"]:after { background-image: url(../img/icon/md/icon_6_md_hover.svg); }
+.category_md_icon[title="기업과 소비자"]:after { background-image: url(../img/icon/md/icon_7_md_hover.svg); }
+.category_md_icon[title="세금"]:after { background-image: url(../img/icon/md/icon_8_md_hover.svg); }
+.category_md_icon[title="농수축산과 동물보호"]:after { background-image: url(../img/icon/md/icon_9_md_hover.svg); }
+.category_md_icon[title="환경과 자원"]:after { background-image: url(../img/icon/md/icon_10_md_hover.svg); }
+.category_md_icon[title="교통과 운송"]:after { background-image: url(../img/icon/md/icon_11_md_hover.svg); }
+.category_md_icon[title="국토와 건설ㆍ부동산"]:after { background-image: url(../img/icon/md/icon_12_md_hover.svg); }
+.category_md_icon[title="주거와 임대차"]:after { background-image: url(../img/icon/md/icon_13_md_hover.svg); }
+.category_md_icon[title="가정과 아동ㆍ청소년"]:after { background-image: url(../img/icon/md/icon_14_md_hover.svg); }
+.category_md_icon[title="복지와 건강"]:after { background-image: url(../img/icon/md/icon_15_md_hover.svg); }
+.category_md_icon[title="학문과 교육"]:after { background-image: url(../img/icon/md/icon_16_md_hover.svg); }
+.category_md_icon[title="입찰ㆍ조달ㆍR&D"]:after { background-image: url(../img/icon/md/icon_17_md_hover.svg); }
+.category_md_icon[title="행정과 안전"]:after { background-image: url(../img/icon/md/icon_18_md_hover.svg); }
+.category_md_icon[title="외교통상ㆍ국적ㆍ출입국"]:after { background-image: url(../img/icon/md/icon_19_md_hover.svg); }
+.category_md_icon[title="국가와 민주주의"]:after { background-image: url(../img/icon/md/icon_20_md_hover.svg); }
+
+/* category active */
+.active .category_md_icon:after { opacity: 1; visibility: visible; }
+.active .category_md_icon[title="형사"]:after { background-image: url(../img/icon/md/icon_1_md_click.svg); }
+.active .category_md_icon[title="민사"]:after { background-image: url(../img/icon/md/icon_2_md_click.svg); }
+.active .category_md_icon[title="IT·정보·방송통신"]:after { background-image: url(../img/icon/md/icon_3_md_click.svg); }
+.active .category_md_icon[title="지식재산·문화·언론"]:after { background-image: url(../img/icon/md/icon_4_md_click.svg); }
+.active .category_md_icon[title="근로, 직업과 자격"]:after { background-image: url(../img/icon/md/icon_5_md_click.svg); }
+.active .category_md_icon[title="금융ㆍ투자ㆍ외국환"]:after { background-image: url(../img/icon/md/icon_6_md_click.svg); }
+.active .category_md_icon[title="기업과 소비자"]:after { background-image: url(../img/icon/md/icon_7_md_click.svg); }
+.active .category_md_icon[title="세금"]:after { background-image: url(../img/icon/md/icon_8_md_click.svg); }
+.active .category_md_icon[title="농수축산과 동물보호"]:after { background-image: url(../img/icon/md/icon_9_md_click.svg); }
+.active .category_md_icon[title="환경과 자원"]:after { background-image: url(../img/icon/md/icon_10_md_click.svg); }
+.active .category_md_icon[title="교통과 운송"]:after { background-image: url(../img/icon/md/icon_11_md_click.svg); }
+.active .category_md_icon[title="국토와 건설ㆍ부동산"]:after { background-image: url(../img/icon/md/icon_12_md_click.svg); }
+.active .category_md_icon[title="주거와 임대차"]:after { background-image: url(../img/icon/md/icon_13_md_click.svg); }
+.active .category_md_icon[title="가정과 아동ㆍ청소년"]:after { background-image: url(../img/icon/md/icon_14_md_click.svg); }
+.active .category_md_icon[title="복지와 건강"]:after { background-image: url(../img/icon/md/icon_15_md_click.svg); }
+.active .category_md_icon[title="학문과 교육"]:after { background-image: url(../img/icon/md/icon_16_md_click.svg); }
+.active .category_md_icon[title="입찰ㆍ조달ㆍR&D"]:after { background-image: url(../img/icon/md/icon_17_md_click.svg); }
+.active .category_md_icon[title="행정과 안전"]:after { background-image: url(../img/icon/md/icon_18_md_click.svg); }
+.active .category_md_icon[title="외교통상ㆍ국적ㆍ출입국"]:after { background-image: url(../img/icon/md/icon_19_md_click.svg); }
+.active .category_md_icon[title="국가와 민주주의"]:after { background-image: url(../img/icon/md/icon_20_md_click.svg); }
+	
+/* */
+.quick_add:before { background-image: url(../img/icon/common/quick-menu-add.svg); }
+.quick_speaker:before { background-image: url(../img/icon/common/quick-menu-speaker.svg); }
+.quick_notice:before { background-image: url(../img/icon/common/quick-menu-notice.svg); }
+.quick_guide:before { background-image: url(../img/icon/common/quick-menu-guide.svg); }
+.quick_favorites:before { background-image: url(../img/icon/common/quick-menu-favorites.svg); }
+

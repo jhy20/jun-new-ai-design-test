@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_beta.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<a href="">전문가 등록</a>
+						<a href="" class="btn btn_primary">로그인/회원가입 <i class="icon icon-arrow-right-w"></i></a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="main-container">
+				<div class="vw-inner">
+					<div class="search-field">
+						<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+						<div class="field-item">
+							<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+							<button title="검색" class="search-field-btn"></button>
+						</div>
+						<ul class="drop_select_list">
+							<li class="option">
+								<p><span>키워드</span> 텍스트</p>
+							</li>
+						</ul>
+						<div class="">
+							<ul>
+								<li></li>
+							</ul>
+						</div>
+					</div>
+					<div class="grid_wrap">
+						<ul class="grid_col grid_03">
+							<li>
+								<a class="project_card" href="">
+									<div class="project_name thema_1c"><span>국가와 민주주의</span></div>
+									<h3 class="project_tit els2" data-tooltip-content="싸움과 정당방위 싸움과 정당방위 싸움과 정당방위 싸움과 정당방위 싸움과 정당방위 정당방위 싸움과 정당방위 정당방위 싸움과 정당방위 정당방위 싸움과 정당방위">
+										싸움과 정당방위 싸움과 정당방위 싸움과 정당방위 싸움과 정당방위 싸움과 정당방위 정당방위 싸움과 정당방위 정당방위 싸움과 정당방위 정당방위 싸움과 정당방위
+									</h3>
+									<div class="project_member">
+										<ul class="profile_group">
+											<li>
+												<div class="profile_thumb" data-tooltip-content="고길동">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+											<li>
+												<div class="profile_thumb" data-tooltip-content="고일동">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+											<li>
+												<div class="profile_thumb" data-tooltip-content="고이동">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+										</ul>
+										<div class="profile_group_total">외 작성자 00명</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a class="project_card" href="">
+									<div class="project_name thema_2c"><span>외교통상ㆍ국적ㆍ출입국</span></div>
+									<h3 class="project_tit els5" data-tooltip-content="임차인이 갱신 임대차기간의 개시 전에 갱신계약의 해지 통지를 한 경우 ‘임대인이 그 통지를 받은 날’의 의미: 실제 그 통지를 받은 날">임차인이 갱신 임대차기간의 개시 전에 갱신계약의 해지 통지를 한 경우 ‘임대인이 그 통지를 받은 날’의 의미: 실제 그 통지를 받은 날</h3>
+									<div class="project_member">
+										<ul class="profile_group">
+											<li>
+												<div class="profile_thumb" data-tooltip-content="고일동">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+										</ul>
+										<div class="profile_group_total">외 작성자 00명</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a class="advertis_card" href="">
+									<div class="advertis_bg">
+										<img src="STATIC/img/banner/advertis_ad_02.jpg" height="248px">
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="grid_col grid_02">
+							<li>
+								<a class="advertis_card" href="">
+									<div class="advertis_bg">
+										<img src="STATIC/img/banner/advertis_ad_01.jpg"  height="188px">
+									</div>
+									<div class="advertis_con">
+										<p>베타테스터가 처음인 분들을 위한 </p>
+										<h2 class="white text_center">@네플라 이용가이드</h2>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a class="project_card advertis_col_3" href="">
+									<div class="project_name thema_3c"><span>기업과 소비자 > 비상장주식회사 > 비상장주식회사</span></div>
+									<h3 class="project_tit els4" data-tooltip-content="효과적인 의사소통을 위한 비언어적 신호">효과적인<br>의사소통을 위한<br>비언어적 신호</h3>
+									<div class="project_member">
+										<ul class="profile_group">
+											<li>
+												<div class="profile_thumb" data-tooltip-content="고일동">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+										</ul>
+										<div class="profile_group_total">외 작성자 00명</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a class="project_card advertis_col_3" href="">
+									<div class="project_name thema_4c"><span>국가와 민주주의</span></div>
+									<h3 class="project_tit els4" data-tooltip-content="자기 계발의 시작 : 5가지 효과적인 습관">자기 계발의 시작 : 5가지 효과적인 습관</h3>
+									<div class="project_member">
+										<ul class="profile_group">
+											<li>
+												<div class="profile_thumb" data-tooltip-content="고일동">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+										</ul>
+										<div class="profile_group_total">외 작성자 00명</div>
+									</div>
+								</a>
+							</li>
+						</ul>
+						<ul class="grid_col grid_01">
+							<li>
+								<a class="advertis_card" href="">
+									<div class="advertis_bg">
+										<img src="STATIC/img/banner/advertis_ad_03.jpg">
+									</div>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="wiki-category-wrap">
+						<h1 class="wiki-category-title text_center">분야별 법률 위키를 찾아보세요</h1>
+						<ul class="wiki-category-list">
+							<li><a href="" >전체</a></li>
+							<li><a href="" >형사</a></li>
+							<li><a href="" >민사</a></li>
+							<li><a href="" >IT·정보·방송통신</a></li>
+							<li><a href="" >지식재산·문화</a></li>
+							<li><a href="" >근로, 직업과 자격</a></li>
+							<li><a href="" >금융·투자·외국환</a></li>
+							<li><a href="" >기업과 소비자</a></li>
+							<li><a href="" >세금</a></li>
+							<li><a href="" >농수축산과 동물보호</a></li>
+							<li><a href="" >환경과 자원</a></li>
+							<li><a href="" >교통과 운송</a></li>
+							<li><a href="" >국토와 건설·부동산</a></li>
+							<li><a href="" >주거와 임대차</a></li>
+							<li><a href="" >가정과 아동·청소년</a></li>
+							<li><a href="" >복지와 건강</a></li>
+							<li><a href="" >학문과 교육</a></li>
+							<li><a href="" >과학과 R&D</a></li>
+							<li><a href="" >행정과 안전</a></li>
+							<li><a href="" >외교와 국적·출입국</a></li>
+							<li><a href="" >국가와 민주주의</a></li>
+						</ul>
+					</div>
+					<div class="category-container">
+						<div class="category-title">
+							<h1 class="text_center">오늘의 전문가를 확인하세요</h1>
+							<a href="" class="text_link">전문가 더보기 <i class="icon icon-arrow-right-g"></i></a>
+						</div>
+						<ul class="category-large-list">
+							<!-- 형사 -->
+							<li>
+								<div class="category-large-card">
+									<a class="category-large-icon" href="" title="카테고리 형사"><img src="STATIC/img/icon/lg/icon_1_lg.svg" alt="형사"></a>
+									<div class="category-large-meta">
+										<div class="category-tab-content">
+											<div class="profile-wrap">
+												<div class="profile_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+												<div class="profile-meta">
+													<div class="profile-name">양진영 법학교수</div>
+													<div class="profile-comment gray" data-tooltip-content="항상 의뢰인의 이익을 위해 최선을 다하겠습니다. ">
+														항상 의뢰인의 이익을 위해 최선을 다하겠습니다. 
+													</div>
+												</div>
+											</div>
+											<ul class="category-wiki-prev">
+												<li>
+													<a href="" data-tooltip-content="자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가?">
+														<p class="subject">자동차관리법위반죄 자동차 튜닝은 합법인가? 자동차관리법위반죄 자동차 튜닝은 합법인가? </p>
+														<p class="date">6분 전</p>
+													</a>
+												</li>
+												<li>
+													<a href="" data-tooltip-content="컴퓨터등사용사기죄 판례 정리">
+														<p class="subject">컴퓨터등사용사기죄 판례 정리</p>
+														<p class="date">어제</p>
+													</a>
+												</li>
+												<li>
+													<a href="" data-tooltip-content="어느 날, 나의 카카오톡 대화내용이 압수수색 대상이 되었다">
+														<p class="subject">어느 날, 나의 카카오톡 대화내용이 압수수색 대상이 되었다</p>
+														<p class="date">2023. 12. 24.</p>
+													</a>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</li>
+							<!-- 민사 -->
+							<li>
+								<div class="category-large-card">
+									<a class="category-large-icon" href="" title="카테고리 민사"><img src="STATIC/img/icon/lg/icon_2_lg.svg" alt="민사"></a>
+									<div class="category-large-meta">
+										<div class="category-tab-content">
+											<div class="profile-wrap">
+												<div class="profile_thumb" title="프로필 사진"><img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘"></div>
+												<div class="profile-meta disabled">
+													<div class="profile-name">전문가가 되어주세요</div>
+													<div class="profile-comment gray" title="전문가가 되어주세요">
+														전문가가 되어주세요
+													</div>
+												</div>
+											</div>
+											<ul class="category-wiki-prev disabled">
+												<li>
+													<a href="">
+														<p class="subject">대표 전문가의 최신 위키글</p>
+														<p class="date">작성일시</p>
+													</a>
+												</li>
+												<li>
+													<a href="">
+														<p class="subject">대표 전문가의 최신 위키글</p>
+														<p class="date">작성일시</p>
+													</a>
+												</li>
+												<li>
+													<a href="">
+														<p class="subject">대표 전문가의 최신 위키글</p>
+														<p class="date">작성일시</p>
+													</a>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</li>
+							<!-- IT·정보·방송통신 -->
+							<li>
+								<div class="category-large-card">
+									<a class="category-large-icon" href="" title="카테고리 IT·정보·방송통신"><img src="STATIC/img/icon/lg/icon_3_lg.svg" alt="IT·정보·방송통신"></a>
+									<div class="category-large-meta">
+										<div class="category-tab-content">
+											<div class="profile-wrap">
+												<div class="profile_thumb" title="프로필 사진"><img src="STATIC/img/icon/common/profitle-thumbnail.svg" alt="프로필 아이콘"></div>
+												<div class="profile-meta disabled">
+													<div class="profile-name">전문가가 되어주세요</div>
+													<div class="profile-comment gray">
+														전문가가 되어주세요
+													</div>
+												</div>
+											</div>
+											<ul class="category-wiki-prev disabled">
+												<li>
+													<a href="">
+														<p class="subject">대표 전문가의 최신 위키글</p>
+														<p class="date">작성일시</p>
+													</a>
+												</li>
+												<li>
+													<a href="">
+														<p class="subject">대표 전문가의 최신 위키글</p>
+														<p class="date">작성일시</p>
+													</a>
+												</li>
+												<li>
+													<a href="">
+														<p class="subject">대표 전문가의 최신 위키글</p>
+														<p class="date">작성일시</p>
+													</a>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+
+		let tooltip = document.querySelectorAll('[data-tooltip-content]');
+		for(target of tooltip){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "custom",
+				placement: 'bottom-start',
+		        followCursor: true,
+		        arrow: false,
+		        content: content,
+		    });
+		}
+
+
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+
+		const searchResult = (e) => {
+			let keyword = e.target.value;
+			let parent = e.target.closest('.search-field');
+			if(keyword.length > 0){
+				parent.classList.add('show');
+			} else {
+				parent.classList.remove('show');
+			}
+		}
+		const searchFocusOut = (e) => {
+			let parent = e.target.closest('.search-field');
+			parent.classList.remove('show');
+		}
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+			searchResult(e);
+        });
+        // focus out 
+        searchField.addEventListener('focusout',searchFocusOut);
+        // focus
+        searchField.addEventListener('focus',searchResult);
+        searchClearBtn.addEventListener('click', searchClear);
+			
+
+		function Rolling(){
+		    let rolling_text = document.querySelectorAll('.project_name span');
+		    for(const target of rolling_text){
+				let parent = target.parentElement;
+				if(parent.offsetWidth < target.offsetWidth){
+					let duration = (target.offsetWidth*2)/70;
+
+					parent.classList.add('rolling');
+					target.style.cssText = `-webkit-animation-duration: ${duration}s; animation-duration: ${duration}s;`;
+					target.after(target.cloneNode(true));
+					target.animate({duration: duration*10000});
+				}
+			}
+		}
+		window.addEventListener('DOMContentLoaded', (event) => {
+		    Rolling();
+		});
+	</script>
+</body>
+</html>

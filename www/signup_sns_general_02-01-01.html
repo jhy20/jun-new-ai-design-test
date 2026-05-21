@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign-container">
+				<div class="sign-header">
+					<a href=""><img src="STATIC/img/logo/logo.png"></a>
+				</div>
+				<div class="sign-content">
+					<div class="login_form_wrap">
+						<div class="pagination-steps">
+							<span class="primary">2</span>/
+							<span>6</span>
+						</div>
+
+						<h1 class="text_center">간편 회원가입으로 쉬운 법률 만나세요.</h1>
+						
+
+						<div class="siginup_sns">
+							<a href="" class="btn btn_sns_kakao">
+								<i class="icon icon-kakao-fill"></i>
+								<span>카카오로 3초만에 시작</span>
+							</a>
+							<a href="" class="btn btn_sns_naver">
+								<i class="icon icon-naver-fill"></i>
+								<span>네이버로 가입하기</span>
+							</a>
+							<a href="" class="btn btn_sns_google">
+								<i class="icon icon-google-fill"></i>
+								<span>구글로 가입하기</span>
+							</a>
+						</div>
+
+						<div class="siginup_sns">
+							<div class="line_text"><span>또는</span></div>
+							<a href="" class="btn btn_rd">
+								<span>이메일로 가입</span>
+							</a>
+						</div>
+						<div class="sign_induce">
+							<p>이미 계정이 있으신가요?</p>
+							<a href="" class="primary">
+								<span>로그인</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let checkboxAll = document.querySelector('input[name=allCheck]');
+		let checkbox = document.querySelectorAll('input[name=terms]');
+		let submitBtn = document.querySelector('#submitBtn');
+		let required = false;
+
+		// 필수 유효성 검증
+		function requiredCheck(){
+			let input = document.querySelectorAll('.required');
+			for (var target of input) {
+				required = target.checked;
+				if(!required){
+					break;
+				}    
+			}
+	        submitBtn.disabled = !required;
+		}
+		// 전체동의
+        checkboxAll.addEventListener('change', function(e){
+        	if(e.target.checked){
+	            checkbox.forEach( function(input){
+		            input.checked = true;
+		        });
+        	}
+        	// 유효성 검증 
+	        requiredCheck();
+        });
+
+        // 개별동의
+		checkbox.forEach( function(input){          
+            input.addEventListener('change', function(e){
+            	// 체크 취소
+	           	if(!e.target.checked){
+		           checkboxAll.checked = false;
+	        	}
+	        	// 유효성 검증 
+	        	requiredCheck();
+	        });
+        });
+	</script>
+	<script type="text/javascript">
+		// key press event
+		let pressInput = document.querySelectorAll('input');
+		const pressHandle = (e) => {
+			let input,value2;
+			input = e.target;
+			if(input.name === 'password_re'){
+				value2 = document.querySelector('input[name=password]').value;
+			} 	
+			_valid(input.name, input.value, value2);
+		}
+		pressInput.forEach( function(input){          
+            input.addEventListener('input', pressHandle);
+        });
+
+		let vertifyBtn = document.querySelector('#vertifyBtn'); // 인증번호 요청
+		let vertifyBtn2 = document.querySelector('#vertifyBtn2');  // 인증번호 확인
+		let vertifyField = document.querySelector('#verifyField'); // 인증번호 입력
+
+		// timeout callback
+		function TimerAlert(){
+			alert('인증시간 초과');
+			ariaHandler(vertifyField, 'hidden', 'true');
+		}
+		// 인증번호 요청
+		vertifyBtn.addEventListener('click', function(e) {
+			vertifyBtn.innerText = '인증번호 재전송';
+			ariaHandler(vertifyField, 'hidden', 'false');
+			validTimer(vertifyBtn, vertifyField, 300, TimerAlert);
+		});
+
+		// 인증확인.
+		vertifyBtn2.addEventListener('click', function(e) {
+			let field = vertifyBtn2.previousElementSibling;
+			let input = field.querySelector('input');
+			let getvalue = '인증코드'; // get api code
+			let vertify = _valid(input.name, input.value, getvalue);
+
+			if(vertify){
+				vertifySuccess(vertifyBtn.previousElementSibling);
+				vertifyBtn.innerText = '인증완료';
+				vertifyBtn.disabled = true;
+			} else {
+				vertifyfailed(vertifyBtn2.previousElementSibling);
+				vertifyBtn.disabled = false;
+			}
+			ariaHandler(vertifyField, 'hidden', vertify);
+		});
+
+
+		// 중복체크 
+		const checkBtn = document.querySelectorAll('.checkBtn');
+		const checkValue = (e) => {
+			let field = e.target.closest('.field_input');
+			let input = field.querySelector('input');
+
+			if(input.name == 'email'){
+				let getvalue = '이메일' // get ajax data
+				let vertify = _valid(input.name, input.value, getvalue);
+				vertify ? vertifySuccess(field):vertifyfailed(field);
+			} else if(input.name == 'nickName'){
+				let getvalue = '닉네임' // get ajax data
+				let vertify = _valid(input.name, input.value, getvalue);
+				vertify ? vertifySuccess(field):vertifyfailed(field);
+			}
+		} 
+
+        // 중복체크
+		checkBtn.forEach( function(btn){          
+            btn.addEventListener('click', checkValue);
+        });
+	</script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_beta.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="nset_edit_container">
+				<!-- <div class="nest_edit_tool"></div> -->
+				<div class="nest_edit_form">
+					<h1 class="nest_edit_subject">
+						<input type="" name="" placeholder="제목을 작성해주세요">
+					</h1>
+					<div class="nest_editor">
+						<textarea placeholder="내용을 작성해주세요 &#10;&#10;※ 본문에 이미지를 여러 개 포함할 경우, 첫 번째 이미지를 대표이미지로 자동 노출합니다"></textarea>
+					</div>
+				
+					<div class="nest_edit_tags">
+						<div class="nest_tags_head">
+							<h4>태그</h4>
+							<span>* 핵심 키워드 3개 이상 입력</span>
+						</div>
+						<div class="select2-tags">
+							<select class="nest_tags_select" multiple="multiple">
+								<option value="Apple">Apple</option>
+							    <option value="Bat">Bat</option>
+							    <option value="Cat">Cat</option>
+							    <option value="Dog">Dog</option>
+							    <option value="View/Exposure">View/Exposure</option>
+							    <option value="Elephant">Elephant</option>
+							    <option value="View / Exposure">View / Exposure</option>
+							    <option value="Dummy - Data">Dummy - Data</option>
+							    <option value="Dummy-Data">Dummy-Data</option>
+							    <option value="Dummy:Data">Dummy:Data</option>
+							    <option value="Dummy(Data)">Dummy(Data)</option> 
+							</select>
+						</div>
+						<script>
+
+							$('.nest_tags_select').select2({
+								theme: "custom-option-select",
+							    tags: true,
+							    placeholder: "태그를 검색하세요",
+							    tokenSeparators: [",", " "],
+							    createTag: function (params) {
+							    	var term = $.trim(params.term);
+								    if (term === '') {
+								      return null;
+								    }
+							        return {
+							            id: term,
+							            text: '새로만들기 '+term,
+							            // add indicator:
+							            newTag : true,
+							        };
+							    }
+							}).on("select2:select", function(e) {
+							    if(e.params.data.newTag){
+							        // append the new option element prenamently:
+							        let replaced_str = e.params.data.text.replace('새로만들기 ', '');
+							        $(this).find('[value="'+e.params.data.id+'"]').replaceWith('<option selected value="'+e.params.data.id+'">'+replaced_str+'</option>');
+							    }
+
+								var element = e.params.data.element;
+								var $element = $(element);
+								$element.detach();
+								$(this).append($element);
+								$(this).trigger("change");
+							});
+
+							$('.select2-search__field').on('focusout', function (e) {
+								if(e.target.value.length == 0){
+									e.target.setAttribute('placeholder', '태그입력');
+								}
+							});
+
+						</script>
+					</div>
+				</div>
+				<div class="nest_edit_form_control">
+					<div class="btn_area">
+						<div class="btn btn_bd ">임시 저장</div>
+						<button class="btn btn_primary" type="submit">작성 완료</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+</body>
+</html>

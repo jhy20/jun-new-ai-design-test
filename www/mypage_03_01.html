@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/fileReader.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				<div class="content_location_wrap">
+					<div class="content_location_current">
+						<div class="hisback">
+							<i class="icon icon_anchor_left_g"></i>
+						</div>
+						<h3>최주선 변호사의 nest</h3>
+					</div>
+				</div>
+				<div class="wiki_container g_12">
+					<aside class="wiki_aside_wrap">
+						<div class="mypage_aside offset3">
+							<div class="aside_tool">
+								<h3 class="wiki_aside_title">내 정보 관리</h3>
+							</div>
+							<ul class="aside_menu">
+								<li class="active"><a href="">회원정보 수정</a></li>
+								<li><a href="">비밀번호 변경</a></li>
+								<li><a href="">동의 현황</a></li>
+							</ul>
+						</div>
+					</aside>
+					<div class="wiki_content">
+						<form class="mypage_wrap" novalidate onsubmit="return validCheck(this)" id="form">
+							<h1 class="text_center">회원정보 수정</h1>
+							<div class="form_fields">
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">아이디</span>
+									</div>
+									<div class="field_input disabled">
+										<input type="" name="email" placeholder="아이디(이메일)를 입력해주세요" required>
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">닉네임</span>
+									</div>
+									<div class="field_input">
+										<input type="" name="nickName" placeholder="닉네임을 입력해주세요" value="유저 닉네임">
+										<button type="button" class="checkBtn">중복확인</button>
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">영문 닉네임</span>
+									</div>
+									<div class="field_input">
+										<input type="" name="nickName" placeholder="영문 닉네임을 입력해주세요" value="유저 영문 닉네임">
+										<button type="button" class="checkBtn">중복확인</button>
+									</div>
+									<div class="invalid_feedback"></div>
+									<div class="field_tooltip">
+									* 영문 대소문자만 가능합니다.<br>
+									* 영문 닉네임은 수정이 불가하니<br>
+									신중하게 입력해주세요.
+								</div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">nest-url</span>
+									</div>
+									<div class="field_input disabled">
+										<input type="" name="" placeholder="URL 주소를 입력해 주세요" required>
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">휴대전화번호</span>
+									</div>
+									<div class="field_request">
+										<div class="field_input">
+											<input type="" name="" placeholder="01012345678" value="01012345678">
+										</div>
+										<button type="button" class="btn btn_rd btn_primary" id="vertifyBtn">인증번호 전송</button>
+									</div>
+									<div class="field_request" aria-hidden="true" id="verifyField">
+										<div class="field_input">
+											<input type="" name="code" placeholder="인증번호">
+											<div class="field_timer">00:00</div>
+										</div>
+										<button type="button" class="btn btn_rd btn_primary" id="vertifyBtn2">인증번호 확인</button>
+									</div>
+									<div class="invalid_feedback"></div>
+								</div>
+
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">프로필</span>
+									</div>
+									<div class="profile_upload" id="img-uploader">
+										<input type="file" name="file01" placeholder="자격증 , 재직증명서, 졸업증명서 등 인증서류 업로드" id="uploader" accept="image/jpeg,image/png">
+										<label class="fileOutput" for="img-uploader">
+											<div class="file-images-prev">
+												<div class="file-images-box">
+													<img src="">
+												</div>
+											</div>
+										</label>
+										<div class="field_tooltip">
+											용량 5MB 이하의<br>
+											jpg, png, pdf 파일만 가능합니다.
+										</div>
+									</div>
+									<div class="invalid_feedback"></div>
+									<script type="text/javascript">
+					    				document.addEventListener('DOMContentLoaded', function(){
+										    let fileImages = new fileReaderJS('#img-uploader',{
+												type: 'images',
+												placeholder: true,
+												max: 1,
+										    });
+										});
+					    			</script>
+								</div>
+
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">직업군</span>
+									</div>
+									<div class="field_input">
+										<select id="select2">
+											<option value="">직업군을 선택해주세요</option>
+											<option selected>변호사</option>
+											<option>판사</option>
+											<option>검사</option>
+											<option>법학교수</option>
+											<option>법학박사</option>
+										</select>
+									</div>
+									<script type="text/javascript">
+										$('#select2').select2({
+											placeholder: '직업을 선택해주세요',
+											minimumResultsForSearch: Infinity,
+										});
+									</script>
+								</div>
+
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">타이틀</span>
+									</div>
+									<div class="field_count">
+										<div class="field_input">
+											<input placeholder="내용을 입력해주세요 (공백포함 150자 이내)" id="countInp" value="항상 의뢰인의 이익을 위해 최선을 다하겠습니다 최선을 다하겠습니" data-maxlength="34">
+										</div>
+										<div class="field_bit">(<span class="current valid">34</span>/34)</div>
+									</div>
+								</div>
+								<div class="field_area">
+									<div class="field_label">
+										<span class="field_label_text">소개글</span>
+									</div>
+									<div class="field_count mypage_comment">
+										<div class="field_input">
+											<textarea placeholder="내용을 입력해주세요 (공백포함 150자 이내)" id="countInp2" data-maxlength="300">지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 지식재산 분야에서 10년 경력을 쌓아온 양진영입니다.  지식재산 분야에서 10년 경력을 쌓아온 양진영입니다.</textarea>
+										</div>
+										<div class="field_bit">(<span class="current valid">102</span>/300)</div>
+									</div>
+								</div>
+							</div>
+							<div class="btn_area">
+								<button class="btn btn_primary" type="submit" id="submitBtn" disabled><span>수정하기</span></button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">
+		// resize
+		const fieldResizeHeight = (e) => {
+			e.target.style.height = '1.7em'; //height 초기화
+    		e.target.style.height = e.target.scrollHeight + 'px';
+		}
+		function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+
+			console.log(length == 0);
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+	    let countInp = document.querySelector('#countInp');
+	    let countInp2 = document.querySelector('#countInp2');
+
+	    countInp.addEventListener("input", inputCount);
+	    countInp2.addEventListener("input", inputCount);
+	    countInp2.addEventListener("input", fieldResizeHeight);
+	</script>
+	<!-- -->
+	<script type="text/javascript">
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+	<script type="text/javascript">
+		// key press event
+		let pressInput = document.querySelectorAll('input');
+		const pressHandle = (e) => {
+			let input,value2;
+			input = e.target;
+			if(input.name === 'password_re'){
+				value2 = document.querySelector('input[name=password]').value;
+			} 	
+			_valid(input.name, input.value, value2);
+		}
+		pressInput.forEach( function(input){          
+            input.addEventListener('input', pressHandle);
+        });
+
+		let vertifyBtn = document.querySelector('#vertifyBtn'); // 인증번호 요청
+		let vertifyBtn2 = document.querySelector('#vertifyBtn2');  // 인증번호 확인
+		let vertifyField = document.querySelector('#verifyField'); // 인증번호 입력
+
+		// timeout callback
+		function TimerAlert(){
+			alert('인증시간 초과');
+			ariaHandler(vertifyField, 'hidden', 'true');
+		}
+		// 인증번호 요청
+		vertifyBtn.addEventListener('click', function(e) {
+			vertifyBtn.innerText = '인증번호 재전송';
+			ariaHandler(vertifyField, 'hidden', 'false');
+			validTimer(vertifyBtn, vertifyField, 300, TimerAlert);
+		});
+
+		// 인증확인.
+		vertifyBtn2.addEventListener('click', function(e) {
+			let field = vertifyBtn2.previousElementSibling;
+			let input = field.querySelector('input');
+			let getvalue = '인증코드'; // get api code
+			let vertify = _valid(input.name, input.value, getvalue);
+
+			if(vertify){
+				vertifySuccess(vertifyBtn.previousElementSibling);
+				vertifyBtn.innerText = '인증완료';
+				vertifyBtn.disabled = true;
+			} else {
+				vertifyfailed(vertifyBtn2.previousElementSibling);
+				vertifyBtn.disabled = false;
+			}
+			ariaHandler(vertifyField, 'hidden', vertify);
+		});
+
+
+		// 중복체크 
+		const checkBtn = document.querySelectorAll('.checkBtn');
+		const checkValue = (e) => {
+			let field = e.target.closest('.field_input');
+			let input = field.querySelector('input');
+
+			if(input.name == 'email'){
+				let getvalue = '이메일' // get ajax data
+				let vertify = _valid(input.name, input.value, getvalue);
+				vertify ? vertifySuccess(field):vertifyfailed(field);
+			} else if(input.name == 'nickName'){
+				let getvalue = '닉네임' // get ajax data
+				let vertify = _valid(input.name, input.value, getvalue);
+				vertify ? vertifySuccess(field):vertifyfailed(field);
+			}
+		} 
+
+        // 중복체크
+		checkBtn.forEach( function(btn){          
+            btn.addEventListener('click', checkValue);
+        });
+	</script>
+</body>
+</html>

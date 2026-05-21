@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign-container">
+				<div class="sign-header">
+					<a href=""><img src="STATIC/img/logo/logo.png"></a>
+				</div>
+				<div class="sign-content">
+					<form class="sign-form-wrap" novalidate onsubmit="return validCheck(this)" id="form">
+						<div class="pagination-steps">
+							<span class="primary">4</span>/
+							<span>4</span>
+						</div>
+						<h1 class="text_center">네플라 가입동기를 선택해주세요</h1>
+						<div class="text16 text_center">가입동기 정보는 오직 서비스 품질 향상을 위한 통계용으로서,<br>선택 즉시 익명화하여 별도 보관되며 회원정보와 연계되지 않습니다.</div>
+						<div class="form_fields">
+							<div class="field_area">
+								<div class="field_input" id="field_select">
+									<select id="select2">
+										<option value="">가입동기를 선택해주세요</option>
+										<option>지식정보를 얻기 위해</option>
+										<option>사건/자문을 맡길 변호사를 찾기 위해</option>
+										<option>전문성을 홍보하기 위해</option>
+										<option value="etc">기타(직접 입력)</option>
+									</select>
+								</div>
+								<div class="field_count" aria-hidden="true">
+									<div class="field_input">
+										<textarea placeholder="내용을 입력해주세요 (공백포함 150자 이내)" id="countInp" data-maxlength="100"></textarea>
+									</div>
+									<div class="field_bit">(<span class="current">0</span>/100)</div>
+								</div>
+								<script type="text/javascript">
+									function EtcSelected(selected){
+										let isEtc = selected == 'etc';
+										let selectField = document.querySelector('#field_select'); 
+										let etcField = document.querySelector('.field_count');
+										if(isEtc){
+											selectField.classList.add('selected');
+										} else {
+											selectField.classList.remove('selected');
+										}
+										ariaHandler(etcField,'hidden', !isEtc);
+									}
+
+									$('#select2').select2({
+										placeholder: '가입동기를 선택해주세요',
+										minimumResultsForSearch: Infinity,
+									});
+
+									$('#select2').on('change', function(){
+										let $this = $(this);
+										let selected =  $this.val();
+										EtcSelected(selected);
+									});
+
+									let field = document.querySelector("#countInp");
+									field.addEventListener("input", inputCount);
+								    function inputCount(e){
+								    	let parent, target, length, counter, limit;
+
+								    	target = e.target;
+								    	limit = parseInt(target.dataset.maxlength);
+								    	parent = target.closest('.field_count')
+								    	length = target.value.length;
+								    	counter = parent.querySelector('.field_bit .current');
+
+										console.log(length == 0);
+										length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+								    	if(counter){
+											counter.innerHTML = length;
+											if(length > limit) {
+												counter.innerHTML = limit;
+												target.value = target.value.substr(0, limit);
+												target.value = target.value.substr(0, limit);
+											} else {
+												counter.innerHTML = length;
+											}
+								    	} 
+								    }
+								</script>
+							</div>
+						</div>
+						<div class="btn_area">
+							<a href="" class="btn btn_bd btn_white">
+								<i class="icon icon-14 icon-arrow-left-g"></i>
+								<span>이전</span>
+							</a>
+							<button class="btn btn_primary" type="submit" id="submitBtn" disabled><span>제출하기</span> <i class="icon icon-14 icon-arrow-right-w"></i></button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+</body>
+</html>

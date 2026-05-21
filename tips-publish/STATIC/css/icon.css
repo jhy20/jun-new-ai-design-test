@@ -1,0 +1,18 @@
+.icon { flex-shrink: 0; display: flex; justify-content: center; align-items: center; }
+.icon:before { content: ""; display: block; background-repeat: no-repeat; background-position: center; background-size: contain; width: 1em; height: 1em; max-width: 100%; max-height: 100%; }
+.icon img { width: 1em; height: 1em; }
+.icon-14 { font-size: 14px; }
+.icon-24 { font-size: 24px; }
+	
+/* */
+	.icon_pen:before { background-image: url(../img/icon/common/icon-pen.svg); }/* 목록 */
+	.icon_gear:before { background-image: url(../img/icon/common/icon-gear.svg); }/* 목록 */
+	.icon_signout:before { background-image: url(../img/icon/common/icon-signout.svg); }/* 목록 */
+
+/*  ai */
+	.icon_anchor_right:before { background-image: url(../img/icon/common/icon-anchor-right.svg); }
+	.icon_issue:before { background-image: url(../img/icon/common/icon-issue.svg); }	/* 쟁점 */
+	.icon_answer:before { background-image: url(../img/icon/common/icon-answer.svg); }  /* 답변 */
+	.icon_world:before { background-image: url(../img/icon/common/icon-world.svg); }    /* 참조 */
+	.icon_ai_news:before { background-image: url(../img/icon/common/icon-ai-news.svg); }/* 뉴스 */
+	.icon_ai_list:before { background-image: url(../img/icon/common/icon-ai-list.svg); }/* 목록 */

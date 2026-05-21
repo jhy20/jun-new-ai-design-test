@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>새 서면 작성</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+
+					<ul class="header_gnb">
+						<li><a href="">사건목록</a></li>
+						<li><a href="">내 구독 관리</a></li>
+					</ul>
+
+					<!-- 로그인 전 -->
+					<!-- <div class="header_logins">
+						<a href="" class="btn btn_default">
+							<span>회원가입</span>
+						</a>
+						<a href="" class="btn btn_primary">
+							<span>로그인</span>
+						</a>
+					</div> -->
+					<!-- 로그인 전 // -->
+
+					<!-- 로그인후  -->
+					<div class="header_right">
+						<button class="icon_btn">
+							<i class="icon icon_user_guide"></i>
+						</button>
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<div data-tooltip-content="최주선 법률 자문 변호사">
+								<p class="profile_name">법무법인네플라법무법인네플라</p>
+								<p class="profile_name">이름또는직업명입니다</p>
+							</div>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+					<!-- 로그인후  // -->
+				</div>
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 서면 생성 -->
+			<div class="issue_form_area bg_gray">
+				<form class="issue_form" id="form">
+					<h1>새 서면 작성</h1>
+					<div class="issue_form_guide">
+						<p>가이드</p>
+						<ul>
+							<li><p>순서1. 이 서면의 제목을 자유롭게 입력해 주세요.</p></li>
+							<li><p>순서2. 갑호증, 을호증 등 첨부할 증거의 유형과 시작 번호를 선택해 주세요.</p></li>
+							<li><p>순서3. 원고 참고자료, 피고 참고자료 등 첨부할 참고자료의 유형과 시작 번호를 선택해 주세요.</p></li>
+							<li><p>순서4. ‘서면 작성’ 버튼을 선택해 주세요.</p></li>
+						</ul>
+					</div>
+					<div class="field_row">
+						<label class="field_upload_input">
+							<input type="" name="number" placeholder="서면 제목을 입력해 주세요" required>
+							<span class="field_required">(필수)</span>
+						</label>
+					</div>
+					<div class="field_group">
+						<div class="field_row">
+							<div class="field_upload_selector">
+								<select id="selectType01" name="selector">
+									<option value="">증거 첨부시 자료 유형 선택</option>
+									<option>갑 제0호증</option>
+									<option>을 제0호증</option>
+									<option>증 제0호증</option>
+									<option>소갑 제0호증</option>
+									<option>소을 제0호증</option>
+									<option>직접 지정한 명칭01만 노출</option>
+									<option>직접 지정한 명칭02만 노출</option>
+									<option>직접 지정한 명칭03만 노출</option>
+									<option value="custom">사용자 직접 지정</option>
+								</select>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_upload_input">
+								<input type="number" name="number" placeholder="(선택) 미기재 시 13번으로 시작">
+							</div>
+						</div>
+					</div>
+					<div class="field_group">
+						<div class="field_row">
+							<div class="field_upload_selector">
+								<select id="selectType02" name="selector">
+									<option value="">참고자료 첨부시 자료 유형 선택</option>
+									<option>갑 제1호중</option>
+									<option>을 제1호중</option>
+								</select>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_upload_input">
+								<input type="number" name="number" placeholder="(선택) 미기재 시 6번으로 시작">
+							</div>
+						</div>
+					</div>
+					<div class="btn_area">
+						<button type="button" class="btn btn_cancel">
+							<i class="icon icon_gray icon_arrow_left"></i>
+							<span>이전</span>
+						</button>
+						<button type="submit" class="btn btn_primary" disabled id="submitBtn">
+							<i class="icon icon_folder_fill"></i>
+							<span>서면작성</span>
+						</button>
+					</div>
+					<div class="infomation_bar">
+						<i class="icon icon_bang2"></i>
+						<p>시작 번호를 입력하지 않으면 기제출 자료풀을 기준으로 자동으로 번호가 부여됩니다.</p>
+					</div>
+				</form>
+			</div>
+			<!-- 새 서면 생성 // -->
+		</div>
+	</div>
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+
+		<!-- 사용자 지정 생성 -->
+		<div class="modal-content" id="customModal">
+			<div class="custom_option_modal">
+				<div class="modal-header">
+					<h1>자료번호 양식을 생성해 주세요</h1>
+				</div>
+				<div class="modal-body">
+					<div class="guide_box">
+						<p class="txt_left">가이드</p>
+						<ul>
+							<li><p>참고자료를 제출할 당사자 유형을 반드시 지정하여 생성해 주세요. (Ex. ‘피고 보조 참가인 참고자료’)</p></li>
+							<li class="guide_box_depth"><p>당사자 유형 뒤에 ‘0’을 입력해 주세요.</p></li>
+						</ul>
+					</div>
+					<div class="field_input field_failed">
+						<input type="" name="" placeholder="자료번호 양식을 입력해 주세요. (Ex. ‘피고 보조 참가인 참고자료’)">
+					</div>
+					<div class="field_feedback">증거 번호등 자료 번호의 숫자가 입력되어야 할 자리에 "0"을 입력해 주세요.</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>취소</span>
+					</button>
+					<button type="button" class="btn btn_primary modal-button-submit" disabled>
+						<span>생성</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 사용자 지정 생성 // -->
+	</div>
+
+	<script type="text/javascript">
+		const form = document.getElementById("form");
+	    const submitBtn = document.getElementById("submitBtn");
+
+	    // 유효송 검증
+	    function checkForm() {
+	        const formData = new FormData(form);
+	        let isValid = true;
+
+	        for (let [name, value] of formData.entries()) {
+	            const input = form.querySelector(`[name="${name}"]`);
+	            if (input.type === "checkbox") {
+	                if (!input.checked) isValid = false;
+	            } else {
+	                if (!value.trim()) isValid = false;
+	            }
+	        }
+	        submitBtn.disabled = !isValid;
+	    }
+
+	    // 모든 입력 요소에 이벤트 등록
+	    form.querySelectorAll("input, select").forEach(el => {
+	        el.addEventListener("input", checkForm);
+	        el.addEventListener("change", checkForm);
+	    });
+
+
+	    // selector
+	   $('#selectType01').select2({
+		    placeholder: '(필수) 증거 첨부시 자료 유형 선택',
+		    minimumResultsForSearch: Infinity,
+		    templateSelection: function (data) {
+		        if (!data.id) {
+		            return $(
+		                '<span><span class="required-text">(필수)</span> 증거 첨부시 자료 유형 선택</span>'
+		            );
+		        }
+		        return data.text;
+		    },
+		    escapeMarkup: function (markup) {
+		        return markup; // HTML 허용
+		    }
+		}).on('select2:select', function (e) {
+		    // 유효성 검증
+		    checkForm(e);
+
+		    $('#select2 option').removeClass('selected');
+		    $(this).next('.select2').find('.select2-selection').addClass('selected');
+		    $(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+
+		    // 사용자 지정
+		    if(e.params.data.id == 'custom'){
+				filterCustom();
+			}
+		}).on('select2:open', function() {
+		    $('.select2-dropdown').addClass('courthouse-selector2');
+		    $('.select2-search__field').attr(
+		        'placeholder',
+		        '증거 첨부시 자료 유형 선택'
+		    );
+		});
+
+		// selector
+	   $('#selectType02').select2({
+		    placeholder: '(필수) 참고자료 첨부시 자료 유형 선택',
+		    minimumResultsForSearch: Infinity,
+		    templateSelection: function (data) {
+		        if (!data.id) {
+		            return $(
+		                '<span><span class="required-text">(필수)</span> 참고자료 첨부시 자료 유형 선택</span>'
+		            );
+		        }
+		        return data.text;
+		    },
+		    escapeMarkup: function (markup) {
+		        return markup; // HTML 허용
+		    }
+		}).on('select2:select', function (e) {
+		    // 유효성 검증
+		    checkForm(e);
+
+		    $('#select2 option').removeClass('selected');
+		    $(this).next('.select2').find('.select2-selection').addClass('selected');
+		    $(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+
+		    // 사용자 지정
+		    if(e.params.data.id == 'custom'){
+				filterCustom();
+			}
+		}).on('select2:open', function() {
+		    $('.select2-dropdown').addClass('courthouse-selector2');
+		    $('.select2-search__field').attr(
+		        'placeholder',
+		        '참고자료 첨부시 자료 유형 선택'
+		    );
+		});
+
+		const customModal = document.querySelector('#customModal');
+		const customInput = customModal.querySelector('input');
+		const customBtn = customModal.querySelector('.modal-button-submit');
+		customInput.addEventListener('input', function(){
+			customBtn.disabled = this.value.length == 0;
+		})
+		const filterCustom = () => {
+			modal.confirm('#customModal', function(result) {
+			    if (result) {
+			    	const val = customInput.value.trim();
+				    if(val) {
+				        // 이미 있는 옵션인지 확인
+				        if($('#selectType01 option[value="'+val+'"]').length === 0) {
+				            // 옵션 추가
+				            const newOption = new Option(val, val, true, true);
+				            $('#selectType01').append(newOption).trigger('change');
+				        } else {
+				            // 이미 존재하면 선택만
+				            $('#selectType01').val(val).trigger('change');
+				        }
+				        customInput.value = ''; // 입력 초기화
+				    }
+			        
+			    }
+			});
+		}
+	</script>
+
+</body>
+</html>

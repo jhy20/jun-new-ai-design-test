@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<!-- <a href="" class="btn btn_primary">로그인</a> -->
+						<button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<form class="nest_commnet_edit">
+				<div class="nest_edit_head">
+					<h3>소개</h3>
+					<p>상대방에게 공개할 정보를 입력해주세요.</p>
+				</div>
+				<div class="nest_edit_body">
+					<div class="field_count">
+						<div class="field_input">
+							<textarea placeholder="소개글을 입력해주세" id="nset_comment" rows="3" data-maxlength="500"></textarea>
+						</div>
+						<div class="field_bit">(<span class="current valid">0</span>/500)</div>
+					</div>
+				</div>
+				<div class="btn_area">
+					<a href="" class="btn btn_bd">
+						<i class="icon icon_arrow_left_g"></i>
+						<span>이전</span>
+					</a>
+					<button type="submit" class="btn btn_primary" disabled>작성 완료</button>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let submitBtn = document.querySelector('button[type=submit]');
+		function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+			submitBtn.disabled = length == 0;
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+		let memo = document.querySelector('#nset_comment');
+	    memo.addEventListener("input", inputCount);
+	</script>
+</body>
+</html>

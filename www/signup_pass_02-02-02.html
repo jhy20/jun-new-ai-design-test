@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign-container">
+				<div class="sign-header">
+					<a href=""><img src="STATIC/img/logo/logo.png"></a>
+				</div>
+				<div class="sign-content">
+					<form class="sign-form-wrap" novalidate onsubmit="return validCheck(this)" id="form">
+						<div class="pagination-steps">
+							<span class="primary">3</span>/
+							<span>5</span>
+						</div>
+						<h1 class="text_center">네플라 휴대전화 인증</h1>
+						<div class="text16 text_center">네플라 이용을 위해 휴대전화 인증을 해주세요.</div>
+						<div class="pass_decription">
+							<img src="STATIC/img/icon/common/symbol-pass.svg">
+							<ul>
+								<li>*서비스이용을 위한 인증비용은 네플라에서 부담합니다.</li>
+								<li>*본인인증 시 제공되는 정보는 해당 인증기관에서 직접 수집하여, 인증 이외의 용도로 이용 또는 저장하지 않습니다.</li>
+								<li>*타인의 정보 및 주민등록번호를 부정 사용하는 경우 3년이하 의 징역 또는 1천만원 이하의 벌금이 부과될 수 있습니다.</li>
+								<li>*서비스 이용약관에 따라, 만 14세 미만 미성년자는 회원가입이 불가 합니다.</li>
+							</ul>
+						</div>
+						<div class="btn_area">
+							<a href="" class="btn btn_bd btn_white">
+								<i class="icon icon-14 icon-arrow-left-g"></i>
+								<span>이전</span>
+							</a>
+							<button class="btn btn_primary" type="button">
+								<span>휴대전화인증 (본인인증)</span> 
+								<i class="icon icon-14 icon-arrow-right-w"></i>
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+		// key press event
+		let pressInput = document.querySelectorAll('input');
+		const pressHandle = (e) => {
+			let input,value2;
+			input = e.target;
+			if(input.name === 'password_re'){
+				value2 = document.querySelector('input[name=password]').value;
+			} 	
+			_valid(input.name, input.value, value2);
+		}
+		pressInput.forEach( function(input){          
+            input.addEventListener('input', pressHandle);
+        });
+
+		let vertifyBtn = document.querySelector('#vertifyBtn'); // 인증번호 요청
+		let vertifyBtn2 = document.querySelector('#vertifyBtn2');  // 인증번호 확인
+		let vertifyField = document.querySelector('#verifyField'); // 인증번호 입력
+
+		// timeout callback
+		function TimerAlert(){
+			alert('인증시간 초과');
+			ariaHandler(vertifyField, 'hidden', 'true');
+		}
+		// 인증번호 요청
+		vertifyBtn.addEventListener('click', function(e) {
+			vertifyBtn.innerText = '인증번호 재전송';
+			ariaHandler(vertifyField, 'hidden', 'false');
+			validTimer(vertifyBtn, vertifyField, 300, TimerAlert);
+		});
+
+		// 인증확인.
+		vertifyBtn2.addEventListener('click', function(e) {
+			let field = vertifyBtn2.previousElementSibling;
+			let input = field.querySelector('input');
+			let getvalue = '인증코드'; // get api code
+			let vertify = _valid(input.name, input.value, getvalue);
+
+			if(vertify){
+				vertifySuccess(vertifyBtn.previousElementSibling);
+				vertifyBtn.innerText = '인증완료';
+				vertifyBtn.disabled = true;
+			} else {
+				vertifyfailed(vertifyBtn2.previousElementSibling);
+				vertifyBtn.disabled = false;
+			}
+			ariaHandler(vertifyField, 'hidden', vertify);
+		});
+
+
+		// 중복체크 
+		const checkBtn = document.querySelectorAll('.checkBtn');
+		const checkValue = (e) => {
+			let field = e.target.closest('.field_input');
+			let input = field.querySelector('input');
+
+			if(input.name == 'email'){
+				let getvalue = '이메일' // get ajax data
+				let vertify = _valid(input.name, input.value, getvalue);
+				vertify ? vertifySuccess(field):vertifyfailed(field);
+			} else if(input.name == 'nickName'){
+				let getvalue = '닉네임' // get ajax data
+				let vertify = _valid(input.name, input.value, getvalue);
+				vertify ? vertifySuccess(field):vertifyfailed(field);
+			}
+		} 
+
+        // 중복체크
+		checkBtn.forEach( function(btn){          
+            btn.addEventListener('click', checkValue);
+        });
+	</script>
+</body>
+</html>

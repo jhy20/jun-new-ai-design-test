@@ -1,0 +1,534 @@
+
+/* 팝업 */
+	.modal-dialog { position: fixed; inset: 0; z-index: 5000; display: flex; justify-content: flex-start; align-items: center; flex-direction: column; }
+	.modal-dialog .dim { position: absolute; inset: 0; z-index: 0; background: rgba(0,0,0,0.5); }
+	.modal-dialog .closer { cursor: pointer; }
+	.modal-content { position: relative; z-index: 1; display: flex; justify-content: center; align-items: stretch; flex-direction: column; min-width: 300px; }
+
+	.modal-dialog,
+	.modal-content { display: none; }
+
+	.modal-content { background-color: #fff; border-radius: 20px; padding: 50px; overflow: hidden; margin: auto; }
+	.modal-header { position: relative; flex-shrink: 0; text-align: center; }
+	.modal-header h1 { font-size: 24px; font-weight: 700; }
+	.modal-header p { font-size: 16px; font-weight: 400; line-height: 1.7; color: var(--black-100); margin-top: 4px; }
+	.modal-header button { font-size: 36px; margin-left: auto; }
+	.modal-header + .modal-button-area { margin-top: 30px; }
+	.modal-body { margin: 30px 0; min-width: 340px; text-align: center; overflow: auto; max-height: 70vh; padding-right: 19px; margin-right: -19px; }
+	.modal-body::-webkit-scrollbar { width: 5.4px; height: 0px; background: var(--gray-100); border-radius: 5px; }
+	.modal-body::-webkit-scrollbar-thumb { background: var(--gray-400); border-radius: 5px; }
+	.modal-body p { font-size: 16px; font-weight: 400; line-height: 1.7; letter-spacing: -0.05em; }
+	.modal-body .checkbox { margin-top: 16px; }
+	.modal-body .checkbox span { gap: 4px; font-size: 16px; line-height: 1.7; letter-spacing: -0.05em; }
+
+	.modal-button-area { display: flex; justify-content: center; align-items: stretch; gap: 20px; }
+	.modal-button-area .btn,
+	.modal-button-area .btn_mix { height: 48px; font-size: 15px; font-weight: 500; line-height: 1.4; min-width: 120px; max-width: 200px; border-radius: 5px; padding: 10px 20px; }
+	.modal-button-cancel { flex-shrink: 0; }
+	.modal-button-submit { flex-grow: 1; }
+	.modal-button-row { display: flex; justify-content: center; align-items: stretch; flex-direction: column; gap: 20px; }
+	.modal-button-row .btn { max-width: 100%; }
+
+	.modal-bottom-alert { flex-shrink: 0; text-align: center; margin-top: 8px; font-size: 14px; line-height: 1.4; letter-spacing: -0.03em; color: var(--black-100); }
+
+	.modal-alert-ul { display: inline-flex; justify-content: flex-start; align-items: center; flex-direction: column; }
+	.modal-alert-ul.left { align-items: flex-start; }
+	.modal-alert-ul > li { display: flex; justify-content: flex-start; align-items: flex-start; line-height: 0; }
+	.modal-alert-ul > li:before { content: "·"; font-size: 16px; font-weight: 700; line-height: 1.7; flex-shrink: 0; margin: 0 0.5em; }
+	.modal-alert-ul p { text-align: left; }
+
+	.modal_infomation { display: flex; justify-content: flex-start; align-items: center; gap: 8px; background: var(--gray-100); border: var(--border-solid); border-color: var(--gray-200); padding: 10px 20px; border-radius: 5px; margin-top: 24px; }
+	.modal_infomation .icon { font-size: 18px; }
+	.modal_infomation p { font-size: 13px; line-height: 1.5; letter-spacing: -0.02em; color: var(--gray-700); }
+
+	.modal-minify .modal-body { min-width: 200px; }
+
+/* 결과 */
+	.result_modal .modal-body { min-width: inherit; }
+
+/* 자료풀 */
+	.document_pool_modal { max-width: 875px; }
+	.document_pool_modal .btn { max-width: 200px; }
+	.document_pool_modal .modal-alert-ul { align-items: flex-start; }
+	.document_pool_guide_row { text-align: left;  }
+	.document_pool_guide_row h4 { font-size: 18px; font-weight: 700; line-height: 1.7; letter-spacing: -0.05em; }
+	.document_pool_guide_row + .document_pool_guide_row { margin-top: 30px; }
+/* 자료풀 // */
+
+/* 업로드 */
+	.upload_modal { width: 576px; }
+	.upload_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; gap: 8px; padding-bottom: 12px; border-bottom: var(--border-solid); }
+	.upload_modal .modal-header h5 { font-size: 16px; }
+	.upload_modal .modal-header p { font-size: 11px; color: var(--gray-500); }
+	.upload_modal .modal-body { margin: 24px 0; margin-right: -19px; }
+	.upload_modal .modal-button-area .btn { flex: inherit; }
+	.upload_modal .upload_input_area { margin-top: 12px; }
+	.upload_modal .upload_accept { margin-top: 12px; }
+	.upload_modal .upload_accept ~ .field_group,
+	.upload_modal .upload_accept ~ .field_row { margin-top: 12px; height: 48px; }
+	.upload_modal .field_label { color: var(--black-100); }
+	.upload_modal .field_row { font-size: 15px; }
+	.upload_modal input::-webkit-input-placeholder { color: var(--gray-600); }
+/* 업로드 // */
+
+
+/* 사용자지정 */
+	.custom_option_modal { width: 650px; }
+	.custom_option_modal .modal-body { margin: 36px 0 48px; }
+	.custom_option_modal .guide_box { margin-bottom: 12px; }
+	.custom_option_modal .modal-button-area .modal-button-submit { flex-grow: inherit; width: 200px; }
+/* 사용자지정 // */
+
+
+/* 메모 */
+	.memo_modal { width: 650px; }
+	.memo_modal .modal-header h1 { font-size: 22px; }
+	.memo_modal .modal-body { margin: 36px 0 48px; }
+	.memo_modal .modal-button-area .modal-button-submit { flex-grow: inherit; }
+/* 메모 // */
+
+
+/* 증거번호 미리만들기 */
+	.prevAdd_modal { width: 1264px; max-width: 100%; }
+	.prevAdd_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; padding-bottom: 12px; border-bottom: var(--border-solid); gap: 0.5em; }
+	.prevAdd_modal .modal-header h5 { font-size: 16px; }
+	.prevAdd_modal .modal-header p { font-size: 11px; line-height: 1.5; color: var(--gray-500); }
+	.prevAdd_modal .modal-button-area  { padding-top: 24px; border-top: 1px dashed var(--gray-200); }
+	.prevAdd_modal .modal-button-area .modal-button-submit { flex-grow: inherit; width: 200px; }
+	.prevAdd_modal .modal-body { margin: 24px 0; }
+	.prevAdd_modal .docs_upload_list { padding-right: 8px; margin-right: -8px; height: 396px; }
+	.prevAdd_modal .docs_upload_list li { padding: 8px 0; }
+	.prevAdd_modal .docs_upload_list::-webkit-scrollbar { width: 7px; height: 0px; }
+	.prevAdd_modal .docs_upload_list::-webkit-scrollbar-thumb { background-color: #F3F3F3; border-radius: 20px; border: 0; }
+/* 증거번호 미리만들기 // */
+
+
+/* 구성원 관리 */
+	.addMember_modal { width: 424px; }
+	.addMember_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; }
+	.addMember_modal .modal-header h1 { font-size: 24px; line-height: 1.5; } 
+	.addMember_modal .modal-header button { position: absolute; right: 0; top: 0; }
+	.addMember_modal .modal-body { margin-top: 24px; }
+	.addMember_modal .field_head { margin-bottom: 4px; }
+	.addMember_modal .field_label { font-size: 16px; color: var(--black-100); }
+	.addMember_modal .field_row + .field_row { margin-top: 24px; }
+	.addMember_modal .field_input_lg { height: 60px; }
+	.addMember_modal .modal-button-area { gap: 12px; margin-top: 34px; }
+	.addMember_modal .modal-button-area .btn { height: 60px; font-size: 20px; }
+	.addMember_modal .modal-button-area .btn_cancel:not(:hover,:focus,:active) { border-color: currentColor; }
+	.addMember_modal .modal-button-area .btn_primary { flex: 1; max-width: 100%; }
+	.addMember_modal .modal-button-submit { max-width: 100%; }
+	.addMember_modal .guide_text { text-align: left; margin-bottom: 24px; }
+	.addMember_modal .guide_text p { font-size: 14px; line-height: 1.5; letter-spacing: -0.03em;  }
+
+
+/* 구독 */
+	.subscript_modal { width: 500px; }
+	.subscript_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; margin-bottom: 12px; padding-bottom: 24px; border-bottom: var(--border-solid); }
+	.subscript_modal .modal-header h1 { margin-right: auto; }
+	.subscript_modal .modal-body { margin-top: 0; margin-bottom: 36px; }
+	.subscript_modal .modal-button-area .btn, 
+	.subscript_modal .modal-button-area .btn_mix { flex: 1; }
+	.subscript_modal .modal-customer { padding: 0 0 12px; margin: 0; border-top: 0; }
+	.subscript_modal .modal-customer li + li { margin-top: 4px; }
+	.subscript_modal .modal-customer p { font-size: 16px; line-height: 1.8; color: var(--black-100); }
+	.subscript_modal .modal-customer span { margin-left: 12px; }
+	.subscript_trems  { text-align: left; margin-top: 24px; }
+	.subscript_trems li + li { margin-top: 8px; }
+	.subscript_trems .checkbox { margin-top: 0; }
+	.subscript_trems .checkbox_label { gap: 10px; align-items: flex-start; }
+	.subscript_trems .checkbox_label p { font-size: 16px; line-height: 1.8; letter-spacing: 0.005em; word-break: keep-all; }
+	.subscript_cpation  { margin-top: 24px; }
+	.subscript_cpation p { font-size: 14px; line-height: 1.8; color: var(--black-100); letter-spacing: 0.005em; }
+	.subscript_alert { text-align: left; padding-bottom: 12px; margin-bottom: 12px; border-bottom: var(--border-solid); }
+	.subscript_alert h5 { font-size: 16px; font-weight: 400; line-height: 1.8; letter-spacing: 0.01em; }
+	.subscript_alert p,
+	.subscript_alert .li_style_disc p { font-size: 16px; line-height: 1.8; letter-spacing: 0.01em; }
+
+/* 결제 */
+	.price_desc { position: relative; display: flex; justify-content: flex-start; align-items: center; gap: 8px; padding: 9px 7px; border: var(--border-solid); border-radius: 4px; }
+	.price_desc:before { content: ""; position: absolute; right: 100%; top: 50%; margin-top: -8px; border: 10px solid transparent; border-right: 15px solid #fff; border-left: 0; z-index: 10; }
+	.price_desc:after { content: ""; position: absolute; right: 100%; top: 50%; margin-top: -9px; border: 11px solid transparent; border-right: 16px solid #D9D9D9; border-left: 0; z-index: 9; }
+	.price_desc p { font-size: 12px; font-weight: 500; line-height: 1.4; letter-spacing: -0.03em; color: var(--black-100); text-align: left; }
+	.price_desc .link_btn { flex-shrink: 0; }
+
+	#paymentModal { padding: 36px 40px; }
+	.payment_modal { width: 908px; }
+	.payment_modal .modal-body { margin: 0; padding-right: 0; }
+	.payment_modal .plan_card_header { display: flex; justify-content: flex-start; align-items: center; gap: 6px; padding-bottom: 20px; margin-bottom: 20px; }
+	.payment_modal .plan_card_header ul { margin-top: 0; }
+	.payment_modal .title { display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 28px; font-weight: 700; line-height: 1.1em; color: #27A5FF; }
+	.payment_modal .price { display: flex; justify-content: flex-start; align-items: flex-start; gap: 27px; padding: 0 30px 36px; }
+	.payment_modal .price > p { text-align: center; font-size: 16px; font-weight: 500; letter-spacing: -0.5px; color: #6B7072; }
+	.payment_modal .price .price_header { flex-shrink: 0; }
+	.payment_modal .price .row { display: flex; justify-content: flex-start; align-items: center; gap: 10px; margin-bottom: 4px; }
+	.payment_modal .price .row:nth-child(1) p { background-image: linear-gradient(90deg, #A51C30 0%, #057DD2 100%); color: transparent; -webkit-background-clip: text; background-clip: text; font-size: 30px; font-weight: 800; letter-spacing: -0.5px; line-height: 1em; }
+	.payment_modal .price .row:nth-child(1) span { font-size: 14px; font-weight: 500; letter-spacing: -0.5px; color: #6B7072; }
+	.payment_modal .price .row:nth-child(2) p { font-size: 20px; font-weight: 500; letter-spacing: -0.5px; color: #6B7072; }
+	.payment_modal .price .row:nth-child(2) p span { text-decoration: line-through; }
+	.payment_modal .price .row:nth-child(2) > span { background-image: linear-gradient(94.26deg, #A51C30 1.28%, #057DD2 58.43%); color: transparent; -webkit-background-clip: text; background-clip: text; font-size: 12px; font-weight: 700; letter-spacing: -0.5px; line-height: 1em; padding: 5px 12px; border: 1px solid var(--primary); border-radius: 30px; }
+	.payment_modal .price .link_btn { font-size: 12px; font-weight: 500; gap: 4px; }
+	.payment_modal .price .link_btn:after { content: ""; width: 4px; height: 4px; transform: rotate(45deg); border-top: 1px solid currentColor; border-right: 1px solid currentColor; }
+	.payment_modal .plan_check_group { display: flex; justify-content: flex-start; align-items: flex-start; gap: 10px; margin-bottom: 36px; }
+	.payment_modal .plan_check_list { display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; gap: 10px; }
+	.payment_modal .plan_check_list li { display: inline-flex; justify-content: flex-start; align-items: center; gap: 8px; }
+	.payment_modal .plan_check_list li:before { flex-shrink: 0; content: ""; width: 20px; height: 20px; background-image: url(../img/landing/check.svg); background-position: center; background-size: 100%; }
+	.payment_modal .plan_check_list li p { font-size: 14px; font-weight: 500; letter-spacing: -0.5px; text-align: left; }
+	.payment_modal .modal-button-area { margin-bottom: 16px; }
+	.payment_modal .modal-button-area .btn { height: 50px; font-size: 15px; font-weight: 500; }
+	.payment_modal .modal-button-area .btn { font-weight: 700; background: #27A5FF; border-color: #27A5FF; color: #fff; letter-spacing: -0.5px; max-width: 346px; }
+	.payment_modal .modal-button-area .btn_primary:hover { background-color: var(--primary); }
+	.payment_modal .modal-button-area .btn_primary:active { opacity: 0.8; }
+
+	.payment_modal .guide_text ul { display: flex; justify-content: center; align-items: center; gap: 10px; }
+	.payment_modal .guide_text li { display: flex; justify-content: flex-start; align-items: center; gap: 0.2em; }
+	.payment_modal .guide_text li:before { content: ""; width: 0.2em; height: 0.2em; border-radius: 50%; background: currentColor; margin: 0.3em 0.5em; }
+	.payment_modal .guide_text li:first-child { color: var(--black-100); }
+	.payment_modal .guide_text li:first-child:before { width: 0.3em; height: 0.3em; }
+	.payment_modal .guide_text li:first-child p { font-weight: 700; }
+	.payment_modal .guide_text p { font-size: 16px; font-weight: 400; line-height: 1.7; letter-spacing: -0.05em; }
+	.payment_modal .guide_text a { color: #0079CF; text-decoration: underline; text-underline-position: under; }
+
+
+/* 프로모션 */
+	.promote_modal { width: 570px; }
+	.promote_modal .modal-header h1 { font-size: 22px; }
+	.promote_modal .modal-body { max-height: 340px; }
+	.promote_detail pre { white-space: pre-line; font-size: 14px; line-height: 1.4; letter-spacing: -0.02em; text-align: left; }
+
+/* 구성원 설정 */
+	.memberset_modal { width: 670px; }
+	.memberset_modal .modal-button-cancel,
+	.memberset_modal .modal-button-cancel:hover,
+	.memberset_modal .modal-button-cancel:active { border: 0; min-width: 74px; padding: 10px 24px; color: var(--gray-500); background: #fff; }
+	.memberset_modal .modal-button-cancel:hover { color: var(--black); }
+
+	.memberset_modal .modal-button-submit.disabled,
+	.memberset_modal .modal-button-submit:disabled { opacity: 1; background: var(--gray-400); border-color: var(--gray-400); }
+	.memberset_modal .modal-button-submit { gap: 8px; border-radius: 30px; }
+	.memberset_modal .modal-button-submit .icon { font-size: 24px; }
+	.memberset_modal .payment_receipt { padding: 36px 0; margin: 36px 0 6px; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED; }
+	.memberset_modal .field_label { font-size: 20px; }
+	.payment_receipt { padding: 36px 0; }
+	.payment_receipt_table { width: 100%; table-layout: fixed; background: var(--gray-100); border-collapse: collapse; padding: 12px; }
+	.payment_receipt_th,
+	.payment_receipt_tr { display: flex; justify-content: flex-start; align-items: stretch; }
+	.payment_receipt_th > p,
+	.payment_receipt_tr > p { flex: 1; }
+	.payment_receipt_tr + .payment_receipt_tr { margin-top: 8px; }
+	.payment_receipt_th { padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid var(--gray-400); }
+	.payment_receipt_th p { font-size: 18px; font-weight: 500; color: var(--black-100); letter-spacing: -0.02em; text-align: center; }
+	.payment_receipt_th > p:first-child { text-align: left; }
+	.payment_receipt_th > p:last-child { text-align: right; }
+	.payment_receipt_td { text-align: right; }
+	.payment_receipt_td p { font-size: 16px; font-weight: 400; line-height: 1.7; letter-spacing: -0.02em; text-align: right; }
+	.receipt_discount p { color: var(--gray-500); }
+	.receipt_discount p:first-child { flex: 2; }
+	.receipt_total { border-top: 1px solid var(--gray-400); padding-top: 8px; margin-top: 8px; }
+	.receipt_total strong { font-size: 18px; font-weight: 700; line-height: 1.7; letter-spacing: -0.02em; }
+	.receipt_total span { font-size: 12px; font-weight: 500; line-height: 1.7; letter-spacing: -0.02em; color: var(--gray-500); }
+
+/* 결제수단 */
+	.credit_modal { width: 670px; }
+	.credit_modal .btn .icon { font-size: 24px; }
+	.credit_modal .modal-button-cancel,
+	.credit_modal .modal-button-cancel:hover,
+	.credit_modal .modal-button-cancel:active { border: 0; min-width: 74px; padding: 10px 24px; color: var(--gray-500); background: #fff; }
+	.credit_modal .modal-button-cancel:hover { color: var(--black); }
+	.credit_modal .modal-button-submit { border-radius: 30px; }
+	.credit_modal .modal-button-submit.disabled,
+	.credit_modal .modal-button-submit:disabled { opacity: 1; background: var(--gray-400); border-color: var(--gray-400); }
+	.credit_modal .modla-body { padding: 36px 0; }
+	.credit_modal .guide_box { margin-top: 12px; }
+	.credit_modal .payment_credit_menu { margin-bottom: 12px; }
+	.credit_modal .guide_box ul { display: flex; justify-content: flex-start; align-items: flex-start; flex-wrap: wrap; gap: 0 16px; }
+
+
+/* 구성원 비밀번호 */
+	.memberPass_modal { width: 540px; }
+	.memberPass_modal .guide_box { margin-bottom: 24px; }
+	.memberPass_modal .field_row + .field_row { margin-top: 24px; }
+	.memberPass_modal .modal-button-area { margin-top: 34px; }
+	.memberPass_modal .modal-button-area .btn { max-width: 100%; }
+	.memberPass_modal .field_input_lg,
+	.memberPass_modal .modal-button-area .btn { height: 60px; }
+
+
+/* 인증번호 미발송 안내 */
+	.vertifyError_modal { width: 424px; }
+	.vertifyError_modal .modal-body { padding: 0 12px; }
+	.vertifyError_modal .modal-button-area .btn_cancel { max-width: 120px; }
+	.vertifyError_modal .guide_box { margin-top: 12px; }
+	.vertifyError_modal .guide_box li { font-size: 12px; line-height: 1.7; }
+	.vertifyError_modal .guide_box p { font-size: inherit; }
+	.vertifyError_modal .vertify_error_help { margin-left: -12px; margin-right: -12px; padding-left: 12px; padding-right: 12px; }
+	.vertifyError_modal .vertify_error_customer { margin-top: 12px; }
+
+	.vertify_error_help { margin-top: 16px; padding-top: 16px; border-top: 1px solid #EDEDED; }
+	.vertify_error_help li { display: flex; justify-content: flex-start; align-items: flex-start; line-height: 0; }
+	.vertify_error_help li:before { content: "·"; font-size: 16px; font-weight: 700; line-height: 1.7; flex-shrink: 0; margin: 0 0.5em; }
+	.vertify_error_help li p { text-align: left; }
+
+	.vertify_error_customer { padding: 12px; background: var(--gray-100); border-radius: 5px; }
+	.vertify_error_customer .btn { width: 100%; height: 48px; font-size: 15px; font-weight: 500; letter-spacing: -0.05em; margin-bottom: 12px; }
+	.vertify_error_customer li { display: flex; justify-content: flex-start; align-items: flex-start; line-height: 0; font-size: 12px; font-weight: 700; line-height: 1.7; color: var(--black-100); }
+	.vertify_error_customer li:before { flex-shrink: 0; font-size: inherit; margin: 0 0.5em; content: "·"; }
+	.vertify_error_customer li p { text-align: left; font-size: inherit; }
+
+/* */
+	.unsaved_changes_modal { max-width: 300px; }
+
+/* */
+	.logout_countdown_modal { width: 420px; }
+	.logout_countdown_modal .modal-header { position: relative; text-align: left; }
+	.logout_countdown_modal .modal-header h1 { line-height: 1.5; }
+	.logout_countdown_modal .modal-header button { position: absolute; right: 0; top: 0; }
+	.logout_countdown_modal .btn { flex: 1; }
+	
+	.sign_countdown { text-align: center; }
+	.sign_countdown p { font-size: 16px; line-height: 1.7; letter-spacing: -0.05em; color: var(--black-100); }
+	.sign_countdonw_timer { font-size: 48px; font-weight: 800; line-height: 1.7; letter-spacing: -0.05em; color: var(--primary); }
+	.sign_countdown_guide { padding: 12px; border-radius: 5px; border: 1px solid var(--primary-active); background: #EFF6FF; text-align: left; margin-top: 12px; }
+	.sign_countdown_guide p { font-size: 14px; font-weight: 700; line-height: 1.7; letter-spacing: -0.05em; color: var(--primary); }
+
+/* 플렌 */
+	/*#planModal { padding: 36px 40px; }*/
+	.modal-customer { padding: 12px 0; margin: 12px 0 36px; border-top: var(--border-solid); border-bottom: var(--border-solid); }
+	.modal-customer li { display: flex; justify-content: flex-start; align-items: center; }
+	.modal-customer li:before { content: "·"; font-weight: 900; flex-shrink: 0; margin: 0 0.5em; }
+	.modal-customer li + li { margin-top: 6px; }
+	.modal-customer p,
+	.modal-customer a { font-size: 14px; font-weight: 400; line-height: 1.3; }
+	.modal-customer a { text-decoration: underline !important; text-underline-position: under; margin-left: 0.3em; }
+	.modal-customer .link_btn { margin-left: auto; }
+
+	.plan_modal { width: 500px; }
+	.plan_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; }
+	.plan_modal .modal-header h1 { margin-right: auto; }
+	.plan_modal .modal-body { margin-top: 0; }
+	.plan_modal .modal-button-area .btn, 
+	.plan_modal .modal-button-area .btn_mix { flex: 1; max-width: 100%; }
+	.plan_modal .field_row { margin-top: 36px; }
+	.plan_modal .field_label { font-size: 18px; font-weight: 700; line-height: 1.4; }
+
+	.downgrade_modal { width: 440px; }
+	.downgrade_modal .modal-header { display: flex; justify-content: center; align-items: center; }
+	.downgrade_modal .modal-header h1 {  }
+	.downgrade_modal .modal-customer { margin-bottom: 30px; }
+	.downgrade_modal .modal-body { margin-top: 0; }
+	.downgrade_modal .modal-button-area .btn, 
+	.downgrade_modal .modal-button-area .btn_mix { flex: 1; max-width: 180px; }
+	.downgrade_modal .modal-text { text-align: left; padding: 0 12px; }
+	.downgrade_modal .modal-text p { font-size: 16px; line-height: 1.8; letter-spacing: 0.005em;  }
+
+	.plan_selector { text-align: left; }
+	.plan_selector .checkbox { margin: 0; }
+	.plan_selector .checkbox + .checkbox { margin-top: 24px; }
+	.plan_selector .checkbox_label:before { margin-top: 2px; }
+	.plan_selector .checkbox_label { align-items: flex-start; text-align: left; gap: 8px; line-height: 1em; }
+	.plan_selector .checkbox_label_text > span { font-size: 20px; font-weight: 700; line-height: 1.4; }
+	.plan_selector .checkbox_label_text .price_label { font-size: 14px; line-height: 1em; margin-left: 8px; }
+	.plan_selector .checkbox_label_text p { font-size: 16px; font-weight: 500; margin-top: 8px; line-height: 1; }
+	.plan_selector .checkbox_label_text p span { color: var(--black-100); }
+	.plan_sum { display: flex; justify-content: space-between; align-items: center; margin-top: 36px; }
+	.plan_sum p { font-size: 16px; font-weight: 700; letter-spacing: -0.5px; }
+	.plan_sum p:last-child { font-size: 24px; }
+
+	/* 거래 담당자 정보 입력*/
+	.plan_account_modal { min-width: 424px; }
+	.plan_account_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; }
+	.plan_account_modal .modal-header h1 { margin-right: auto; }
+	.plan_account_modal .modal-body { margin-top: 0; }
+	.plan_account_modal .modal-button-area .btn, 
+	.plan_account_modal .modal-button-area .btn_mix { flex: 1; max-width: inherit; }
+	.plan_account_modal .modal-button-area .btn_mix:disabled { opacity: 1; background: var(--gray-400); border-color: var(--gray-400); }
+	.plan_account_modal .modal-customer { border-bottom: 0; margin-bottom: 12px; }
+	.plan_account_modal .modal-customer p { font-size: 16px; }
+	.plan_account_modal .field_row + .field_row { margin-top: 24px; }
+	.plan_account_modal .field_label { margin-bottom: 12px; }
+	.plan_account_modal .field_label_text { font-size: 16px; font-weight: 400; line-height: 1.8; letter-spacing: 0.01em; color: var(--black-100); }
+
+	/* 결제수단 */
+	.paymnet_select_modal { width: 620px; }
+	.paymnet_select_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; }
+	.paymnet_select_modal .modal-header h1 { margin-right: auto; }
+	.paymnet_select_modal .modal-body { margin-top: 0; }
+	.paymnet_select_modal .modal-customer { margin-bottom: 24px; }
+
+	.paymnet_select_modal .payment_credit_menu { grid-template-columns: repeat(4, 1fr);  }
+	.paymnet_select_modal .payment_credit_label { flex-direction: column; gap: 12px; padding: 12px; opacity: 1; }
+	.paymnet_select_modal .payment_credit_label p { font-size: 16px; }
+	.paymnet_select_modal .payment_credit_logo { width: 88px; max-width: 100%; }
+	.paymnet_select_modal .payment_credit_guide { margin-top: 12px; }
+	.paymnet_select_modal .paymnet_select_terms { text-align: left; margin-top: 24px; }
+	.paymnet_select_modal .checkbox { margin-top: 0; }
+	.paymnet_select_modal .checkbox_label { gap: 8px; }
+	.paymnet_select_modal .checkbox_label_text { font-size: 16px; font-weight: 700; line-height: 1.5; letter-spacing: -0.03em; }
+	.paymnet_select_modal .modal-customer li { font-size: 13px; }
+	.paymnet_select_modal .li_style_disc { margin-top: 8px; }
+	.paymnet_select_modal .modal-button-area .btn_mix { flex: 1; max-width: 100%; }
+
+	/* 자료 다운로드 */
+	.download_modal { width: 550px; }
+	.download_modal .modal-header { display: flex; justify-content: flex-start; align-items: center; margin-bottom: 12px; padding-bottom: 12px; border-bottom: var(--border-solid); }
+	.download_modal .modal-header h1 { margin-right: auto; }
+	.download_modal .modal-body { margin-top: 0; margin-bottom: 36px; }
+	.download_modal .modal-button-area .btn, 
+	.download_modal .modal-button-area .btn_mix { flex: 1; max-width: inherit; font-size: 20px; height: 60px; }
+	.download_guide { text-align: left; margin-bottom: 24px; }
+	.download_guide p { font-size: 14px; line-height: 1.5; letter-spacing: -0.03em; }
+
+	.download_history_tools { padding: 11px 15px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+	.download_history_tools .checkbox { margin-top: 0; }
+	.download_history_tools .checkbox_label { gap: 8px; font-size: 16px; }
+	.download_history_amount { display: flex; justify-content: flex-start; align-items: center; gap: 10px; color: var(--black-100); }
+	.download_history_amount p { font-size: 14px; font-weight: 500; line-height: 1.3; }
+	.download_history_amount span { font-size: 12px; font-weight: 400; }
+	.download_history_log { display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; height: 295px; padding-right: 8px; margin-right: -8px; }
+	.download_history_log table { table-layout: fixed; width: 100%; border-collapse: collapse; }
+	.download_history_log thead { position: sticky; top: 0; z-index: 10; background: var(--gray-100); outline: var(--border-solid); outline-offset: -1px; }
+	.download_history_log th,
+	.download_history_log td { font-size: 16px; text-align: center; padding: 10px 5px; }
+	.download_history_log th { height: 46px; font-weight: 600; white-space: nowrap; }
+	.download_history_log td { height: 50px; border-top: var(--border-solid); }
+	.download_history_log th:nth-last-child(2),
+	.download_history_log td:nth-last-child(2) { width: 100%; padding: 10px 16px;  }
+	.download_history_log td:nth-last-child(2) { text-align: left; }
+	.download_history_log th:nth-last-child(1),
+	.download_history_log td:nth-last-child(1) { width: 80px; }
+	.download_history_log tr:first-child td { border-top: 0; }
+	.download_history_log .checkbox { margin: 0; }
+	.download_history_log p { overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+	.download_history_log th:nth-child(1),
+	.download_history_log th:nth-child(2),
+	.download_history_log td:nth-child(1),
+	.download_history_log td:nth-child(2) { width: 60px; }
+	.download_history_thead { flex-shrink: 0; margin-bottom: -1px; }
+	.download_history_tbody { flex-grow: 1; overflow: auto; outline: var(--border-solid); outline-offset: -1px; }
+	.download_history_tbody thead { display: none; }
+	.download_history_tbody::-webkit-scrollbar { width: 7px; height: 7px; }
+	.download_history_tbody::-webkit-scrollbar-thumb { background: var(--gray-ltight); border-radius: 8px; }
+	.download_history_empty { display: flex; justify-content: center; align-items: center; height: 229px; }
+	.download_history_empty p { font-size: 14px; text-align: center; color: var(--gray-400); }
+
+/* mobile 반응형 임시 */
+@media(max-width: 1024px){
+	.modal-dialog { padding: 50px 16px; }
+	.modal-content { width: 100%; max-width: 400px; padding: 40px 16px; min-width: 260px; justify-content: flex-start; }
+	.modal-content-sub { padding: 24px 16px; }
+	.modal-header { display: flex; justify-content: center; align-items: center; margin-bottom: 30px; }
+	.modal-header h1 { text-align: left; font-size: 16px; line-height: 1.5; letter-spacing: 0; }
+	.modal-body { display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; min-width: 100%; margin: 0; }
+	.modal-body { flex-grow: 1; overflow: auto; padding-right: 10px; margin-right: -10px; }
+	.modal-body::-webkit-scrollbar { width: 7px; height: 7px; }
+	.modal-body::-webkit-scrollbar-thumb { background: var(--gray-200); border-radius: 5px; }
+	.modal-body p { font-size: 14px; }
+	.modal-body-title { font-size: 22px; }
+	.modal-button-area { margin-top: 30px; gap: 10px; }
+	.modal-button-area .btn,
+	.modal-button-area .btn_mix { border-radius: 50px; height: 54px; gap: 4px; max-width: 100%; }
+	.modal-button-area .btn:last-child { flex-grow: 1; }
+	.modal-button-area .btn .icon { font-size: 24px; }
+	.modal-button-area .btn_cancel { border: 0; border-radius: 0; padding: 10px 19px; min-width: inherit; }
+	.modal-button-area .btn_default { border-color: var(--gray-500); color: var(--gray-500); }
+	.modal-button-twin .btn,
+	.modal-button-twin .btn_mix { flex: 1; padding: 10px; }
+	.modal-selector { text-align: left; }
+	.modal-selector li { border-bottom: var(--border-solid); }
+	.modal-selector .checkbox { margin: 0; width: 100%; padding: 14px 0; }
+	.modal-selector .checkbox_label { font-size: 15px !important; gap: 8px !important; justify-content: flex-start !important; }
+	.modal-selector .checkbox input[type="checkbox"]:checked + span, 
+	.modal-selector .checkbox input[type="radio"]:checked + span { font-weight: 700; }
+
+	#promoteModal { padding: 24px 16px; }
+	.promote_detail pre { white-space: pre-line; text-align: left; font-size: 14px; line-height: 1.4; letter-spacing: -0.02em; }
+
+	.modal_terms_detail { padding-right: 10px; font-size: 14px; line-height: 1.3; letter-spacing: -0.02em; text-align: left; }
+	.modal_terms_detail h3 { margin-bottom: 20px; text-align: center; font-size: 18px; line-height: 1.5; letter-spacing: -0.02em; }
+	.modal_terms_detail .tit { font-size: 18px; }
+	.modal_terms_detail p { margin-top: 10px; }
+	.modal_terms_detail p + .tit { margin-top: 30px; }
+	.modal_terms_detail li { margin-top: 6px; }
+
+	.credit_modal .modal-button-submit.disabled,
+	.credit_modal .modal-button-submit:disabled { opacity: 1; background: var(--gray-400); border-color: var(--gray-400); }
+
+	.logout_countdown_modal { width: 100%; max-width: 400px; padding: 0 8px; }
+	.logout_countdown_modal .modal-header { flex-direction: column; align-items: stretch; }
+	.logout_countdown_modal .modal-header h1 { font-size: 16px; font-weight: 700; line-height: 1.5; margin: 6px 0; }
+	.logout_countdown_modal .modal-header p { font-size: 14px; font-weight: 400; line-height: 1.5; letter-spacing: -0.02em; color: var(--black-100); margin-top: 5px; }
+	.sign_countdonw_timer { font-size: 36px; font-weight: 800; line-height: 1.7; letter-spacing: -0.05em; color: var(--primary); }
+	.sign_countdown p { font-size: 14px; font-weight: 400; line-height: 1.7; letter-spacing: -0.05em; color: var(--black-100); }
+	.sign_countdown_guide { padding: 12px; border-radius: 5px; border: 1px solid var(--primary-active); background: #EFF6FF; text-align: center; margin-top: 12px; }
+	.sign_countdown_guide p { font-size: 12px; }
+
+	.plan_modal { display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; overflow: hidden; width: auto; padding-right: 10px; margin-right: -10px; }
+	.plan_modal .modal-header { margin-bottom: 0px; }
+	.plan_modal .modal-header h1 { margin: auto; }
+	.plan_modal .modal-customer { margin-bottom: 4px; }
+	.plan_modal .modal-customer li + li { margin: 0; }
+	.plan_modal .modal-customer a { margin-left: 0; }
+	.plan_modal .field_row { margin-top: 10px; }
+	.plan_modal .field_label { font-size: 14px; }
+	.plan_modal .field_count_ctrl { gap: 8px; }
+	.plan_modal .field_count_ctrl button { height: 50px; width: 50px; font-size: 27px; }
+	.plan_modal .field_count_ctrl input { height: 50px; font-size: 14px; }
+	.plan_selector .checkbox { margin: 0; padding: 24px 16px; }
+	.plan_selector .checkbox + .checkbox { margin-top: 0px; border-top: var(--border-solid); }
+	.plan_selector .checkbox_label:before { margin-top: 2px; }
+	.plan_selector .checkbox_label { align-items: center; }
+	.plan_selector .checkbox_label_text .price_label {  
+		display: inline-block;
+	    background-image: linear-gradient(94.26deg, #A51C30 1.28%, #057DD2 58.43%);
+	    color: transparent;
+	    -webkit-background-clip: text;
+	    background-clip: text;
+	    font-size: 12px;
+	    font-weight: 700;
+	    letter-spacing: -0.42px;
+	    line-height: 1em;
+	    padding: 4px 10px;
+	    border: 1px solid var(--primary);
+	    border-radius: 30px;
+	    margin-left: 4px;
+	    vertical-align: top;
+	}
+	.plan_selector .checkbox_label_text > span { font-size: 16px; line-height: 22px; }
+	.plan_selector .checkbox_label_text p { margin-top: 4px; font-size: 14px; line-height: 1.4; word-break: keep-all; }
+	.plan_selector .checkbox_label_text p span { display: inline-block; font-size: 14px; line-height: 1.4; }
+	.plan_sum { margin-top: 10px; } 
+	.plan_sum p { padding: 11px 0; }
+	.plan_sum p:last-child { font-size: 16px; padding: 0; }
+	.plan_modal .modal-button-area .btn, 
+	.plan_modal .modal-button-area .btn_mix { flex: inherit; flex-shrink: 0; height: 54px; border-radius: 30px; }
+	.plan_modal .modal-button-area .btn:last-child, 
+	.plan_modal .modal-button-area .btn_mix:last-child { flex: 1; }
+
+	.plan_account_modal { min-width: inherit; display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; overflow: hidden; padding-right: 10px; margin-right: -10px; }
+	.plan_account_modal .modal-header { margin-bottom: 0; }
+	.plan_account_modal .modal-header h1 { margin: auto; text-align: center; padding-left: 36px; }
+	.plan_account_modal .modal-header button { margin: 0; }
+	.plan_account_modal .modal-customer { border-bottom: var(--border-solid); margin-bottom: 16px; }
+	.plan_account_modal .modal-customer p,
+	.plan_account_modal .modal-customer li { text-align: left; font-size: 14px; line-height: 1.3; align-items: flex-start; gap: 0.2em; letter-spacing: 0; }
+	.plan_account_modal .modal-customer p { font-weight: 500; }
+	.plan_account_modal .modal-customer .link_btn { margin-left: 0; display: inline-flex; }
+	.plan_account_modal .field_row + .field_row { margin-top: 16px; }
+	.plan_account_modal .field_label { margin-bottom: 10px; line-height: 1; }
+	.plan_account_modal .field_label_text { font-size: 14px; font-weight: 500; line-height: 1.5; }
+	.plan_account_modal .field_input_lg input { font-size: 14px; line-height: 1.5; padding: 14px 12px; }
+	.plan_account_modal .modal-button-area .btn, 
+	.plan_account_modal .modal-button-area .btn_mix { flex: inherit; flex-shrink: 0; height: 54px; border-radius: 30px; }
+	.plan_account_modal .modal-button-area .btn:last-child, 
+	.plan_account_modal .modal-button-area .btn_mix:last-child { flex: 1; }
+
+
+	.downgrade_modal { width: 100%; }
+	.downgrade_modal .modal-header { margin-bottom: 0; }
+	.downgrade_modal .modal-customer { margin-bottom: 16px; }
+	.downgrade_modal .modal-customer a { margin-left: 0; }
+	.downgrade_modal .modal-text p { font-size: 14px; line-height: 1.3; }
+	.downgrade_modal .modal-button-area .btn, 
+	.downgrade_modal .modal-button-area .btn_mix { border-radius: 30px; height: 54px; }
+	.downgrade_modal .modal-button-area .btn_cancel { border: 1px solid var(--gray-500); }
+}

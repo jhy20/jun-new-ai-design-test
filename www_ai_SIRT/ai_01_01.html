@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<title>챗봇</title>
+	<script src="STATIC/js/chatbot.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/chatbot.css"/>
+</head>
+<body>
+	<button class="chat__quick__buttoon">
+		<h1>AI 검색</h1>
+		<p>SIRT-gpt</p>
+	</button>
+	<div class="chat__bot__container open">
+		<div class="chat__bot__header">
+			<button class="chat__mobile__menu">
+				<i class="icon icon-chat-menu"></i>
+			</button>
+			<div class="chat__bot__title">
+				<span>법무법인 민후에 오신 것을 환영합니다.</span>
+				<span class="pc_only">AI로 편하게 검색하세요.</span>
+			</div>
+			<div class="chat__bot__tool">
+				<button title="최소화" class="pc_only" id="chatbot__minimum">
+					<i class="icon icon-chat-minimum"></i>
+				</button>
+				<button title="이전 크기로 복귀" class="pc_only" id="chatbot__screen">
+					<i class="icon icon-chat-screen"></i>
+				</button>
+				<button title="닫기" id="chatbot__close">
+					<i class="icon icon-chat-close"></i>
+				</button>
+			</div>
+		</div>
+		<div class="chat__bot__content">
+			<div class="chat__bot">
+				<!-- chating log -->
+				<div class="chat__bot__log__container">
+					<div class="chat__bot__log">
+						<div class="chat__message__node rtl_node">
+							<div class="chat__massage__item">
+								<div class="chat__bubble">
+									<p>민후에 저작권법 변호사가 있나요?</p>
+								</div>
+							</div>
+							<div class="chat__massage__item">
+								<div class="chat__bubble">
+									<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+									tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+									quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+									consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+									cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+									proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+								</div>
+								<!-- <div class="chat__time">24.06.25<br>10:14</div> -->
+							</div>
+						</div>
+						<div class="chat__message__node">
+							<div class="chat__thumb">
+								<img src="STATIC/img/chatbot/bot_thumbnail.svg">
+							</div>
+							<!-- <div class="chat__user__name">상대방 아이디</div> -->
+							<div class="chat__massage__item">
+								<div class="chat__bubble">
+									<p>네 그렇습니다. 원준성 변호사는 민후에서 총 27건의 저작권 소송을 수행한 바 있습니다. 그 중에 대표적인 승소사례는 다음과 같습니다.
+									원준성 변호사가 수행한 핑크퐁 아기상어 저작권침해금지 소송에서, 민후는 1심에 이어 2심에서도 전부 승소했습니다. 민후는 원고의 창작물이 저작권법상 2차적 저작물의 요건을 충족하지 못한다는 사실과 원고 창작물과 피고 창작물이 실질적으로 유사하지 않다는 점을 한국저작권위원회 감정 결과를 통해 입증하였고, 이를 근거로 피고에 대한 원고의 청구가 인정될 수 없음을 강력히 주장했습니다. 재판부는 본 법인의 주장을 인정, 피고 전부 승소 판결을 내렸습니다.</p>
+									<ul class="chat__attach">
+										<li>
+											<a href="">
+												<i class="icon icon-chat-clip"></i>
+												<span>법무법인 민후 핑크퐁 사건에서 전부 승소</span>
+											</a>
+										</li>
+										<li>
+											<a href="">
+												<i class="icon icon-chat-clip"></i>
+												<span>원준성 변호사 소개</span>
+											</a>
+										</li>
+									</ul>
+									<ul class="chat__btn__area">
+										<li>
+											<a href="" class="btn btn_bd btn_gray" id="saveBtn">
+												<i class="icon icon-chat-talk"></i>
+												<p><span>카톡 변호사</span> <span class="red">상담</span></p>
+												<i class="icon icon-arrow-right"></i>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="chat__message__timeline">
+							<p>새로운 주제로 전환되었습니다. (2024-09-01 18:55)</p>
+						</div>
+						<div class="chat__message__node rtl_node">
+							<div class="chat__massage__item">
+								<div class="chat__bubble">
+									<p>저작권 침해 손해배상 하면 최대 얼마까지 받을 수 있나요? 그동안 판결 봤을 때요</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- chating log // -->
+
+				<!-- mobile tools  -->
+				<div class="chat__mobile__tool">
+					<a href="" class="btn btn_bd">
+						<i class="icon icon-chat-talk2"></i>
+						<p><span>카톡 변호사 상담</span></p>
+						<i class="icon icon-arrow-right"></i>
+					</a>
+					<a href="tel:010-1234-1234" class="btn btn_bd">
+						<i class="icon icon-chat-phone"></i>
+						<p><span>전화 변호사 상담</span></p>
+						<i class="icon icon-arrow-right"></i>
+					</a>
+				</div>
+				<!-- mobile tools  -->
+
+				<!-- chating form -->
+				<div class="chat__bot__form">
+					<div class="chat__bot__help">
+						<span>*새로운 주제로 전환하기 : 이전 질문과 다른 새로운 주제의 질문을 할 경우 </span>
+						<span>*이전 질문과 다른 새로운 주제의 질문을 할 경우 </span>
+						<i class="icon icon-chat-add"></i>
+						<span>버튼을 눌러주세요. AI가 더 정확한 답변을 할 수 있습니다.</span>
+					</div>
+					<div class="chat__form__tool">
+						<button class="chat__bot__add">
+							<i class="icon icon-chat-add"></i>
+						</button>
+						<div class="chat__bot__help">
+							<span>새로운 주제로 전환하기 : 이전 질문과 다른 새로운 주제의 질문을 할 경우 </span>
+							<i class="icon icon-chat-add"></i>
+							<span>버튼을 눌러주세요. AI가 더 정확한 답변을 할 수 있습니다.</span>
+						</div>
+					</div>
+					<div class="chat__input__field">
+						<textarea placeholder="변호사 정보, 업무 사례에 대해 질문해주세요." rows="1"></textarea>
+						<button title="메세지 전송">
+							<i class="icon icon-chat-send"></i>
+						</button>
+					</div>
+				</div>
+				<!-- chating form  // -->
+			</div>
+			<div class="chat__bot__pop">
+				<div class="chat__pop__head">
+					<button class="chat__pop__close"><i class="icon icon-chat-close"></i></button>
+				</div>
+				<div class="chat__pop__content">
+					<div class="chat__ver">
+						<img src="STATIC/img/chatbot/chat_ver.svg">
+					</div>
+					<div class="chat__pop__tit">대화는 상담용, AI 학습용으로 활용됩니다.</div>
+					<div class="chat__pop__body">
+						<ul class="chat__pop__menu">
+							<li>
+								<div class="pop__menu">
+									<span class="chat__menu__index">1.</span>
+									<span>민후에 저작권법 변호사가 있나요?</span>
+									<i class="icon icon-arrow-right"></i>
+								</div>
+							</li>
+							<li>
+								<div class="pop__menu">
+									<span class="chat__menu__index">2.</span>
+									<span>그럼 원준성 변호사는 저작권 침해 소송에서 승소를 많이 했나요?</span>
+									<i class="icon icon-arrow-right"></i>
+								</div>
+							</li>
+							<li>
+								<div class="chat__pop__timeline">
+									<p>새로운 주제로 전환되었습니다.</p>
+									<p>(2024-09-01 18:55)</p>
+								</div>
+							</li>
+							<li>
+								<div class="pop__menu">
+									<span class="chat__menu__index">3.</span>
+									<span>저작권 침해 손해배상 하면 최대 얼마까지 받을 수 있나요? 그동안 판결 봤을 때요</span>
+									<i class="icon icon-arrow-right"></i>
+								</div>
+							</li>
+							<li>
+								<div class="pop__menu">
+									<span class="chat__menu__index">3.</span>
+									<span>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+									tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+									quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+									consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+									cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+									proident, sunt in culpa qui officia deserunt mollit anim id est laborum. 
+									Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+									tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+									quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+									consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+									cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+									proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+									Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+									tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+									quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+									consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+									cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+									proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+									Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+									tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+									quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+									consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+									cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+									proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </span>
+									<i class="icon icon-arrow-right"></i>
+								</div>
+							</li>
+						</ul>
+					</div>
+					<div class="chat__pop__log">
+						<span>귀하는 2024-09-01 18:24 에 </span>
+						<span>134.28.11.104 에서 접속하셨습니다.</span>
+					</div>
+				</div>
+				<!-- <div style="height: 20000px; background: red"></div> -->
+			</div>
+		</div>
+	</div>
+
+	<div class="chat__dialog" id="modal-exit">
+		<div class="chat__dialog_dim"></div>
+		<div class="chat_dialog_conent">
+			<div class="chat_dialog_head">
+				<button type="button" class="chat__dialog_close">
+					<i class="icon icon-chat-close"></i>
+				</button>
+			</div>
+			<div class="chat_dialog_title">챗봇은 자동 종료됩니다.</div>
+			<div class="chat_dialog_message">
+				보안을 위해 챗봇은 자동 종료됩니다.<br>
+				대화 내용을 저장하고 싶은 경우<br>
+				‘카톡 변호사 상담’ 기능을 이용해주세요.
+			</div>
+			<div class="chat_dialog_control">
+				<button type="button" class="chat_dialog_cancel">취소</button>
+				<button type="button" class="chat_dialog_submit">네, 종료할게요.</button>
+			</div>
+		</div>
+	</div>
+
+	<div class="chat__dialog" id="modal-save">
+		<div class="chat__dialog_dim"></div>
+		<div class="chat_dialog_conent">
+			<div class="chat_dialog_head">
+				<button type="button" class="chat__dialog_close">
+					<i class="icon icon-chat-close"></i>
+				</button>
+			</div>
+			<div class="chat_dialog_title">대화 내용 저장 후 상담하시겠습니까?</div>
+			<div class="chat_dialog_message">
+				대화 내용 저장시, 입력하시는 이메일로 대화내용을 전송해드립니다.<br>
+				‘아니오’ 선택시, 바로 카카오톡 채널 상담으로 연결해드립니다. 
+			</div>
+			<div class="chat_dialog_control">
+				<button type="button" class="chat_dialog_cancel">아니오</button>
+				<button type="button" class="chat_dialog_submit">네, 저장할게요</button>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let chat_exit = document.querySelector('#modal-exit');
+		let chat_save = document.querySelector('#modal-save');
+
+		let chatbot__close = document.querySelector('#chatbot__close');
+		let chat_saveBtn = document.querySelector('#saveBtn');
+
+		chatbot__close.addEventListener('click', function(){
+			dialogOpen(chat_exit);
+		});
+
+		chat_saveBtn.addEventListener('click', function(){
+			dialogOpen(chat_save);
+		});
+
+
+
+		const searchField = document.querySelector('.chat__input__field textarea');
+		// resize
+		const fieldResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		searchField.addEventListener('input', function(e){
+			fieldResizeHeight(e);
+        });
+
+	</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li class="active"><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<button type="button" class="icon_btn"><i class="icon icon_search"></i></button>
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="wiki_container">
+				<!-- tab -->
+				<div class="content_tab_wrap">
+					<ul class="content_tab">
+						<li>
+							<a href="">최신 위키</a>
+						</li>
+						<li class="active">
+							<a href="">전체 위키</a>
+						</li>
+					</ul>
+					<div class="search_total">
+						<i class="icon icon_doc"></i>
+						<p>오늘 새 위키 15개 (2025.1.5. 기준: 위키 15,123개)</p>
+					</div>
+				</div>
+
+				<!-- search -->
+				<div class="sub_search_wrap">
+					<div class="search_field">
+						<input placeholder="위키를 검색해보세요">
+						<div class="field-item">
+							<button title="취소" class="search_clear_btn" aria-hidden="true"></button>
+							<button title="검색" class="search_field_btn"></button>
+						</div>
+					</div>
+				</div>
+
+				<ul class="wiki_search_sort">
+					<li class="active">정확도순</li>
+					<li>위키 많은 순</li>
+					<li>위키 적은 순</li>
+				</ul>
+
+				<div class="wiki_list_cont">
+					<div class="wiki_search_empty">
+						<div class="search_empty">
+							<div class="search_empty_alert">
+								<span class="keyword">‘ㄱㄴㄷ’</span> 검색어와 일치하는 내용이 없습니다.
+							</div>
+							<div class="search_guide">
+								<p>[검색 가이드]</p>
+								<ul>
+									<li>검색어의 철자가 올바른지 확인해주세요.</li>
+									<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+									<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 :<a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 21층</span>
+							</div>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		const searchField = document.querySelector('.search_field input');
+		const searchClearBtn = document.querySelector('.search_clear_btn');
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+	</script>
+	<!-- select js -->
+	<script type="text/javascript">
+		function categoryToggle(e){
+			let target = e.currentTarget.closest('.category-selector-wrap');
+			console.log(target);
+			// show & hide
+			if( !target.classList.contains('open')){
+				target.classList.add('open');
+			} else {
+				target.classList.remove('open');
+			}
+		}	
+
+		function optionSelected(e){
+			let parent = e.currentTarget.closest('.category-selector-wrap');
+			let selected = parent.querySelector('.category-selected');
+			let option = e.currentTarget.innerHTML;
+			siblingsRemove(e.currentTarget, 'selected');
+			categoryToggle(e);
+			selected.innerHTML = option;
+		}
+		
+		let categorySelect = document.querySelectorAll('.category-selected');
+		let categoryOption = document.querySelectorAll('.category-option');
+		for(const selector of categorySelect){
+			selector.addEventListener('click', categoryToggle);
+		}
+
+		for(const option of categoryOption){
+			option.addEventListener('click', function(e){
+				e.preventDefault();
+				optionSelected(e);
+			});
+		}
+
+
+		let categroy_wiki_list = document.querySelectorAll('.categroy-wiki-list li');
+		for(const menu of categroy_wiki_list){
+			menu.addEventListener('click', function(e){
+				siblingsRemove(menu, 'selected');
+			});
+		}
+	</script>
+</body>
+</html>

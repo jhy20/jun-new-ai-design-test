@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign_container">
+				<div class="progress_steps">
+					<div class="progress_step_bar" style="width: 75%"></div>
+				</div>
+				<div class="sign_content">
+					<div class="sign_header">
+						<h1 class="sign_header_title">
+							네플라<br>
+							가입동기를 선택해주세요
+						</h1>
+						<div class="sign_header_alert">
+							가입동기 정보는 오직 서비스 품질 향상을 위한<br>
+							통계용으로서, 선택 즉시 익명화하여 별도 보관되며<br>
+							회원정보와 연계되지 않습니다.
+						</div>
+					</div>
+					<form class="" novalidate onsubmit="return validCheck(this)" id="form">
+						<div class="form_fields">
+							<div class="field_area">
+								<div class="field_select" id="select_01">
+									<input type="" name="" placeholder="가입동기를 선택해주세요" readonly>
+									<i class="icon icon_arrow_down"></i>
+								</div>
+								<div class="field_count" aria-hidden="true">
+									<div class="field_input">
+										<textarea placeholder="내용을 입력해주세요 (공백포함 150자 이내)" id="countInp" data-maxlength="150"></textarea>
+									</div>
+									<div class="field_bit">(<span class="current">0</span>/150)</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="btn_area">
+							<button class="btn btn_bd btn_white" type="submit">
+								<i class="icon icon-14 icon_arrow_left_g"></i>
+								<span>이전</span>
+							</button>
+							<button class="btn btn_primary" type="submit" disabled id="submitBtn">
+								<span>제출하기</span> 
+								<i class="icon icon-14 icon_arrow_right_w"></i>
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- selector -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="select_01_modal">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-selector">
+	    				<h4 class="text_center">가입동기 목록</h4>
+	    				<div class="modal-scroll-container">
+							<ul  class="modal-scrollable">
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="purpose">
+										<label>지식정보를 얻기 위해</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="purpose">
+										<label>사건/자문을 맡길 변호사를 찾기 위해</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="purpose">
+										<label>전문성을 홍보하기 위해</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="purpose" value="etc">
+										<label>기타(직접 입력)</label>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit" id="submit" disabled>적용</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- selector // -->
+
+	<script type="text/javascript">
+		function EtcSelected(selected){
+			let isEtc = selected == 'etc';
+			let selectField = document.querySelector('#select_01'); 
+			let etcField = document.querySelector('.field_count');
+			if(isEtc){
+				selectField.classList.add('selected');
+			} else {
+				selectField.classList.remove('selected');
+			}
+			ariaHandler(etcField,'hidden', !isEtc);
+		}
+
+		let checkbox = document.querySelectorAll('input[name="purpose"]');
+		let selector = document.querySelector('#select_01 input');
+		function callback(e){
+			let selected, value;
+			for(const input of checkbox){
+				value = input.nextElementSibling.innerText;
+				if(input.checked == true){
+					selected = input.value;
+					selector.value = value;
+				}
+			}
+			EtcSelected(selected);
+		}
+		_showModal('#select_01', '#select_01_modal', callback); // 직업군
+
+		let submitBtn = document.querySelector('#submit');
+		checkbox.forEach( function(el){
+			el.addEventListener('change', function(e){
+				submitBtn.disabled = false;
+			});
+		});
+
+		let field = document.querySelector("#countInp");
+			field.addEventListener("input", inputCount);
+		    function inputCount(e){
+		    	let parent, target, length, counter, limit;
+
+		    	target = e.target;
+		    	limit = parseInt(target.dataset.maxlength);
+		    	parent = target.closest('.field_count')
+		    	length = target.value.length;
+		    	counter = parent.querySelector('.field_bit .current');
+
+				console.log(length == 0);
+				length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+		    	if(counter){
+					counter.innerHTML = length;
+					if(length > limit) {
+						counter.innerHTML = limit;
+						target.value = target.value.substr(0, limit);
+						target.value = target.value.substr(0, limit);
+					} else {
+						counter.innerHTML = length;
+					}
+		    	} 
+		    }
+	</script>
+</body>
+</html>

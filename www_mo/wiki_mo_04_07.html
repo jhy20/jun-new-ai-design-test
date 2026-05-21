@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<button type="button" title="메뉴" class="header-button" id="headerGnbBtn">
+						<i class="icon icon_bugger"></i>
+					</button>
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_large.svg" alt="로고">
+					</a>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인/회원가입</a>
+						<!-- <button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button> -->
+					</div>
+				</div>
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="content_search_wrap">
+				<div class="search_field">
+					<input type="search" name="" id="keyWordField">
+					<div class="field-item">
+						<button title="검색" class="search_field_btn"></button>
+					</div>
+				</div>
+			</div>
+			<div class="content_filter_tab">
+				<li data-content-type="all">
+					<span>전체</span>
+					<span>15,135</span>
+				</li>
+				<li data-content-type="위키">
+					<span>위키</span>
+					<span>35,135</span>
+				</li>
+				<li data-content-type="판례">
+					<span>판례</span>
+					<span>15,135</span>
+				</li>
+				<li data-content-type="법령">
+					<span>법령</span>
+					<span>15,135</span>
+				</li>
+				<li data-content-type="전문가" class="active">
+					<span>전문가</span>
+					<span>15</span>
+				</li>
+				<li data-content-type="인사이트">
+					<span>인사이트</span>
+					<span>25,135</span>
+				</li>
+			</div>
+			<div class="wiki_search_wrap">
+				<!-- 전문가 -->
+				<div class="wiki_search_result" data-content-type="전문가">
+					<div class="search_result_head">
+						<h4>전문가</h4>
+						<p class="gray5">10</p>
+					</div>
+					<div class="search_result_content">
+						<ul class="wiki_search_list">
+							<li>
+								<div class="expert_profile_card">
+									<div class="profile_card_head">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+										<div class="profile_card_info">
+											<h4>일문일답 변호사</h4>
+											<p class="els2">법무법인 민후 일문일답 변호사 법무법인 민후 일문일답 변호사법무법인 민후 일문일답 변호사법무법인 민후 일문일답 변호사법무법인 민후 일문일답 변호사법무법인 민후 일문일답 변호사법무법인 민후 일문일답 변호사</p>
+										</div>
+									</div>
+									<div class="profile_card_body">
+										<p class="els3">사법연수원 95기 법무법인 네플라 대표변호사, 변리사 대한상사중재원 중재인 과학기술정보통신부 고문변호사 관세청 고문변호사 서울대학교 전자공학과 서울대학교 공과대학원 석사 서울대학교 방송통신법정책과정 수료 조지워싱턴대 국제거래법 연수 서울대학교 나노 IP 최고전략과정 추가 글을 쓰면 점점점으로 나온다.</p>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="expert_profile_card">
+									<div class="profile_card_head">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+										<div class="profile_card_info">
+											<h4>일문일답 변호사</h4>
+											<p class="els2">법무법인 민후 일문일답 변호사</p>
+										</div>
+									</div>
+									<div class="profile_card_body">
+										<p class="els3">사법연수원 95기</p>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="expert_profile_card">
+									<div class="profile_card_head">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+										<div class="profile_card_info">
+											<h4>일문일답 변호사</h4>
+											<p class="els2">법무법인 민후 일문일답 변호사</p>
+										</div>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="expert_profile_card">
+									<div class="profile_card_head">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+										<div class="profile_card_info">
+											<h4>일문일답 변호사</h4>
+										</div>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+					<div class="btn btn_rd btn_gray">
+						<span>더보기 (1/20)</span>
+						<i class="icon icon_arrow_down"></i>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let reviewSlide_obj = [];
+		let reviewSlides = document.querySelectorAll('.bbs_review_prev .swiper-container');
+		for (const slide of reviewSlides) {
+			let review_swiper = new Swiper(slide, {
+				slidesPerGroup: 1,
+				observer: true,
+				observeParents: true,
+				slidesPerView: 1.2,
+				spaceBetween: 10,
+			});
+			reviewSlide_obj.push(review_swiper);
+        }
+	</script>
+
+	<script type="text/javascript">
+		let filter_Tab = document.querySelectorAll('.content_filter_tab li');
+		let result = document.querySelectorAll('.wiki_search_result');
+		filter_Tab.forEach( (el, index) => {
+			el.addEventListener('click', function(e){
+				for (const tab of filter_Tab) {
+		        	tab.classList.remove('active');
+		        }
+				el.classList.add('active');
+
+				let type = el.dataset.contentType;
+				if(type == 'all'){
+					for (const target of result) {
+			        	target.hidden = false;
+			        }
+				} else {
+					for (const target of result) {
+			        	target.hidden = true;
+			        }
+					let target = document.querySelector(`.wiki_search_result[data-content-type="${type}"]`);
+					target.hidden = false;
+				}
+			});
+		})
+
+
+		// 검색 하이라이트 
+		const instance = new Mark(document.querySelectorAll(".wiki_search_list *"));
+		const keyWordField = document.querySelector('#keyWordField');
+
+		function higtlight_keyword(keyword){
+            instance.unmark(); // 하이라이트 제거 
+            instance.mark(keyword); // 하이라이트 추가
+		}
+
+		// 검색어입력 
+		keyWordField.addEventListener('input', function(e) {
+            higtlight_keyword(e.target.value);
+        });
+	</script>
+	<!-- select js -->
+</body>
+</html>

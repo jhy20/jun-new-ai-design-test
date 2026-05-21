@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign_container">
+				<div class="progress_steps">
+					<div class="progress_step_bar" style="width: 66.67%"></div>
+				</div>
+				<div class="sign_content">
+					<div class="sign_header">
+						<h1 class="sign_header_title">
+							네플라<br>
+							일반회원 가입
+						</h1>
+						<div class="sign_header_alert">로그인 정보를 입력해주세요.</div>
+					</div>
+					<form class="" novalidate onsubmit="return validCheck(this)" id="form">
+						<div class="form_fields">
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">아이디(이메일)</span>
+								</div>
+								<div class="field_request">
+									<div class="field_input success">
+										<div class="field_item">
+											<i class="icon symbol-kakao"></i>
+										</div>
+										<input type="" name="" placeholder="01012345678" value="zozorozo@naver.com">
+									</div>
+									<button type="button" class="btn btn_rd btn_primary" disabled>인증완료</button>
+								</div>
+
+								<div class="invalid_feedback"></div>
+							</div>
+
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">닉네임</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="nickName" placeholder="닉네임을 입력해주세요">
+								</div>
+								<div class="field_tooltip">
+									* 한글, 영문 대소문자, 숫자만 가능합니다. (15자 이내)
+								</div>
+								<div class="field_col">
+									<div class="checkbox check-type-01">
+										<input type="checkbox" name="">
+										<label><p class="text14">이메일 앞자리 사용</p></label>
+									</div>
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">휴대전화번호</span>
+								</div>
+								<div class="field_request">
+									<div class="field_input success">
+										<input type="" name="" placeholder="01012345678" value="01011112222">
+									</div>
+									<button type="button" class="btn btn_rd btn_primary" disabled>인증번호 전송</button>
+								</div>
+								<div class="field_request" aria-hidden="true" id="verifyField">
+									<div class="field_input">
+										<input type="" name="code" placeholder="인증번호">
+										<div class="field_timer">00:00</div>
+									</div>
+									<button type="button" class="btn btn_rd btn_primary" id="vertifyBtn2">인증번호 확인</button>
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_text">직업군</span>
+								</div>
+								<div class="field_select" id="select_01">
+									<input type="" name="" placeholder="직업을 선택해주세요" readonly>
+									<i class="icon icon_arrow_down"></i>
+								</div>
+							</div>
+						</div>
+
+						<ul class="sign_terms_wrap">
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="allCheck">
+								<label><p class="bold text16">전체동의</p></label>
+							</div>
+						</li>
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="terms" class="required">
+								<label class="text14"><span class="red">[필수] </span>만 14세 이상입니다.</label>
+							</div>
+						</li>
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="terms" class="required">
+								<label class="text14"><span class="red">[필수] </span>이용약관 동의</label>
+							</div>
+							<div class="view_line"  id="btn01">
+								<i class="icon icon_arrow_right_g"></i>
+							</div>
+						</li>
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="terms" class="required">
+								<label class="text14">
+									<p><span class="red">[필수] </span>개인정보 수집·이용 동의</p>
+								</label>
+							</div>
+							<div class="view_line" id="btn02">
+								<i class="icon icon_arrow_right_g"></i>
+							</div>
+						</li>
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="terms">
+								<label class="text14">
+									<p><span class="gray">[선택] </span>마케팅 정보 수신 및 개인정보수집·이용동의</p>
+								</label>
+							</div>
+							<div class="view_line" id="btn03">
+								<i class="icon icon_arrow_right_g"></i>
+							</div>
+						</li>
+						<li>
+							<div class="checkbox check-type-01">
+								<input type="checkbox" name="terms">
+								<label class="text14">
+									<p><span class="gray">[선택] </span>[선택] 뉴스레터 수신 및 개인정보수집·이용 동의</p>
+								</label>
+							</div>
+							<div class="view_line" id="btn04">
+								<i class="icon icon_arrow_right_g"></i>
+							</div>
+						</li>
+					</ul>
+
+						<div class="btn_area">
+							<button class="btn btn_bd btn_white" type="submit">
+								<i class="icon icon-14 icon_arrow_left_g"></i>
+								<span>이전</span>
+							</button>
+							<button class="btn btn_primary" type="submit" disabled id="submitBtn">
+								<span>다음</span> 
+								<i class="icon icon-14 icon_arrow_right_w"></i>
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- selector -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="select_01_modal">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-selector">
+	    				<h4 class="text_center">직업군 목록</h4>
+	    				<div class="modal-scroll-container">
+							<ul  class="modal-scrollable">
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="jobs">
+										<label>회사원</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="jobs">
+										<label>학생</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="jobs">
+										<label>기업 법무담당자</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="jobs">
+										<label>변호사,검사,판사</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="jobs">
+										<label>법학박사,법학교수</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="jobs">
+										<label>기타 전문직</label>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-02">
+										<input type="radio" name="jobs">
+										<label>기타</label>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit" id="submit" disabled>적용</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- selector // -->
+
+	<script type="text/javascript">
+
+		let checkbox = document.querySelectorAll('input[name=jobs]');
+		let selector = document.querySelector('#select_01 input');
+		function callback(e){
+			for(const input of checkbox){
+				let value = input.nextElementSibling.innerText;
+
+				if(input.checked == true){
+					selector.value = value;
+				}
+			}
+		}
+		_showModal('#select_01', '#select_01_modal', callback); // 직업군
+
+		let submitBtn = document.querySelector('#submit');
+		checkbox.forEach( function(el){
+			el.addEventListener('change', function(e){
+				submitBtn.disabled = false;
+			});
+		});
+
+
+	</script>
+
+	<script type="text/javascript">
+		// key press event
+		let pressInput = document.querySelectorAll('input');
+		const pressHandle = (e) => {
+			let input,value2;
+			input = e.target;
+			if(input.name === 'password_re'){
+				value2 = document.querySelector('input[name=password]').value;
+			} 	
+			_valid(input.name, input.value, value2);
+		}
+		pressInput.forEach( function(input){          
+            input.addEventListener('input', pressHandle);
+            input.addEventListener('focus', function(){
+            	let parent = input.closest('.field_input');
+            	if(parent){
+            		parent.classList.add('focus');
+            	}
+
+            	if(input.closest('.field_request')){
+            		input.closest('.field_request').classList.add('focus')
+            	}
+            });
+            input.addEventListener('focusout', function(){
+            	let parent = input.closest('.field_input');
+            	if(parent){
+            		parent.classList.remove('focus');
+            	}
+
+            	if(input.closest('.field_request')){
+            		input.closest('.field_request').classList.remove('focus')
+            	}
+            });
+        });
+
+		let vertifyBtn = document.querySelector('#vertifyBtn'); // 인증번호 요청
+		let vertifyBtn2 = document.querySelector('#vertifyBtn2');  // 인증번호 확인
+		let vertifyField = document.querySelector('#verifyField'); // 인증번호 입력
+
+		// timeout callback
+		function TimerAlert(){
+			alert('인증시간 초과');
+			ariaHandler(vertifyField, 'hidden', 'true');
+		}
+		// 인증번호 요청
+		vertifyBtn.addEventListener('click', function(e) {
+			vertifyBtn.innerText = '인증번호 재전송';
+			ariaHandler(vertifyField, 'hidden', 'false');
+			validTimer(vertifyBtn, vertifyField, 300, TimerAlert);
+		});
+
+		// 인증확인.
+		vertifyBtn2.addEventListener('click', function(e) {
+			let field = vertifyBtn2.previousElementSibling;
+			let input = field.querySelector('input');
+			let getvalue = '인증코드'; // get api code
+			let vertify = _valid(input.name, input.value, getvalue);
+
+			if(vertify){
+				vertifySuccess(vertifyBtn.previousElementSibling);
+				vertifyBtn.innerText = '인증완료';
+				vertifyBtn.disabled = true;
+			} else {
+				vertifyfailed(vertifyBtn2.previousElementSibling);
+				vertifyBtn.disabled = false;
+			}
+			ariaHandler(vertifyField, 'hidden', vertify);
+		});
+
+	</script>
+</body>
+</html>

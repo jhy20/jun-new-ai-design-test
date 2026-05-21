@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>결제하기</title>
+</head>
+<body class="sub_page">
+	<div class="vh_container">
+		
+	</div>
+	<!-- 모달-->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 결제 -->
+		<div class="modal-content" id="paymentModal">
+			<div class="payment_modal">
+				<div class="plan_card_header">
+					<p class="title blue">리걸독스 와이즈</p>
+					<ul>
+						<li><p>리걸독스 와이즈를 이용하려면 결제가 필요합니다.</p></li>
+					</ul>
+				</div>
+				<div class="modal-body">
+
+					<div class="price">
+						<div class="price_header">
+							<div class="row">
+								<p>인당 월 34,900원</p>
+								<span>월 기준 (부가세 포함)</span>
+							</div>
+							<div class="row">
+								<p>월 <span>49,900</span>원</p>
+								<span>30%</span>
+							</div>
+						</div>
+						<div class="price_desc">
+							<p>
+								출시기념 프로모션 가격입니다 뒤에, 프로모션 가격은 일정 기간 적용 후 정가로 전환되며,
+								전환 시 별도로 사전 동의를 요청드립니다. 프로모션 가격의 적용기간은  여기를 참조해 주세요.
+							</p>
+							<a href="javascript:void(0)" class="link_btn" onclick="promoteModal()">
+								<span>자세히 보기 </span>
+							</a>
+						</div>
+					</div>
+
+					<div class="plan_check_group">
+						<ul class="plan_check_list">
+							<li><p>서면 내 증거 즉시 검색 및 1초 삽입</p></li>
+							<li><p>클릭 1번으로 서면 내 모든 증거번호 자동 생성</p></li>
+							<li><p>클릭 1번으로 엉킨 증거번호 1초 만에 자동 재정렬</p></li>
+							<li><p>AI로 최적 증거 자동 매칭 및 연결</p></li>
+						</ul>
+						<ul class="plan_check_list">
+							<li><p>클릭 1번으로 증거목록 1초 만에 자동 생성/관리</p></li>
+							<li><p>흩어진 증거들 자료풀로 체계적 관리 및 서면 연동</p></li>
+							<li><p>변호사에게 익숙한 에디터 환경(한글 웹 SaaS) 제공</p></li>
+							<li><p>한컴 라이선스 적용, 한글 프로그램 별도 구매 불필요.</p></li>
+						</ul>
+						<ul class="plan_check_list">
+							<li><p>100GB 저장 공간 제공으로 대량 문서를 걱정 없이<br> 처리하며 실질적인 사건 수행 가능</p></li>
+							<li><p>OCR로 이미지, PDF, 카톡 캡쳐도 모두 읽어 증거 추천</p></li>
+							<li><p>기관회원 최초 결제 시 1개월 비용으로 2개월 사용 가능</p></li>
+						</ul>
+					</div>
+
+					<div class="modal-button-area">
+						<button type="button" class="btn btn_primary modal-button-submit">
+							<span>출시 기념 특가 (월 34,900원) 지금 바로 시작하기</span>
+						</button>
+					</div>
+
+					<div class="guide_text">
+						<ul>
+							<li><p>결제 중 궁금한 점은 아래로 문의해 주세요.</p></li>
+							<li><p>운영 담당자: 010 - 2231 - 2551</p>|<a href="">고객센터 바로가기</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- 프로모션  -->
+		<div class="modal-content" id="promoteModal">
+			<div class="promote_modal">
+				<div class="modal-header">
+					<h1>Q. 프로모션 할인가(월 34,900원)는 계속 유지되나요?</h1>
+				</div>
+				<div class="modal-body">
+					<div class="promote_detail">
+						<pre>
+							A. 출시 기념 프로모션 할인가는 한시적으로 운영되며 할인가 적용 기간은 결제 수단 등록 시점에 따라 달라집니다. 결론부터 말씀드리면, 일찍 등록하실수록, 특히 LES 2025 현장에서 등록하시는 것이 가장 유리합니다.
+
+							[최대 혜택] LES 2025 현장 등록 시 (25년 12월 3~5일): 2027년 1월까지 월 34,900원의 할인가가 보장됩니다.
+
+							[출시 기념] 2026년 3월 31일까지 등록 시: 2026년 12월까지 월 34,900원의 할인가가 적용됩니다.
+
+							[프로모션 종료] 2026년 4월 1일부터 등록 시: 정가인 월 49,900원으로 결제됩니다.
+
+							또한, 프로모션 기간 내에 할인가로 구독하시더라도 중간에 해지 후 다시 등록하시는 경우에는 정가(49,900원)가 적용되니 유의하시기 바랍니다. (참고로 리걸독스 와이즈의 기본 기능은 2026년도에도 변호사님들의 의견을 받아 지속적으로 추가될 예정입니다.)
+
+							A. 출시 기념 프로모션 할인가는 한시적으로 운영되며 할인가 적용 기간은 결제 수단 등록 시점에 따라 달라집니다. 결론부터 말씀드리면, 일찍 등록하실수록, 특히 LES 2025 현장에서 등록하시는 것이 가장 유리합니다.
+
+							[최대 혜택] LES 2025 현장 등록 시 (25년 12월 3~5일): 2027년 1월까지 월 34,900원의 할인가가 보장됩니다.
+
+							[출시 기념] 2026년 3월 31일까지 등록 시: 2026년 12월까지 월 34,900원의 할인가가 적용됩니다.
+
+							[프로모션 종료] 2026년 4월 1일부터 등록 시: 정가인 월 49,900원으로 결제됩니다.
+
+							또한, 프로모션 기간 내에 할인가로 구독하시더라도 중간에 해지 후 다시 등록하시는 경우에는 정가(49,900원)가 적용되니 유의하시기 바랍니다. (참고로 리걸독스 와이즈의 기본 기능은 2026년도에도 변호사님들의 의견을 받아 지속적으로 추가될 예정입니다.)
+
+							A. 출시 기념 프로모션 할인가는 한시적으로 운영되며 할인가 적용 기간은 결제 수단 등록 시점에 따라 달라집니다. 결론부터 말씀드리면, 일찍 등록하실수록, 특히 LES 2025 현장에서 등록하시는 것이 가장 유리합니다.
+
+							[최대 혜택] LES 2025 현장 등록 시 (25년 12월 3~5일): 2027년 1월까지 월 34,900원의 할인가가 보장됩니다.
+
+							[출시 기념] 2026년 3월 31일까지 등록 시: 2026년 12월까지 월 34,900원의 할인가가 적용됩니다.
+
+							[프로모션 종료] 2026년 4월 1일부터 등록 시: 정가인 월 49,900원으로 결제됩니다.
+
+							또한, 프로모션 기간 내에 할인가로 구독하시더라도 중간에 해지 후 다시 등록하시는 경우에는 정가(49,900원)가 적용되니 유의하시기 바랍니다. (참고로 리걸독스 와이즈의 기본 기능은 2026년도에도 변호사님들의 의견을 받아 지속적으로 추가될 예정입니다.)
+						</pre>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_primary modal-button-submit">
+						<span>확인</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 프로모션 // -->
+
+		<!-- 취소 완료 -->
+		<div class="modal-content" id="cancelConfirmModal">
+			<div class="result_modal">
+				<div class="modal-header">
+					<h1>결제 미진행.</h1>
+				</div>
+				<div class="modal-body">
+					<ul class="modal-alert-ul left">
+						<li><p>결제 미진행 되었습니다. <br> 랜딩페이지로 이동합니다.</p></li>
+					</ul>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_primary modal-button-submit">
+						<span>이동</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 취소 완료 // -->
+
+		<!-- 취소 확인 -->
+		<div class="modal-content" id="cancelModal">
+			<div class="modal-header">
+				<h1>결제를 원하지 않으시겠습니까?.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul left">
+					<li><p>결제를 진행하지 않으시겠습니까?<br>  나중에 언제든 결제하실 수 있습니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>결제안함</span>
+				</button>
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>결제진행</span>
+				</button>
+			</div>
+		</div>
+		<!-- 취소 확인 // -->
+
+		<!-- 구성원 설정 -->
+		<div class="modal-content" id="membersetModal">
+			<div class="memberset_modal">
+				<div class="modal-header">
+					<h1>사용할 구성원 인원수를 설정해주세요.</h1>
+				</div>
+				<div class="modal-body">
+					<div class="field_row">
+						<div class="field_head">
+							<span class="field_label">희망 구성원 인원수</span>
+						</div>
+						<div class="field_count_ctrl">
+							<button type="button" class="ctrl_button_decrement">
+								<i class="icon icon_black icon_minus_d"></i>
+							</button>
+							<input type="" name="" placeholder="사용할 구성원 자리 수를 숫자로 입력해 주세요." class="ctrl_counter_input">
+							<button type="button" class="ctrl_button_increment">
+								<i class="icon icon_black icon_plus_d"></i>
+							</button>
+						</div>
+					</div>
+					<div class="payment_receipt">
+						<div class="payment_receipt_table">
+							<div class="payment_receipt_th">
+								<p>이용 및 인원</p>
+								<p>인당 월별 요금</p>
+								<p>합계 금액</p>
+							</div>
+							<div class="payment_receipt_td">
+								<div class="payment_receipt_tr">
+									<p class="txt_left">1개월  x - 명</p>
+									<p>34,900원</p>
+									<p>- 원</p>
+								</div>
+								<div class="payment_receipt_tr receipt_discount">
+									</td>
+									<p>- 0원 할인</p></td>
+									<p>- 원</p></td>
+								</div>
+								<div class="payment_receipt_tr receipt_total">
+									<p class="txt_left"><strong>최종 요금</strong></p>
+									<p><span>(VAT 포함)</span> <strong>  - 원</strong></p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn modal-button-cancel">
+						<span>취소</span>
+					</button>
+					<button type="button" class="btn btn_primary modal-button-submit" disabled>
+						<span>다음</span>
+						<i class="icon icon_white icon_arrow_right_sm"></i>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 구성원 설정  //-->
+
+		<!-- 구성원 설정 -->
+		<div class="modal-content" id="creditModal">
+			<div class="credit_modal">
+				<div class="modal-header">
+					<h1>결제 수단을 설정해 주세요.</h1>
+					<div class="guide_box">
+						<p>결제 중 궁금한 점은 아래로 문의해 주세요.</p>
+						<ul>
+							<li><p>운영 담당자: 010 - 2231 - 2551</p></li>
+							<li><p>고객센터: <a href="">고객센터 바로가기</a></p></li>
+							<li><p>간편결제(네이버페이, 카카오페이, 토스페이)는 2026년 1월 중 오픈 예정입니다.</p></li>
+							<li><p>결제 화면이 넘어가지 않을 경우, 팝업 차단을 해제하고 다시 시도해주세요.</p></li>
+						</ul>
+					</div>
+				</div>
+				<div class="modal-body">
+					<div class="payment_credit_menu">
+						<label class="payment_credit_option">
+							<input type="radio" name="credit">
+							<div class="payment_credit_label">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_credit.png">
+								</div>
+								<p>신용카드 결제</p>
+							</div>
+						</label>
+						<label class="payment_credit_option">
+							<input type="radio" name="credit">
+							<div class="payment_credit_label">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_naverpay.png">
+								</div>
+								<p>NAVER Pay 결제</p>
+							</div>
+						</label>
+						<label class="payment_credit_option">
+							<input type="radio" name="credit">
+							<div class="payment_credit_label">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_kakaopay.png">
+								</div>
+								<p>kakao Pay 결제</p>
+							</div>
+						</label>
+						<label class="payment_credit_option">
+							<input type="radio" name="credit">
+							<div class="payment_credit_label">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_toss.png">
+								</div>
+								<p>Toss Pay 결제</p>
+							</div>
+						</label>
+					</div>
+					<div class="payment_credit_guide">
+						<div class="payment_credit_guide_text">
+							<h5>계좌이체</h5>
+							<p>
+								계좌 이체는 현재 구글폼으로 신청을 받은 후 결제 진행되며, 계좌이체 버튼 선택 → “다음 버튼” 선택 시 구글폼 노출 →  구글폼에 정보 입력 → 제출 하시면 됩니다.
+							</p>
+						</div>
+						<i class="icon icon_arrow_right_sm"></i>
+					</div>
+ 
+					<div class="payment_credit_terms">
+						<h1>정기 결제에  동의해 주세요.</h1>
+						<label class="checkbox check-type-03">
+							<input type="checkbox" name="">
+							<div class="checkbox_label">
+								<div class="payment_credit_terms_text">
+									<p><span class="primary">[필수]</span> 결제 시 최초 29일 무료 제공  후 자동 결제 되며, 결제 되기 7일, 3일 전에 결제한 이메일과 문자로 알림이 전송됩니다.</p>
+									<ul>
+										<li>예) 2025년 11월 1일 결제 시, 11월 1일 ~ 11월 29일까지 29일간 무료로 이용하실 수 있으며, 11월 30일부터 매월 34,900원이 자동 결제됩니다.</li>
+									</ul>
+								</div>
+							</div>
+						</label>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn modal-button-cancel">
+						<span>취소</span>
+					</button>
+					<button type="button" class="btn btn_primary modal-button-submit" disabled>
+						<span>다음</span>
+						<i class="icon icon_white icon_arrow_right_sm"></i>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 구성원 설정  //-->
+
+		<!-- 구성원 설정 -->
+		<div class="modal-content" id="paymentConfirmModal">
+			<div class="modal-header">
+				<h1>빌링 결제 성공</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul left">
+					<li><p>승인번호: 85370548</p></li>
+					<li><p>TID: t_2507172m01012510301532558350</p></li>
+					<li><p>금액: 100원</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 구성원 설정  //-->
+	</div>
+
+	<!-- toast -->
+	<div class="taost-container">
+		<div class="taost-content">
+		</div>
+	</div>
+	<!-- toast // -->
+	<script type="text/javascript">
+		// 프로모션
+		const promoteModal = () => {
+			modal.confirm('#promoteModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		            	paymentModal();
+		            }
+		        }
+		    );
+		}
+
+		// 취소 완료
+		const cancelConfirmModal = () => {
+			modal.confirm('#cancelConfirmModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                // callback(); 
+		            }
+		        }
+		    );
+		}
+		
+
+		// 취소 확인
+		const cancelModal = () => {
+			modal.confirm('#cancelModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                membersetModal();
+		            }
+		        },
+		        function(result) { // dimlayer callback 
+		            if (result) {
+		                cancelConfirmModal(); 
+		            }
+		        },
+		        function(result) { // dimlayer callback 
+		            if (result) {
+		                cancelConfirmModal(); 
+		            }
+		        },
+		    );
+		}
+
+		// 결제하기
+		const paymentModal = () => {
+			modal.confirm('#paymentModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                membersetModal();
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                cancelModal();
+		            }
+		        },
+		        function(result) { // cancel callback
+		            if (result) {
+		                cancelModal();
+		            }
+		        }
+		    );
+		}
+
+		// 구성원 설정
+		const membersetModal = () => {
+			modal.confirm('#membersetModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                creditModal();
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                cancelModal();
+		            }
+		        },
+		        function(result) { // cancel callback
+		            if (result) {
+		                cancelModal();
+		            }
+		        }
+		    );
+		}
+
+		// 결제수단
+		const creditModal = () => {
+			modal.confirm('#creditModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                // paymentConfirmModal();
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                // cancelModal(); 
+		            }
+		        },
+		        function(result) { // cancel callback
+		            if (result) {
+		                // cancelModal(); 
+		            }
+		        }
+		    );
+		}
+
+		const paymentConfirmModal = () => {
+			modal.confirm('#paymentConfirmModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                // cancelModal(); 
+		            }
+		        },
+		        function(result) { // cancel callback
+		            if (result) {
+		                // cancelModal(); 
+		            }
+		        }
+		    );
+		}
+
+		// paymentModal();
+
+	</script>
+	<script type="text/javascript">
+		// toast
+		let toastMessage = new ToastMessage('.taost-content', 2500); // 2.5sec
+
+		// input counter
+		let counterSubmitbtn = document.querySelector('#membersetModal .modal-button-submit');
+		const changeInput = (event, NumControls) => {
+			console.log(event);
+			counterSubmitbtn.disabled = NumControls.counter <= 0;
+			const isNum = NumControls.isNumber(event.data);
+			if(!isNum && event.type == 'input'){
+				toastMessage.toastAdd('숫자만 입력 가능합니다.', 'fail');
+			}
+		}
+		const NumControls = new NumberCount(changeInput);
+		document.addEventListener('DOMContentLoaded', NumControls.ready);
+
+
+		// payment select
+		let paymentSubmitbtn = document.querySelector('#creditModal .modal-button-submit');
+		const paymentOption = document.querySelectorAll('[name="credit"]');
+		paymentOption.forEach((checkbox) => {
+			checkbox.addEventListener('change', (e) => {
+				paymentSubmitbtn.disabled = false;
+			});
+		})
+
+	</script>
+
+
+
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 거래 담당자 정보 입력 -->
+		<div class="modal-content" id="planAccountModal">
+			<form class="plan_account_modal" id="planAccountForm">
+				<div class="modal-header">
+					<h1>거래 담당자 정보 입력</h1>
+					<button type="button" class="modal-button-cancel">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<ul class="modal-customer">
+						<li><p>입금 금액 : 1,616,760원</p></li>
+						<li>
+							<p>입금 계좌 : 국민은행 <span id="copyText">279601-04-204766</span>  네플라</p> 
+							<button type="button" class="link_btn" onclick="copyClopBoard('copyText')">
+								<span clas="primary">계좌번호 복사</span>
+							</button>
+						</li>
+						<li><p>입금이 확인되면 담당자님 연락처로 구독 안내를 드리겠습니다.</p></li>
+					</ul>
+
+					<div class="field_row">
+						<div class="field_label">
+							<span class="field_label_text">담당자명</span>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="담당자 이름을 입력해 주세요.">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_label">
+							<span class="field_label_text">담당자 이메일</span>
+						</div>
+						<div class="field_input_lg">
+							<input type="password" name="" placeholder="이메일을 입력해 주세요.">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_label">
+							<span class="field_label_text">휴대전화번호</span>
+						</div>
+						<div class="field_input_lg">
+							<input type="password" name="" placeholder="01012345678">
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>이전</span>
+					</button>
+					<button type="button" class="btn_mix btn_blue2 modal-button-submit" disabled>
+						<span>다음</span>
+					</button>
+				</div>
+			</form>
+		</div>
+		<!-- 거래 담당자 정보 입력 // -->
+
+		<!-- 결제 수단 선택 -->
+		<div class="modal-content" id="paymentTypeModal">
+			<div class="paymnet_select_modal">
+				<div class="modal-header">
+					<h1>결제 수단 선택</h1>
+					<button type="button" class="modal-button-cancel">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<ul class="modal-customer">
+						<li><p>결제 문의: 운영 담당자 010 - 2231 - 2551 | |<a href="" class="underline">고객센터 바로가기</a></p></li>
+						<li><p>결제 화면이 넘어가지 않을 경우, 팝업 차단을 해제하고 다시 시도해주세요.</p></li>
+						<li><p>간편결제(네이버페이, 카카오페이, 토스페이)는 1월 중 오픈 예정입니다.</p></li>
+					</ul>
+
+					<div class="payment_credit_menu">
+						<label class="payment_credit_option">
+							<input type="radio" name="credit" checked>
+							<div class="payment_credit_label" tabindex="0">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_credit.png">
+								</div>
+								<p>신용카드 결제</p>
+							</div>
+						</label>
+						<label class="payment_credit_option">
+							<input type="radio" name="credit" disabled>
+							<div class="payment_credit_label" tabindex="0">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_naverpay.png">
+								</div>
+								<p>NAVER Pay 결제</p>
+							</div>
+						</label>
+						<label class="payment_credit_option">
+							<input type="radio" name="credit">
+							<div class="payment_credit_label" tabindex="0">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_kakaopay.png">
+								</div>
+								<p>kakao Pay 결제</p>
+							</div>
+						</label>
+						<label class="payment_credit_option">
+							<input type="radio" name="credit">
+							<div class="payment_credit_label" tabindex="0">
+								<div class="payment_credit_logo">
+									<img src="STATIC/img/credit/payment_toss.png">
+								</div>
+								<p>Toss Pay 결제</p>
+							</div>
+						</label>
+					</div>
+					<div class="payment_bank_option">
+						<label class="payment_credit_option">
+							<input type="radio" name="credit">
+							<div class="payment_bank_label" tabindex="0">
+								<div class="payment_bank_guide_text">
+									<h5>계좌 이체 (무통장 입금)</h5>
+									<ul>
+										<li><p>입금 확인 후 영업일 1일 이내에 구독이 활성화됩니다.</p></li>
+										<li><p>기관회원은 세금계산서 발행을 원할 경우 계좌 이체를 선택해주시기 바랍니다.</p></li>
+									</ul>
+								</div>
+							</div>
+						</label>
+					</div>
+
+					<div class="paymnet_select_terms">
+						<label class="checkbox check-type-05">
+							<input type="checkbox" name="">
+							<div class="checkbox_label">
+								<span class="checkbox_label_text">정기 결제 동의</span>
+							</div>
+						</label>
+						<ul class="li_style_disc">
+							<li><p>카드 결제의 경우 이용 기간 종료시 등록된 결제수단으로 요금이 자동 결제·갱신됩니다.</p></li>
+							<li><p>계좌 이체의 경우 이용 기간 종료 1주일 전에 담당자가 청구서를 이메일로 발행해드립니다.</p></li>
+							<li><p>구독 해지는 언제든지 가능하며, 해지 시 다음 결제는 진행되지 않습니다.</p></li>
+						</ul>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>이전</span>
+					</button>
+					<button type="button" class="btn_mix btn_blue2 modal-button-submit">
+						<span>다음</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 거래 담당자 정보 입력 // -->
+	</div>
+	<!-- modal // -->
+	<script>
+		// 복사
+		const copyClopBoard = (id) => {
+		    const text = document.getElementById(id).textContent;
+		    navigator.clipboard.writeText(text).then(() => {
+		        toastMessage.toastAdd('복사되었습니다.', 'success');
+		    }).catch(err => {
+		        toastMessage.toastAdd('실패', 'fail');
+		    });
+		}
+
+		// 거래 담당자 팝업
+		const planAccountModal = () => {
+			modal.confirm('#planAccountModal', function(result) {
+			    if (result) {
+
+			    }
+			});
+		}
+
+		const form = document.querySelector('#planAccountForm');
+		const submitBtn = document.querySelector('#planAccountForm .modal-button-submit');
+		const requiredInputs = form.querySelectorAll("input");
+
+		const checkInputs = () => {
+			const allFilled = [...requiredInputs].every(input => input.value.trim() !== "");
+			submitBtn.disabled = !allFilled;
+		}
+
+		// input check
+		requiredInputs.forEach(input => {
+			input.addEventListener("input", checkInputs);
+		});
+
+		// planAccountModal();
+
+
+		// 결제 수단 팝업
+		const paymentTypeModal = () => {
+			modal.confirm('#paymentTypeModal', function(result) {
+			    if (result) {
+
+			    }
+			});
+		}
+
+		paymentTypeModal();
+	</script>
+</body>
+</html>

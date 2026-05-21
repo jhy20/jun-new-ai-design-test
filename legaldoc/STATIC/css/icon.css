@@ -1,0 +1,133 @@
+.icon { flex-shrink: 0; display: flex; justify-content: center; align-items: center; /*transition: all 0.3s; -webkit-transition: all 0.3s;*/ }
+.icon:before { content: ""; display: block; background-repeat: no-repeat; background-position: center; background-size: contain; width: 1em; height: 1em; max-width: 100%; max-height: 100%; }
+.icon img { width: 1em; height: 1em; }
+.icon_black { filter: brightness(0); -webkit-filter: brightness(0); }
+.icon_white { filter: brightness(0) invert(1); -webkit-filter: brightness(0) invert(1); }
+.icon_gray { filter: brightness(0) !important; -webkit-filter: brightness(0) !important; opacity: 0.392 !important; }
+.icon_14 { font-size: 14px !important; }
+.icon_18 { font-size: 18px !important; }
+.icon_24 { font-size: 24px !important; }
+.icon_28 { font-size: 28px !important; }
+.icon_36 { font-size: 36px !important; }
+.icon_48 { font-size: 48px !important; }
+
+/*.icon_drop_down_primary:before { background-image: url(../img/icon/common/icon_drop_down_primary.svg); }*/
+.icon_page_up:before { background-image: url(../img/icon/common/icon_page_up.svg); }
+.icon_page_down:before { background-image: url(../img/icon/common/icon_page_down.svg); }
+.icon_arrow_right_sm:before { background-image: url(../img/icon/common/icon_arrow_right_sm.svg); }
+.icon_arrow_left_sm:before { background-image: url(../img/icon/common/icon_arrow_left_sm.svg); }
+.icon_arrow_down:before { background-image: url(../img/icon/common/icon_arrow_down.svg); }
+.icon_arrow_right:before { background-image: url(../img/icon/common/icon_arrow_right.svg); }
+.icon_arrow_right_p:before { background-image: url(../img/icon/common/icon_arrow_right_p.svg); }
+.icon_close:before { background-image: url(../img/icon/common/icon_close.svg); }
+.icon_delete:before { background-image: url(../img/icon/common/icon_delete.svg); }
+.icon_search:before { background-image: url(../img/icon/common/icon_search.svg); }
+.icon_arrow_left:before { background-image: url(../img/icon/common/icon_arrow_left.svg); }
+.icon_folder_fill:before { background-image: url(../img/icon/common/icon_folder_fill.svg); }
+.icon_folder_check:before { background-image: url(../img/icon/common/icon_folder_check.svg); }
+.icon_docs_edit:before { background-image: url(../img/icon/common/icon_docs_edit.svg); }
+.icon_download:before { background-image: url(../img/icon/common/icon_download.svg); }
+.icon_upload:before { background-image: url(../img/icon/common/icon_upload.svg); }
+.icon_upload_file:before { background-image: url(../img/icon/common/icon_upload_file.svg); }
+.icon_upload_files:before { background-image: url(../img/icon/common/icon_upload_files.svg); }
+.icon_sort:before { background-image: url(../img/icon/common/icon_sort.svg); }
+.icon_check:before { background-image: url(../img/icon/common/icon_check.svg); }
+.icon_list:before { background-image: url(../img/icon/common/icon_list.svg); }
+.icon_list_p:before { background-image: url(../img/icon/common/icon_list_p.svg); }
+.icon_plus:before { background-image: url(../img/icon/common/icon_plus.svg); }
+.icon_revert:before { background-image: url(../img/icon/common/icon_revert.svg); }
+.icon_ball:before { background-image: url(../img/icon/common/icon_ball.svg); }
+.icon_app:before { background-image: url(../img/icon/common/icon_app.svg); }
+.icon_help:before { background-image: url(../img/icon/common/icon_help.svg); }
+.icon_expand:before { background-image: url(../img/icon/common/icon_expand.svg); }
+.icon_decrease:before { background-image: url(../img/icon/common/icon_decrease.svg); }
+.icon_bang:before { background-image: url(../img/icon/common/icon_bang.svg); }
+.icon_bang2:before { background-image: url(../img/icon/common/icon_bang2.svg); }
+.icon_check_solid:before { background-image: url(../img/icon/common/icon_check_solid.svg); }
+.icon_post_add:before { background-image: url(../img/icon/common/icon_post_add.svg); }
+.icon_list_refresh:before { background-image: url(../img/icon/common/icon_list_refresh.svg); }
+.icon_data:before { background-image: url(../img/icon/common/icon_data.svg); }
+.icon_more:before { background-image: url(../img/icon/common/icon_more.svg); }
+.icon_more_p:before { background-image: url(../img/icon/common/icon_more_p.svg); }
+.icon_docs:before { background-image: url(../img/icon/common/icon_docs.svg); }
+.icon_paginate_right:before { background-image: url(../img/icon/common/icon_paginate_right.svg); }
+.icon_paginate_left:before { background-image: url(../img/icon/common/icon_paginate_left.svg); }
+.icon_back:before { background-image: url(../img/icon/common/icon_back.svg); }
+.icon_storage:before { background-image: url(../img/icon/common/icon_storage.svg); }
+.icon_docs_save:before { background-image: url(../img/icon/common/icon_docs_save.svg); }
+.icon_docs_download:before { background-image: url(../img/icon/common/icon_docs_download.svg); }
+.icon_minus_d:before { background-image: url(../img/icon/common/icon_minus_default.svg); }
+.icon_plus_d:before { background-image: url(../img/icon/common/icon_plus_default.svg); }
+.icon_checked:before { background-image: url(../img/icon/common/icon_checked.svg); }
+.icon_warning:before { background-image: url(../img/icon/common/icon_warning.svg); }
+.icon_error:before { background-image: url(../img/icon/common/icon_error.svg); }
+.icon_law:before { background-image: url(../img/icon/common/icon_law.svg); }
+.icon_expert:before { background-image: url(../img/icon/common/icon_expert.svg); }
+.icon_user_guide:before { background-image: url(../img/icon/common/icon_user_guide.svg); }
+.icon_burger:before { background-image: url(../img/icon/common/icon_burger.svg); }
+.icon_burger_close:before { background-image: url(../img/icon/common/icon_burger_close.svg); }
+
+.icon_viewer_download:before { background-image: url(../img/icon/common/icon_viewer_download.svg); }
+.icon_viewer_next:before { background-image: url(../img/icon/common/icon_viewer_next.svg); }
+.icon_viewer_prev:before { background-image: url(../img/icon/common/icon_viewer_prev.svg); }
+.icon_viewer_plus:before { background-image: url(../img/icon/common/icon_viewer_plus.svg); }
+.icon_viewer_minus:before { background-image: url(../img/icon/common/icon_viewer_minus.svg); }
+
+
+
+.icon_hangul:before { background-image: url(../img/icon/common/icon_hangul.svg); background-position: center right -0.01em !important;}
+.icon_pdf:before { background-image: url(../img/icon/common/icon_pdf.svg); background-position: center right -0.01em !important;}
+.icon_file_doc:before { background-image: url(../img/icon/common/icon_file_doc.svg); }
+.icon_file_img:before { background-image: url(../img/icon/common/icon_file_img.svg); }
+.icon_file_video:before { background-image: url(../img/icon/common/icon_file_video.svg); }
+.icon_file_music:before { background-image: url(../img/icon/common/icon_file_music.svg); }
+.icon_success:before { background-image: url(../img/icon/common/icon_success.svg); }
+.icon_fail:before { background-image: url(../img/icon/common/icon_fail.svg); }
+.icon_spinner:before { background-image: url(../img/icon/common/icon_spinner.svg); animation: spin 1s linear infinite; transform-origin: center center; will-change: transform; }
+.icon_spinner_green:before { background-image: url(../img/icon/common/icon_spinner_green.svg); animation: spin 1s linear infinite; transform-origin: center center; will-change: transform; }
+
+.icon_empty:before { background-image: url(../img/icon/common/icon_empty.svg); }
+.icon_empty_search:before { background-image: url(../img/icon/common/icon_empty_search.svg); }
+.icon_empty_files:before { background-image: url(../img/icon/common/icon_empty_files.svg); }
+.icon_empty_docs:before { background-image: url(../img/icon/common/icon_empty_docs.svg); }
+
+.icon_btn_prev:before { background-image: url(../img/icon/common/icon_btn_prev.svg); }
+.icon_btn_next:before { background-image: url(../img/icon/common/icon_btn_next.svg); }
+
+.iso_add_file:before { background-image: url(../img/icon/common/iso_add_file.svg); }
+.iso_doc:before { background-image: url(../img/icon/common/iso_doc.svg); }
+.iso_image:before { background-image: url(../img/icon/common/iso_image.svg); }
+.iso_video:before { background-image: url(../img/icon/common/iso_video.svg); }
+.iso_etc:before { background-image: url(../img/icon/common/iso_etc.svg); }
+.iso_ppt:before { background-image: url(../img/icon/common/iso_ppt.svg); }
+.iso_sound:before { background-image: url(../img/icon/common/iso_sound.svg); }
+.iso_empty:before { background-image: url(../img/icon/common/iso_empty.svg); }
+.iso_empty_search:before { background-image: url(../img/icon/common/iso_empty_search.svg); }
+.iso_folder:before { background-image: url(../img/icon/common/iso_folder.svg); }
+.iso_memo:before { background-image: url(../img/icon/common/iso_memo.svg); }
+.iso_pdf:before { background-image: url(../img/icon/common/iso_pdf.svg); }
+.iso_edit_files:before { background-image: url(../img/icon/common/iso_edit_files.svg); width: 2em }
+.iso_edit_search:before { background-image: url(../img/icon/common/iso_edit_search.svg); }
+
+.iso_upload_file:before { background-image: url(../img/icon/common/iso_upload_file.svg); }
+.iso_upload_files:before { background-image: url(../img/icon/common/iso_upload_files.svg); }
+
+.icon_quick_notes:before { background-image: url(../img/icon/common/icon_quick_notes.svg); }
+.icon_quick_reference:before { background-image: url(../img/icon/common/icon_quick_reference.svg); }
+.icon_quick_page_single:before { background-image: url(../img/icon/common/icon_quick_page_single.svg); }
+.icon_quick_page_half:before { background-image: url(../img/icon/common/icon_quick_page_half.svg); }
+
+.icon_social_linkdein:before { background-image: url(../img/icon/common/icon_social_linkdein.svg); }
+.icon_social_kakaotalk:before { background-image: url(../img/icon/common/icon_social_kakaotalk.svg); }
+.icon_social_instagram:before { background-image: url(../img/icon/common/icon_social_instagram.svg); }
+.icon_social_twitter:before { background-image: url(../img/icon/common/icon_social_twitter.svg); }
+
+
+/* spinner */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+@-webkit-keyframes spin {
+    to { transform: rotate(360deg); }
+}
+

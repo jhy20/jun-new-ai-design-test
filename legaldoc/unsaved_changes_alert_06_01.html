@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<title>문서 저장 확인</title>
+</head>
+<body>
+	<div class="vh_container">
+		
+	</div>
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 삭제완료 -->
+		<div class="modal-content" id="unsavedModal">
+			<div class="unsaved_changes_modal">
+				<div class="modal-header">
+					<h1>저장되지 않은 변경사항</h1>
+				</div>
+				<div class="modal-body">
+					<ul class="modal-alert-ul">
+						<li><p>문서에 저장되지 않은 변경사항이 있습니다. <br> 저장하지 않고 나가시겠습니까?</p></li>
+					</ul>
+				</div>
+				<div class="modal-button-area modal-button-row">
+					<button type="button" class="btn btn_primary modal-button-submit">
+						<span>저장하고 나가기</span>
+					</button>
+					<button type="button" class="btn btn_delete modal-button-cancel">
+						<span>저장하지 않고 나가기</span>
+					</button>
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>이 페이지에 머무르기</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 삭제완료 // -->
+	</div>
+	<!-- modal // -->
+
+	<script type="text/javascript">
+		// 변경사항 저장 확인
+		const unsavedModal = () => {
+			modal.confirm('#unsavedModal', function(result) {
+			    if (result) {
+
+			    }
+			});
+		}
+		unsavedModal();
+	</script>
+</body>
+</html>

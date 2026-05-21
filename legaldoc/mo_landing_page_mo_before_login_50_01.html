@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/landing.css"/>
+	<title>랜딩페이지</title>
+</head>
+<body class="mo_page">
+	<div class="mo_vh_container bg_gray">
+		<div class="mo_vh_header_wrap">
+			<header id="header">
+				<div class="mo_header_inner mo_vw_inner">
+					<div class="mo_header_land_logo">
+						<button type="button" class="icon_btn" aria-label="메뉴" id="mobileMenuBtn">
+							<i class="icon icon_48 icon_burger"></i>
+						</button>
+						<a href="" title="홈으로">
+							<img src="STATIC/img/logo/logo_text.svg" alt="로고">
+						</a>
+					</div>
+
+					<!-- 로그인전  -->
+					<!-- <div class="mo_header_login">
+						<a href="" class="btn btn_default">
+							<span>회원가입</span>
+						</a>
+						<a href="" class="btn btn_primary">
+							<span>로그인</span>
+						</a>
+					</div> -->
+
+					<!-- 로그인후 -->
+					<div class="mo_header_login">
+						<a href="" class="btn btn_primary">
+							<span>Start</span>
+						</a>
+
+						<button type="button" class="mo_login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<!-- mobile menu -->
+		<div class="mo_header_menu_wrap">
+			<div class="mo_header_menu">
+				<div class="mo_header_menu_head">
+					<a href="" title="홈으로" class="mo_header_logo">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+					<button type="button" class="icon_btn" aria-label="메뉴닫기" id="mobileMenuClose">
+						<i class="icon icon_48 icon_burger_close"></i>
+					</button>
+				</div>
+				<nav class="mo_header_menu_nav">
+					<ul>
+						<li class="active"><a href="">소개</a></li>
+						<li><a href="">요금제</a></li>
+						<li><a href="">이용가이드</a></li>
+					</ul>
+				</nav>
+
+				<div class="mo_header_menu_login">
+					<a href="" class="btn btn_primary">리걸독스 와이즈 Start</a>
+					<a href="" class="btn btn_default">회원가입</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="mo_vh_content_wrap">
+			<!-- visual -->
+			<section class="mo_section_visual">
+				<div class="vw_inner">
+					<div class="section_title">
+						<h2>변호사님, 증거번호<br> 일일이 붙이고 수정하느라 힘드셨죠?</h2>
+						<h1>
+							이제 클릭 1번으로<br>
+							1초만에 해결하세요!
+						</h1>
+					</div>
+				</div>
+			</section>
+
+			<section class="mo_section_video">
+				<div class="mo_video_area">
+					<video>
+						<source src="" type="">
+					</video>
+				</div>
+				<div class="mo_video_desc">
+					<span class="mo_typo">Convenient</span>
+					<p>
+						저녁과 주말을 반납하며 증거 잡무 해결에 쏟던 <br>
+						월 60시간을 돌려드립니다. 월 34,900원으로 <br>
+						월 1,200만원의 가치를 누리세요.
+					</p>
+				</div>
+			</section>
+
+			<section class="mo_section_survey">
+				<div class="mo_vw_inner">
+					<ul>
+						<li><h1>소송 서면 1건 작성시......</h1></li>
+						<li>
+							<span>01</span>
+							<p>본질적인 논리 구성, 내용 작성 시간</p>
+						</li>
+						<li>
+							<span>02</span>
+							<p>증거 파악, 인용, 증거번호 부여, 증거목록 작성 등 부수적인 작업 시간</p>
+						</li>
+					</ul>
+					<div class="imgbox">
+						<img src="STATIC/img/landing/mo_section_survey.jpg">
+					</div>
+					<p class="caption">출처: 네플라 사전 설문조사</p>
+
+				</div>
+			</section>
+			<section class="mo_section_text">
+				<div class="title">
+					<h1>변호사의 고통을 끝내는 6가지<br> '와이즈'한 방식</h1>
+				</div>
+			</section>
+
+			<!-- 01 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>기능1. 서면과 증거의 완벽한 연동</h5>
+						<h1>
+							서면 안에서 곧바로 증거 검색하고<br>
+							<span class="blue">1초만</span>에 <span class="blue">서면</span>에 <span class="blue">증거명 삽입</span>
+						</h1>
+						<p>자료풀에 미리 업로드한 증거를 서면 안에서 검색할 <br>수 있어요. 그리고 클릭 1번으로 서면 본문 안에 쏘옥!</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_01_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 02 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>기능 2. 증거번호 자동 생성</h5>
+						<h1><span class="blue">서면 속 모든 증거</span>에 <span class="blue">1초만</span>에 <span class="blue">번호 붙이기</span></h1>
+						<p>
+							신규 증거에 증거번호 수동으로 붙이느라 힘드셨죠?  <br>클릭 한 번이면 번호가 서면 안에 자동으로 매겨져요! 
+						</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_02_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 03 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>기능3. 증거번호 자동 재정렬</h5>
+						<h1><span class="blue">증거번호</span>가 엉켜도 <span class="blue">1초만</span>에 <span class="blue">재정렬</span></h1>
+						<p>서면 수정하거나 뒤늦게 증거가 추가될 때, 증거번호 바꾸느라 힘드셨죠? 클릭 한 번으로 재정렬하세요!</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_03_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 04 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>기능 4. 증거목록 자동 생성/관리</h5>
+						<h1>증거목록도 <span class="blue">1초만</span>에 <span class="blue">자동 생성</span></h1>
+						<p>클릭 1번으로 증거목록도 만들어 드려요!</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_04_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 05 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>기능 5. 스마트한 AI 증거 추천</h5>
+						<h1>AI가 적합한 증거들을 찾아 줘요.</h1>
+						<p>
+							서면의 문맥을 분석하여 어울리는 증거들을 <br>
+							추천해 주는 AI로 시간을 절약하세요!
+						</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_05_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 06 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>기능 6. 자료풀 생성 및 관리</h5>
+						<h1>
+							흩어진 증거들, <span class="blue">자료풀</span>에서 <span class="blue">관리</span>하고 <br>
+							<span class="blue">서면</span>과 <span class="blue">연동</span>하세요!
+						</h1>
+						<p>
+							각종 자료를 업로드 하세요.  <br>
+							메모도 할 수 있고 서면과 직접 연동되어 증거번호 자동 생성, 증거추천 등 다양한 기능을 쓸 수 있어요!
+						</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_06_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 07 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>익숙하고 편리한 사용자 환경</h5>
+						<h1>변호사가 가장 익숙한 에디터 환경 그대로 </h1>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_07_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 08 -->
+			<section class="mo_section_area mo_section_pdb0">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>넉넉한 저장공간</h5>
+						<h1>
+							<span class="blue">100GB</span>로  완성되는 빈틈없는 사무 환경
+						</h1>
+						<p>
+							수만 건의 문서, 대용량 증거 자료를 <br>
+							용량 걱정 없이 사용하세요!
+						</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_08_img.png">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 09 -->
+			<section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h5>AI 증거추천의 완성!</h5>
+						<h1>증거 <span class="blue">OCR</span>로 <span class="blue">비정형 자료</span>까지 활용</h1>
+						<p>
+							이미지, 스캔 파일도 OCR로 인식해<Br>
+							최적의 증거를 빠르고 정확하게 찾아냅니다!
+						</p>
+					</div>
+					<div class="mo_section_content">
+						<div class="imgbox">
+							<img src="STATIC/img/landing/mo_section_09_img.jpg">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- plan -->
+			<!-- <section class="mo_section_area">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">
+						<h1>
+							합리적인 가격으로 <span class="blue">변호사님의<br>
+							하루 5시간을 되찾고 칼퇴</span>하세요.
+						</h1>
+					</div>
+					<div class="mo_section_content">
+						<div class="mo_plan_card">
+							<div class="mo_plan_card_header">
+								<p class="title blue">리걸독스 와이즈</p>
+							</div>
+
+							<div class="price">
+								<div class="row">
+									<p>월 34,900원</p>
+									<span>월 기준 (부가세 포함)</span>
+								</div>
+								<div class="row">
+									<p>월 <span>49,900</span>원</p>
+									<span>30%</span>
+								</div>
+								<p>출시기념 프로모션 가격입니다.</p>
+							</div>
+
+							<ul>
+								<li><p>서면 내 증거 즉시 검색 및 1초 삽입</p></li>
+								<li><p>클릭 1번으로 서면 내 모든 증거번호 자동 생성</p></li>
+								<li><p>클릭 1번으로 엉킨 증거번호 1초 만에 자동 재정렬</p></li>
+								<li><p>AI로 최적 증거 자동 추천</p></li>
+								<li><p>클릭 1번으로 증거목록 1초 만에 자동 생성/관리</p></li>
+								<li><p>흩어진 증거들 자료풀로 체계적 관리 및 서면 연동</p></li>
+								<li><p>변호사에게 익숙한 에디터 환경(한글 웹 SaaS) 제공</p></li>
+								<li><p>한컴 라이선스 적용, 한글 프로그램 별도 구매 불필요</p></li>
+								<li><p>100GB 저장 공간 제공으로 대량 문서를 걱정 없이<br> 처리하며 실질적인 사건 수행 가능</p></li>
+								<li><p>OCR로 이미지, PDF, 카톡 캡쳐도 모두 읽어 증거 추천</p></li>
+								<li><p>전문가회원 최초 결제 수단 등록 시 29일 1회 무료 제공</p></li>
+								<li><p>기관회원 최초 결제 시 1개월 비용으로 2개월 사용 가능</p></li>
+							</ul>
+
+							<a href="" class="mo_btn">
+								<span>출시 기념 특가 (월 34,900원)</span> <span>지금 바로 시작하기</span>
+							</a>
+						</div>
+						<div class="mo_plan_bubble">
+							<p>월 34,900원으로<br> 하루 100만원 가치의 업무 효율을 경험하세요.</p>
+						</div>
+					</div>
+				</div>
+			</section> -->
+
+			<!-- faq -->
+			<!-- <section class="mo_faq_area bg_gray">
+				<div class="mo_vw_inner">
+					<div class="mo_section_title">				
+						<h1>자주 묻는 질문 (FAQ)</h1>
+					</div>
+					<ul class="mo_faq_list">
+						<li>
+							<div class="mo_faq_head">
+								<p>기존 한글 프로그램 자체와 호환되나요?</p>
+							</div>
+							<div class="mo_faq_body">
+								<p>리걸독스 와이즈는 한글과컴퓨터 기반의 웹 SaaS 에디터 환경으로 제공됩니다. 변호사님께 가장 익숙한 UI/UX를 웹 환경에서 구현하여, 별도의 프로그램 설치 없이 웹 브라우저만으로 모든 기능을 바로 사용할 수 있습니다.</p>
+							</div>
+						</li>
+						<li>
+							<div class="mo_faq_head">
+								<p>기관 회원의 구성원 자리 수를 변경하려면 어떻게 해야 하나요?</p>
+							</div>
+							<div class="mo_faq_body">
+								<p>구성원 인원수 변경을 원하시는 경우, 고객센터로 문의해 주세요. (<a href="">고객센터 바로가기</a>)</p>
+							</div>
+						</li>
+						<li>
+							<div class="mo_faq_head">
+								<p>어떻게 쓸 수 있는지?</p>
+							</div>
+							<div class="mo_faq_body">
+								<p>네플라 회원가입 후 리걸독스와이즈 메뉴에서 곧바로 사용 가능</p>
+							</div>
+						</li>
+						<li>
+							<div class="mo_faq_head">
+								<p>어떻게 쓸 수 있는지?</p>
+							</div>
+							<div class="mo_faq_body">
+								<p>네플라 회원가입 후 리걸독스와이즈 메뉴에서 곧바로 사용 가능</p>
+							</div>
+						</li>
+						<li>
+							<div class="mo_faq_head">
+								<p>어떻게 쓸 수 있는지?</p>
+							</div>
+							<div class="mo_faq_body">
+								<p>네플라 회원가입 후 리걸독스와이즈 메뉴에서 곧바로 사용 가능</p>
+							</div>
+						</li>
+						<li>
+							<div class="mo_faq_head">
+								<p>어떻게 쓸 수 있는지?</p>
+							</div>
+							<div class="mo_faq_body">
+								<p>네플라 회원가입 후 리걸독스와이즈 메뉴에서 곧바로 사용 가능</p>
+							</div>
+						</li>
+						<li>
+							<div class="mo_faq_head">
+								<p>어떻게 쓸 수 있는지?</p>
+							</div>
+							<div class="mo_faq_body">
+								<p>네플라 회원가입 후 리걸독스와이즈 메뉴에서 곧바로 사용 가능</p>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</section> -->
+
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<i class="icon icon_page_up"></i>
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<i class="icon icon_page_down"></i>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class="mo_vh_footer_wrap">
+			<footer id="footer">
+				<div class="mo_footer_inner mo_vw_inner">
+					<div class="mo_footer_row">
+						<div class="mo_footer_info">
+							<ul class="mo_footer_info_gnb">
+								<li><a href="">이용약관</a></li>
+								<li><a href="">개인정보 처리방침</a></li><br>
+								<br>
+								<li><a href="">뉴스레터 구독신청</a></li>
+								<li><a href="">네플라 이용가이드</a></li>
+								<li><a href="">광고문의</a></li>
+							</ul>
+							<address class="mo_footer_info_address">
+								<strong>네플라 주식회사</strong>
+
+								<p>대표 : 최주선(겸직허가 완료) | 사업자등록번호 : 317-86-01949 </p>
+								<p>문의 : <a class="underline" href="mailto:﻿info@nepla.ai">info@nepla.ai</a> | 주소 : 서울특별시 강남구 테헤란로134 11층</p>
+								<p>대표전화:02-555-3282 | 통신판매업신고번호:2019-서울영등포-0298호</p>
+							</address>
+							<div class="mo_footer_info_tit">
+								<div class="mo_footer_logo">
+									<img src="STATIC/img/logo/logo_nepla.svg">
+								</div>
+								<div class="mo_footer_copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+		<div class="mo_vh_fixed_wrap">
+			<div class="mo_fixed_bottom">
+				<a href="" class="btn_mix btn_blue2">
+					<span>29일 무료 체험, 1+1개월 시작하기</span>
+				</a>
+			</div>
+		</div>
+	</div>
+
+	<!-- landing -->
+	<script type="text/javascript">
+		//floating
+		const sections = document.querySelectorAll('.mo_vh_content_wrap > section');
+		const pageOffset = document.querySelector('#header').offsetHeight;
+		let sectionIndex = 0; // current index
+		const goToSection = (index) => {
+	        if (index < 0 || index >= sections.length) return;
+		    sectionIndex = index;
+		    const targetTop = sections[sectionIndex].offsetTop - pageOffset;
+		    window.scrollTo({
+		        top: targetTop,
+		        behavior: "smooth"
+		    });
+	    }
+
+		pageUp.addEventListener('click', function(e){
+			goToSection(sectionIndex - 1);
+		})
+		pageDown.addEventListener('click', function(e){
+			goToSection(sectionIndex + 1);
+		})
+
+		// faq 
+		const faq_head = document.querySelectorAll('.mo_faq_head');
+		faq_head.forEach(function(el){
+			el.addEventListener('click', function(e){
+				el.classList.toggle('active');
+			    slideToggle(el.nextElementSibling, 300); // 300ms 동안 토글
+			})
+		})
+	</script>
+
+
+<!-- landing header  -->
+	<!-- bottom sheet  -->
+	<div class="bottomSheet-container" aria-hidden="true">
+        <div class="overlay"></div>
+        <div class="bottomSheet">
+            <div class="bs_head">
+                <div class="bs_dragable"></div>
+            </div>
+            <div class="bs_header">
+            	<h4>신지윤 변호사</h4>
+            </div>
+            <div class="bs_content">
+                <ul class="login_menu">
+                	<li>
+                		<a href="">
+                			<p>로그아웃</p>
+                			<i class="icon icon_black icon_arrow_right"></i>
+                		</a>
+                	</li>
+                </ul>
+            </div>
+            <div class="bs_btn_area">
+            	<button type="button" class="bs_btn cancel">
+            		<span>취소</span>
+            		<i class="icon icon_arrow_right_sm"></i>
+            	</button>
+            </div>
+        </div>
+    </div>
+    <!-- bottom sheet // -->
+
+	 <!-- bottom sheet js -->
+	<script type="text/javascript">
+		const botSheet = new bottomSheetJS();
+        let login_profile = document.querySelector('.mo_login_profile');
+        let clsoeBtn = document.querySelector('.bs_btn_area .cancel');
+        login_profile.addEventListener('click', function() {
+        	if(botSheet.target.getAttribute('aria-hidden') == 'true'){
+	        	botSheet.open();
+        	} else {
+	        	botSheet.close();
+        	}
+        });
+
+        clsoeBtn.addEventListener('click', function() {
+        	botSheet.close();
+        });
+	</script>
+	<!-- bottom sheet js // -->
+
+	<script type="text/javascript">
+		const menuBtn = document.querySelector('#mobileMenuBtn');
+		const menuWrap = document.querySelector('.mo_header_menu_wrap');
+
+		// 메뉴 닫기
+		menuBtn.addEventListener('click', function (e) {
+			e.preventDefault();
+			menuWrap.classList.toggle('open');
+		});
+
+		// 메뉴 닫기
+		menuWrap.addEventListener('click', function (e) {
+			if (e.target.closest('#mobileMenuClose')) {
+				menuWrap.classList.toggle('open');
+				return;
+			}
+
+			if (e.target === menuWrap) {
+				menuWrap.classList.remove('open');
+			}
+		});
+	</script>
+<!-- landing header // -->
+</body>
+</html>

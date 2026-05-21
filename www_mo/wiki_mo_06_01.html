@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li class="active"><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<button type="button" class="icon_btn"><i class="icon icon_search"></i></button>
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="wiki_container">
+				<!-- tab -->
+				<div class="content_tab_wrap">
+					<ul class="content_tab">
+						<li class="active">
+							<a href="">최신 위키</a>
+						</li>
+						<li>
+							<a href="">전체 위키</a>
+						</li>
+					</ul>
+					<div class="search_total">
+						<i class="icon icon_doc"></i>
+						<p>오늘 새 위키 15개 (2025.1.5. 기준: 위키 15,123개)</p>
+					</div>
+				</div>
+
+				<!-- search -->
+				<div class="sub_search_wrap">
+					<div class="search_field">
+						<input placeholder="위키를 검색해보세요">
+						<div class="field-item">
+							<button title="취소" class="search_clear_btn" aria-hidden="true"></button>
+							<button title="검색" class="search_field_btn"></button>
+						</div>
+					</div>
+				</div>
+
+				<div class="wiki_category_slider">
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-container">
+						<ul class="swiper-wrapper">
+							<li class="swiper-slide active"><a href="" >전체</a></li>
+							<li class="swiper-slide"><a href="" >형사</a></li>
+							<li class="swiper-slide"><a href="" >민사</a></li>
+							<li class="swiper-slide"><a href="" >IT·정보·방송통신</a></li>
+							<li class="swiper-slide"><a href="" >지식재산·문화</a></li>
+							<li class="swiper-slide"><a href="" >근로, 직업과 자격</a></li>
+							<li class="swiper-slide"><a href="" >금융·투자·외국환</a></li>
+							<li class="swiper-slide"><a href="" >기업과 소비자</a></li>
+							<li class="swiper-slide"><a href="" >세금</a></li>
+							<li class="swiper-slide"><a href="" >농수축산과 동물보호</a></li>
+							<li class="swiper-slide"><a href="" >환경과 자원</a></li>
+							<li class="swiper-slide"><a href="" >교통과 운송</a></li>
+							<li class="swiper-slide"><a href="" >국토와 건설·부동산</a></li>
+							<li class="swiper-slide"><a href="" >주거와 임대차</a></li>
+							<li class="swiper-slide"><a href="" >가정과 아동·청소년</a></li>
+							<li class="swiper-slide"><a href="" >복지와 건강</a></li>
+							<li class="swiper-slide"><a href="" >학문과 교육</a></li>
+							<li class="swiper-slide"><a href="" >과학과 R&D</a></li>
+							<li class="swiper-slide"><a href="" >행정과 안전</a></li>
+							<li class="swiper-slide"><a href="" >외교와 국적·출입국</a></li>
+							<li class="swiper-slide"><a href="" >국가와 민주주의</a></li>
+						</ul>
+					</div>
+					<div class="swiper-button-next"></div>
+				</div>
+
+				<div class="wiki_latest_wrap">
+					<div class="wiki_list_cont">
+						<ul class="wiki_search_list">
+							<li>
+								<a href="">
+									<div class="wiki_latest_thumb">
+										<div class="thumb_empty thema_d1">
+											<span>저작권은 저작자가 창작활동에 전념할 수 있도록 동기(인센티브)를 제공함으로써 궁극적으로 우리나라의 문화와 관련 산업의 발전을 꾀하는 데 있다. 이것은 나아가 세계 인류 문화유산의 축적을 가져다주기도 한다.</span>
+										</div>
+									</div>
+									<div>
+										<p class="wiki_subject">소프트웨어 감사를 거절하면</p>
+										<div class="wiki_text els2">저작권은 저작자가 창작활동에 전념할 수 있도록 동기(인센티브)를 제공함으로써 궁극적으로 우리나라의 문화와 관련 산업의 발전을 꾀하는 데 있다. 이것은 나아가 세계 인류 문화유산의 축적을 가져다주기도 한다.</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_latest_thumb">
+										<div class="thumb_empty thema_d2">
+											<span>소프트웨어 감사를 거절하면 SW사용계약이 해지될까? - 주된 의무와 부수적 의무의 구별</span>
+										</div>
+									</div>
+									<div>
+										<p class="wiki_subject">소프트웨어 감사를 거절하면 SW사용계약이 해지될까? - 주된 의무와 부수적 의무의 구별</p>
+										<div class="wiki_text els2">저작권은 저작자가 창작활동에 전념할 수 있도록 동기(인센티브)를 제공함으로써 궁극적으로 우리나라의 문화와 관련 산업의 발전을 꾀하는 데 있다. 이것은 나아가 세계 인류 문화유산의 축적을 가져다주기도 한다.</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_latest_thumb">
+										<img src="STATIC/img/banner/advertis_ad_04.jpg" alt="썸네일 이미지 설명 텍스트">
+									</div>
+									<div>
+										<p class="wiki_subject">소프트웨어 감사를 거절하면</p>
+										<div class="wiki_text els2">저작권은 저작자가 창작활동에 전념할 수 있도록 동기(인센티브)를 제공함으로써 궁극적으로 우리나라의 문화와 관련 산업의 발전을 꾀하는 데 있다. 이것은 나아가 세계 인류 문화유산의 축적을 가져다주기도 한다.</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_latest_thumb">
+										<img src="STATIC/img/banner/advertis_ad_04.jpg" alt="썸네일 이미지 설명 텍스트">
+									</div>
+									<div>
+										<p class="wiki_subject">소프트웨어 감사를 거절하면</p>
+										<div class="wiki_text els2">저작권은 저작자가 창작활동에 전념할 수 있도록 동기(인센티브)를 제공함으로써 궁극적으로 우리나라의 문화와 관련 산업의 발전을 꾀하는 데 있다. 이것은 나아가 세계 인류 문화유산의 축적을 가져다주기도 한다.</div>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<div class="wiki_latest_thumb">
+										<img src="STATIC/img/banner/advertis_ad_04.jpg" alt="썸네일 이미지 설명 텍스트">
+									</div>
+									<div>
+										<p class="wiki_subject">소프트웨어 감사를 거절하면</p>
+										<div class="wiki_text els2">저작권은 저작자가 창작활동에 전념할 수 있도록 동기(인센티브)를 제공함으로써 궁극적으로 우리나라의 문화와 관련 산업의 발전을 꾀하는 데 있다. 이것은 나아가 세계 인류 문화유산의 축적을 가져다주기도 한다.</div>
+									</div>
+								</a>
+							</li>
+						</ul>		
+					</div>
+				</div>
+			</div>
+			
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">개인정보처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선(겸직허가 완료)</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 : <a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 11층</span>
+							</div>
+							<ul>
+								<li>
+									네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+								</li>
+								<li>
+									네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+								</li>
+							</ul>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		const searchField = document.querySelector('.search_field input');
+		const searchClearBtn = document.querySelector('.search_clear_btn');
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+	</script>
+
+	<script type="text/javascript">
+        // filter tab
+        // wiki banner slide 
+		var filter_slide = new Swiper('.wiki_category_slider .swiper-container', {
+	        slidesPerView: "auto",
+			spaceBetween: 0,
+			observer: true,
+			observeParents: true,
+			navigation: {
+				nextEl: ".wiki_category_slider .swiper-button-next",
+				prevEl: ".wiki_category_slider .swiper-button-prev",
+			},
+	    })
+	</script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>자료풀 관리_자료풀명 사용자 직접지정</title>
+</head>
+<body class="sub_page">
+	<div class="vh_container">
+		<div class="vh_content_wrap bg_gray">
+			<div class="document_viewer_container">
+				<div class="document_viewer_head">
+					<div class="document_viewer_title">
+						<p>피고 두번째 준비서면(샘플_우리가 원고이므로, 상대방인 피고 서면은 PDF로 올 것임).pdf</p>
+					</div>
+					<div class="document_viewer_tools">
+						<div class="document__tools_col">
+							<button type="button" class="btn" disabled>
+								<i class="icon icon_viewer_prev"></i>
+								<span>이전</span>
+							</button>
+							<div class="document__tools_pagination">
+								<span class="primary">1</span> / <span>13</span>
+							</div>
+							<button type="button" class="btn">
+								<span>다음</span>
+								<i class="icon icon_viewer_next"></i>
+							</button>
+						</div>
+						<div class="document__tools_col">
+							<button type="button" class="btn">
+								<i class="icon icon_viewer_minus"></i>
+								<span>축소</span>
+							</button>
+							<div class="document__tools_zoom">
+								<span>100%</span>
+							</div>
+							<button type="button" class="btn">
+								<i class="icon icon_viewer_plus"></i>
+								<span>확대</span>
+							</button>
+						</div>
+						<div class="document__tools_col">
+							<button type="button" class="btn">
+								<i class="icon icon_viewer_download"></i>
+								<span>다운로드</span>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="document_viewer_body">
+					<canvas width="800px" height="2000px" style="background: #fff;"></canvas>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>사건 생성하기</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<div class="header_search">
+						<input type="search" name="" placeholder="사건, 서면, 자료의 제목 또는 메모 내용을 검색하세요.">
+					</div>
+					<div class="header_right">
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<p class="profile_name" data-tooltip-content="최주선 법률 자문 변호사">최주선 법률 자문 변호사</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 사건 시작 -->
+			<div class="issue_add_area">
+				<div class="vw_inner">
+					<div class="content_header">
+						<h5 class="content_header_tit">새 사건 시작</h5>
+					</div>
+					<div class="issue_add">
+						<button type="button">
+							<div class="card_btn">
+								<i class="icon icon_black icon_plus"></i>
+							</div>
+							<p>새 사건 만들기</p>
+						</button>
+					</div>
+				</div>
+			</div>
+			<!-- 새 사건 시작 // -->
+
+			<!-- 사건 목록 -->
+			<div class="issue_list_area">
+				<div class="vw_inner colnum_inner">
+					<div class="content_header">
+						<h5 class="content_header_tit">사건 목록</h5>
+					</div>
+					<div class="empty_area overflow_auto">
+						<div class="empty_alert">
+							<i class="icon icon_empty"></i>
+							<div class="empty_alert_msg">
+								<h5 class="gray_400">사건이 없습니다.</h5>
+								<p>‘새 사건 만들기’를 선택하여 시작하세요.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- 사건 목록 // -->
+		</div>
+	</div>
+	<!-- 모달-->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+
+		<!-- 구성원 암호 설정 -->
+		<div class="modal-content" id="memberPassConfirmModal">
+			<div class="modal-header">
+				<h1>비밀번호가 변경되었습니다.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>리걸독스 와이즈가 처음이신가요?<br> 새 사건 만들기를 클릭하여 사건을 생성해 주세요.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 구성원 암호 설정  //-->
+
+		<!-- 구성원 암호 설정 -->
+		<div class="modal-content" id="memberPassModal">
+			<form class="memberPass_modal">
+				<div class="modal-header">
+					<h1>구성원 비밀번호 변경</h1>
+				</div>
+				<div class="modal-body">
+					<div class="guide_box">
+						<p>가이드</p>
+						<ul>
+							<li><p>임시 비밀번호를 변경해 주세요.</p></li>
+							<li><p>비밀번호 조건은 다음과 같습니다.</p></li>
+							<li class="guide_box_depth"><p>영문, 숫자, 특수문자 중 3가지 이상 조합 최소 8자리 이상</p></li>
+							<li class="guide_box_depth"><p>영문, 숫자, 특수문자 중 2가지 이상 조합 최소 10자리 이상</p></li>
+						</ul>
+					</div>
+					<div class="field_row">
+						<div class="field_input_lg">
+							<input type="password" name="password" placeholder="(필수) 새 비밀번호를 입력해 주세요.">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_input_lg">
+							<input type="password" name="passwordRe" placeholder="(필수) 새 비밀번호를 다시 입력해 주세요.">
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_primary modal-button-submit" disabled>
+						<span>비밀번호 변경하기</span>
+					</button>
+				</div>
+			</form>
+		</div>
+		<!-- 구성원 암호 설정  //-->
+	</div>
+	<script type="text/javascript">
+		// 비밀번호 설정
+		const memberPassConfirmModal = () => {
+			modal.confirm('#memberPassConfirmModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                
+		            }
+		        }
+		    );
+		}
+
+		// 비밀번호 설정
+		const memberPassModal = () => {
+			modal.confirm('#memberPassModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                memberPassConfirmModal();
+		            }
+		        }
+		    );
+		}
+
+		memberPassModal();
+
+		const password = document.querySelector('[name="password"]');
+		const passwordRe = document.querySelector('[name="passwordRe"]');
+		const submitBtn = document.querySelector('.memberPass_modal .modal-button-submit');
+
+		let passwordValid = false;
+		let passwordReValid = false;
+
+
+		// submit 활성화 체크
+		const updateSubmitState = () => {
+			const shouldEnable = passwordValid && passwordReValid;
+			if (!submitBtn) return;
+			submitBtn.disabled = !shouldEnable;
+		};
+
+		password.addEventListener('input', (e) => {
+			const value = e.target.value;
+			const check = checkPasswordValidity(value);
+
+			if (!check.valid) {
+				fieldMessage(password, check.msg, false);
+				passwordValid = false;
+			} else {
+				fieldMessage(password, '', true);
+				passwordValid = true;
+			}
+
+			// 재입력 일치 여부도 다시 검사 (비밀번호가 바뀌면 재입력 일치 여부가 달라질 수 있음)
+			const passReValue = passwordRe.value;
+			if (passReValue.length > 0) {
+				if (value !== passReValue) {
+					fieldMessage(passwordRe, '* 비밀번호가 일치하지 않습니다.', false);
+					passwordReValid = false;
+				} else {
+					fieldMessage(passwordRe, '', true);
+					passwordReValid = true;
+				}
+			} else {
+				// 재입력란이 비어있으면 일치로 보지 않음
+				passwordReValid = false;
+			}
+
+			updateSubmitState();
+		});
+
+		passwordRe.addEventListener('input', (e) => {
+			const pass = password.value;
+			const passRe = e.target.value;
+
+			// 재입력란이 비어있으면 비활성 상태 유지 (원하면 메시지 숨김)
+			if (passRe.length === 0) {
+				fieldMessage(passwordRe, '', true); // 메시지 제거
+				passwordReValid = false;
+				updateSubmitState();
+				return;
+			}
+
+			// 비밀번호가 먼저 유효해야 비교 의미가 있음.
+			// (원하면 여기서 password 유효성도 다시 체크하도록 할 수 있음)
+			const passCheck = checkPasswordValidity(pass);
+			if (!passCheck.valid) {
+				// 원본 비밀번호가 유효하지 않으면 재입력 비교 전에 원본 에러를 보여줌
+				fieldMessage(password, passCheck.msg, false);
+				passwordReValid = false;
+				updateSubmitState();
+				return;
+			}
+
+			if (pass !== passRe) {
+				fieldMessage(passwordRe, '* 비밀번호가 일치하지 않습니다.', false);
+				passwordReValid = false;
+			} else {
+				fieldMessage(passwordRe, '', true);
+				passwordReValid = true;
+			}
+
+			updateSubmitState();
+		});
+	</script>
+</body>
+</html>

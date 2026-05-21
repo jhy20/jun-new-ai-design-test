@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<!-- <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script> -->
+	<!-- <script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script> -->
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_ai.svg" alt="로고">
+					</a>
+					<div class="hd-right">
+						<a href="" target="">
+							<i class="icon icon_pen icon-24"></i>
+							<span>새 채팅</span>
+						</a>
+						<a href="" target="">
+							<i class="icon icon_gear icon-24"></i>
+							<span>내 정보 관리</span>
+						</a>
+						<a href="" target="">
+							<i class="icon icon_signout icon-24"></i>
+							<span>로그아웃</span>
+						</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+
+		<div class="vh-content-wrap">
+			<div class="ai_container">
+				<div class="vw-inner ai_inner">
+					
+					<div class="ai_main_container">
+						<h1>
+							네플라 법률정보 검색 AI입니다. <br>
+							무엇을 도와드릴까요?
+						</h1>
+						<ul class="ai_main_tablist">
+							<li class="ai_main_tab active">
+								<span>내 사례가 궁금하다면?</span>
+								<p>법률 위키 검색</p>
+							</li>
+							<li class="ai_main_tab">
+								<span>정확한 판례를 찾고 싶을땐?</span>
+								<p>판례 검색</p>
+							</li>
+						</ul>
+						<div class="ai_form_area">
+							<form id="form">
+								<div class="ai_form_input">
+									<textarea placeholder="궁금한 법률 질문을 해보세요." rows="2"></textarea>
+									<button type="submit" class="icon_button" disabled>
+										<i class="icon icon_anchor_right"></i>
+									</button>
+								</div>
+							</form>
+						</div>
+						<div class="ai_main_link">
+							<a href="">
+								<i class="icon icon_ai_news"></i>
+								<p>네플라 뉴스레터</p>
+							</a>
+							<a href="">
+								<i class="icon icon_ai_list"></i>
+								<p>전체 법률위키, 판례 보기</p>
+							</a>
+						</div>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// main tab
+		let tabs = document.querySelectorAll('.ai_main_tab');
+		tabs.forEach( function(target){
+			target.addEventListener('click', function(e){
+				for(const tab of tabs){
+					tab.classList.remove('active')
+				}
+				target.classList.add('active')
+			})
+		})
+
+	</script>
+	<script type="text/javascript">
+		// resize
+		const searchResizeHeight = (e) => {
+			e.target.style.height = 'auto'; //height 초기화
+    		e.target.style.height = e.target.scrollHeight + 'px';
+		}
+
+		
+		let form = document.querySelector('#form');
+		// focus
+		form.querySelector('.ai_form_input').addEventListener('click', function(e){
+			if(e.target.classList.contains('ai_form_input')){
+				form.querySelector('textarea').focus();
+			}
+		});
+
+		// enter
+		form.querySelector('textarea').addEventListener('input', function(e){
+			searchResizeHeight(e);
+
+			if(e.target.value.length > 0){
+				e.target.closest('.ai_form_input').classList.add('isvalid');
+				form.querySelector('button').disabled = false;
+			} else {
+				e.target.closest('.ai_form_input').classList.remove('isvalid');
+				form.querySelector('button').disabled = true;
+			}
+		});
+
+		// focus
+		form.querySelector('textarea').addEventListener('focus', function(e){
+			e.target.closest('.ai_form_input').classList.add('isfocus')
+		})
+		form.querySelector('textarea').addEventListener('focusout', function(e){
+			e.target.closest('.ai_form_input').classList.remove('isfocus')
+		})
+
+	</script>
+</body>
+</html>

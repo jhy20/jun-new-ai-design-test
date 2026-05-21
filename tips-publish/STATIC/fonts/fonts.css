@@ -1,0 +1,21 @@
+/*@import url("NotoSansKR/NotoSansKR.css");*/
+@import url("Pretendard-1.3.3/pretendard.css");
+@import url("noto-sans-korean/css/noto-sans-korean.css");
+@font-face {
+    font-family: 'HakgyoansimAllimjangTTF-B';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2408-5@1.0/HakgyoansimAllimjangTTF-B.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+:root {
+	--font-family: "Noto Sans Korean", "Helvetica Neue", Helvetica, Arial, sans-serif;
+	--font-family-sub : 'Pretendard';
+}
+body { 
+	letter-spacing: -0.03em;
+	font-family: var(--font-family);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-smooth: never; 
+}
+* { font-family: inherit; }

@@ -1,0 +1,16 @@
+/* fonts css */ 
+	@import url("../fonts/fonts.css");
+/* rest css */ 
+	@import url("reset.css");
+/* library lib css */
+	@import url("../lib/select2/select2.min.css");
+	@import url("../lib/swiper/swiper-bundle.min.css");
+/* base layour css */ 
+	@import url("icon.css");
+	@import url("modal.css");
+	@import url("toast.css");
+	@import url("dragdrop.css");
+	@import url("common.css");
+
+
+

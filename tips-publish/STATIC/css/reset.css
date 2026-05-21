@@ -1,0 +1,169 @@
+html[lang="ko-KR"], html[lang="ko"] { font-family: "AppleSDGothicNeo" sans-serif; } 
+html[lang="ko-KR"] body, html[lang="ko"] body { font-size: 14px; font-weight: 400; line-height: 1.2; color: #333; } 
+
+html[lang="en"], html *[lang="en"] { font-family: "AppleSDGothicNeo", sans-serif; } 
+html[lang="en"] body, html *[lang="en"] body { font-size: 16px; } 
+
+/* reset */
+* { -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { -ms-text-size-adjust: none; -webkit-text-size-adjust: none; } 
+body { -ms-text-size-adjust: none; -webkit-text-size-adjust: none; }
+html, body, 
+object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, 
+abbr, address, big, cite, code, del, dfn, em, font, img, ins, q, s, samp, small, 
+strike, strong, sub, sup, tt, var, b, u, i, ul, ol, li, dl, dt, dd, table, caption,
+tbody, tfoot, thead, tr, th, td, fieldset, form, label, legend, input, button, textarea, select {margin:0; padding: 0; }
+
+article, aside, details, figcaption, figure, footer, header, hgroup, main, menu, nav, section, summary { display: block; } 
+audio, canvas, progress, video { display: inline-block; vertical-align: baseline; } 
+svg:not(:root) { overflow: hidden; } 
+abbr[title] { border-bottom: 1px dotted; } 
+b,strong { font-weight: 700; } 
+mark { background: #ff0; color: #000; -webkit-touch-callout: none; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; } 
+legend { border: 0; padding: 0; } 
+ul,ol,li { list-style: none; } 
+hr { -webkit-box-sizing: content-box; box-sizing: content-box; height: 0; } 
+small { font-size: 80%; } 
+img { vertical-align: top; border: 0; } 
+
+a { background-color: transparent; color: currentColor; cursor: pointer; } 
+a:link { text-decoration: none; } 
+a:hover,
+a:focus,
+a:active,
+a:visited { text-decoration: none; } 
+a:active,
+a:hover { outline: 0; } 
+
+select { position: relative;  -webkit-appearance: none; -moz-appearance: none; appearance: none; } 
+select::-ms-expand { display: none; } 
+select::-ms-clear { display: none; } 
+
+input { line-height: normal; border: 1px solid #888; } 
+input[type="checkbox"], 
+input[type="radio"] { -webkit-box-sizing: border-box; box-sizing: border-box; padding: 0; outline: none; } 
+input[type="number"]::-webkit-inner-spin-button, 
+input[type="number"]::-webkit-outer-spin-button { height: auto; -webkit-appearance: none; appearance: none; margin: 0; } 
+input[type="search"] { -webkit-appearance: textfield; } 
+input[type="search"]::-webkit-search-cancel-button, 
+input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; } 
+/* search clear btn */
+
+input[type="date"]::-webkit-clear-button { display: none; } 
+input[type="date"]::-webkit-inner-spin-button { display: none; } 
+input[type="date"]::-webkit-calendar-picker-indicator { color: #343434; background: transparent; } 
+input[type="date"] { -moz-appearance: none; appearance: none; -webkit-appearance: none; } 
+/*input[type="date"], input:focus { box-shadow: none; -webkit-box-shadow: none; -moz-box-shadow: none; } */
+
+textarea { overflow: auto; resize: none; } 
+
+/* placeholder */
+input::-webkit-input-placeholder {color: #999; } 
+input:-ms-input-placeholder {color:#999; } 
+input::placeholder,
+textarea::placeholder {color:#999; } 
+
+button { overflow: visible; outline: none; -webkit-touch-callout: none; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; } 
+button, 
+select { text-transform: none; cursor: pointer; } 
+button, 
+select, 
+a,
+div { outline: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); } 
+button, 
+input[type="button"], 
+input[type="reset"], 
+input[type="submit"] { -webkit-appearance: button; cursor: pointer; } 
+button::-moz-focus-inner, 
+input::-moz-focus-inner { border: 0; padding: 0; } 
+input:not([type="checkbox"]):focus, 
+select:focus, 
+textarea:focus,
+button:focus { outline: none; }
+progress[value] { appearance: none; -moz-appearance: none; -webkit-appearance: none; border: none; background-size: auto; } 
+progress[value][role][aria-valuenow] { appearance: none; -moz-appearance: none; -webkit-appearance: none; border: none; background-size: auto; } 
+progress[value][role][aria-valuenow]:after { background-image: none; } 
+progress[value][role][aria-valuenow]:before { display: table; } 
+progress[value][role][aria-valuenow] strong { display: none; } 
+progress[value][role][aria-valuenow]::-webkit-progress-value, 
+progress[value][role][aria-valuenow]::-webkit-progress-inner-element { display: table; } 
+progress[value][role][aria-valuenow]::-webkit-progress-bar { display: table-cell; } 
+progress[value][role][aria-valuenow]::-moz-progress-bar, 
+progress[value][role][aria-valuenow]::-webkit-progress-value { display: table; } 
+
+
+
+/*chediot revert */
+:is(.ck-editor) * { -webkit-box-sizing: revert; -moz-box-sizing: revert; box-sizing: revert; -webkit-tap-highlight-color: revert; }
+:is(.ck-editor) object, :is(.ck-editor) iframe, :is(.ck-editor) h1, :is(.ck-editor) h2, :is(.ck-editor) h3, :is(.ck-editor) h4, :is(.ck-editor) h5, :is(.ck-editor) h6, :is(.ck-editor) p, :is(.ck-editor) blockquote, :is(.ck-editor) pre, :is(.ck-editor) a, 
+:is(.ck-editor) abbr, :is(.ck-editor) address, :is(.ck-editor) big, :is(.ck-editor) cite, :is(.ck-editor) code, :is(.ck-editor) del, :is(.ck-editor) dfn, :is(.ck-editor) em, :is(.ck-editor) font, :is(.ck-editor) img, :is(.ck-editor) ins, :is(.ck-editor) q, :is(.ck-editor) s, :is(.ck-editor) samp, :is(.ck-editor) small, 
+:is(.ck-editor) strike, :is(.ck-editor) strong, :is(.ck-editor) sub, :is(.ck-editor) sup, :is(.ck-editor) tt, :is(.ck-editor) var, :is(.ck-editor) b, :is(.ck-editor) u, :is(.ck-editor) i, :is(.ck-editor) ul, :is(.ck-editor) ol, :is(.ck-editor) li, :is(.ck-editor) dl, :is(.ck-editor) dt, :is(.ck-editor) dd, :is(.ck-editor) table, :is(.ck-editor) caption,
+:is(.ck-editor) tbody, :is(.ck-editor) tfoot, :is(.ck-editor) thead, :is(.ck-editor) tr, :is(.ck-editor) th, :is(.ck-editor) td, :is(.ck-editor) fieldset, :is(.ck-editor) form, :is(.ck-editor) label, :is(.ck-editor) legend, :is(.ck-editor) input, :is(.ck-editor) button, :is(.ck-editor) textarea, :is(.ck-editor) select {margin: revert; padding: revert; }
+:is(.ck-editor) article, :is(.ck-editor) aside, :is(.ck-editor) details, :is(.ck-editor) figcaption, :is(.ck-editor) figure, :is(.ck-editor) footer, :is(.ck-editor) header, :is(.ck-editor) hgroup, :is(.ck-editor) main, :is(.ck-editor) menu, :is(.ck-editor) nav, :is(.ck-editor) section, :is(.ck-editor) summary { display: block; } 
+:is(.ck-editor) audio, :is(.ck-editor) canvas, :is(.ck-editor) progress, :is(.ck-editor) video { display: revert; vertical-align: revert; } 
+:is(.ck-editor) svg:is(:root) { overflow: revert; } 
+:is(.ck-editor) abbr[title] { border-bottom: revert; } 
+:is(.ck-editor) b,
+:is(.ck-editor) strong { font-weight: revert; } 
+:is(.ck-editor) mark { background: revert; color: revert; -webkit-touch-callout: revert; -webkit-user-select: revert; -moz-user-select: revert; -ms-user-select: revert; user-select: revert; } 
+:is(.ck-editor) legend { border: revert; padding: revert; } 
+:is(.ck-editor) ul,
+:is(.ck-editor) ol,
+:is(.ck-editor) li { list-style: revert; } 
+:is(.ck-editor) hr { -webkit-box-sizing: revert; box-sizing: revert; height: revert; } 
+:is(.ck-editor) small { font-size: revert; } 
+:is(.ck-editor) img { vertical-align: revert; border: revert; } 
+:is(.ck-editor) a { background-color: revert; color: revert; cursor: revert; } 
+:is(.ck-editor) a:hover,
+:is(.ck-editor) a:focus,
+:is(.ck-editor) a:active,
+:is(.ck-editor) a:visited { text-decoration: revert; } 
+:is(.ck-editor) a:active,
+:is(.ck-editor) a:hover { outline: revert; } 
+:is(.ck-editor) select { position: relative;  -webkit-appearance: revert; -moz-appearance: revert; appearance: revert; } 
+:is(.ck-editor) select::-ms-expand { display: revert; } 
+:is(.ck-editor) select::-ms-clear { display: revert; } 
+:is(.ck-editor) input { line-height: revert; border: revert; } 
+:is(.ck-editor) input[type="checkbox"], 
+:is(.ck-editor) input[type="radio"] { -webkit-box-sizing: revert; box-sizing: revert; padding: revert; outline: revert; } 
+:is(.ck-editor) input[type="number"]::-webkit-inner-spin-button, 
+:is(.ck-editor) input[type="number"]::-webkit-outer-spin-button { height: revert; -webkit-appearance: revert; appearance: revert; margin: revert; } 
+:is(.ck-editor) input[type="search"] { -webkit-appearance: revert; } 
+:is(.ck-editor) input[type="search"]::-webkit-search-cancel-button, 
+:is(.ck-editor) input[type="search"]::-webkit-search-decoration { -webkit-appearance: revert; } 
+:is(.ck-editor) input[type="date"]::-webkit-clear-button { display: revert; } 
+:is(.ck-editor) input[type="date"]::-webkit-inner-spin-button { display: revert; } 
+:is(.ck-editor) input[type="date"]::-webkit-calendar-picker-indicator { color: revert; background: revert; } 
+:is(.ck-editor) input[type="date"] { -moz-appearance: revert; appearance: revert; -webkit-appearance: revert; } 
+:is(.ck-editor) textarea { overflow: revert; resize: revert; } 
+:is(.ck-editor) input::-webkit-input-placeholder {color: revert; } 
+:is(.ck-editor) input:-ms-input-placeholder {color: revert; } 
+:is(.ck-editor) input::placeholder,
+:is(.ck-editor) textarea::placeholder { color: revert; } 
+:is(.ck-editor) button { overflow: revert; outline: revert; -webkit-touch-callout: revert; -webkit-user-select: revert; -moz-user-select: revert; -ms-user-select: revert; user-select: revert; } 
+:is(.ck-editor) button, 
+:is(.ck-editor) select { text-transform: revert; cursor: revert; } 
+:is(.ck-editor) button, 
+:is(.ck-editor) select, 
+:is(.ck-editor) a,
+:is(.ck-editor) div { outline: revert; -webkit-tap-highlight-color: revert; } 
+:is(.ck-editor) button, 
+:is(.ck-editor) input[type="button"], 
+:is(.ck-editor) input[type="reset"], 
+:is(.ck-editor) input[type="submit"] { -webkit-appearance: revert; cursor: revert; } 
+:is(.ck-editor) button::-moz-focus-inner, 
+:is(.ck-editor) input::-moz-focus-inner { border: revert; padding: revert; } 
+:is(.ck-editor) input:is([type="checkbox"]):focus, 
+:is(.ck-editor) select:focus, 
+:is(.ck-editor) textarea:focus,
+:is(.ck-editor) button:focus { outline: revert; }
+:is(.ck-editor) progress[value] { appearance: revert; -moz-appearance: revert; -webkit-appearance: revert; border: revert; background-size: revert; } 
+:is(.ck-editor) progress[value][role][aria-valuenow] { appearance: revert; -moz-appearance: revert; -webkit-appearance: revert; border: revert; background-size: revert; } 
+:is(.ck-editor) progress[value][role][aria-valuenow]:after { background-image: revert; } 
+:is(.ck-editor) progress[value][role][aria-valuenow]:before { display: revert; } 
+:is(.ck-editor) progress[value][role][aria-valuenow] strong { display: revert; } 
+:is(.ck-editor) progress[value][role][aria-valuenow]::-webkit-progress-value, 
+:is(.ck-editor) progress[value][role][aria-valuenow]::-webkit-progress-inner-element { display: revert; } 
+:is(.ck-editor) progress[value][role][aria-valuenow]::-webkit-progress-bar { display: revert; } 
+:is(.ck-editor) progress[value][role][aria-valuenow]::-moz-progress-bar, 
+:is(.ck-editor) progress[value][role][aria-valuenow]::-webkit-progress-value { display: revert; } 

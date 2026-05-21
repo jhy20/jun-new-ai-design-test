@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/election_landing.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+						<li class="active">
+							<a href="">대선</a>
+							<span class="ball"></span>
+						</li>
+					</ul>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="election_landing_area">
+
+				<div class="landing_visual">
+					<div class="landing_background">
+						<img src="STATIC/img/vote/landing_bg.png">
+					</div>
+					<div class="landing_visual_content">
+						<h1>
+							2025 우리의 선택은?<br>
+							공약 비교부터!<br>
+							후보별 공약을 비교하고<br>
+							 평가해주세요
+						</h1>
+					</div>
+					<div class="scroll-down">
+						<div class="scroll-down-button">
+							<img src="STATIC/img/vote/mousewheel.svg" class="bounce">
+						</div>
+					</div>
+				</div>
+
+				<div class="election2_group_area">
+					<div class="election2_group_title">
+						<h1>대한민국 제<span>21</span>대 대통령 선거</h1>
+						<p>선거일 2025년 6월 3일 (화)</p>
+						<div class="election_dday">D-46</div>
+					</div>
+					<ul class="election2_group">
+						<li>
+							<a href="javascript:pageTo(3)">
+								<img src="STATIC/img/vote/election_symbol_lg_01.png" title="민주당">
+								<p>더불어민주당</p>
+							</a>
+						</li>
+						<li>
+							<a href="javascript:pageTo(3)">
+								<img src="STATIC/img/vote/election_symbol_lg_02.png" title="국민의힘">
+								<p>국민의힘</p>
+							</a>
+						</li>
+						<li>
+							<a href="javascript:pageTo(3)">
+								<img src="STATIC/img/vote/election_symbol_lg_03.png" title="개혁신당">
+								<p>개혁신당</p>
+							</a>
+						</li>
+						<li>
+							<a href="javascript:pageTo(3)">
+								<img src="STATIC/img/vote/election_symbol_lg_04.png" title="진보당">
+								<p>진보당</p>
+							</a>
+						</li>
+					</ul>
+					<a href="javascript:pageTo(3)" class="btn">
+						<span>전체 공약 한눈에 보기</span>
+						<i class="icon icon_arrow_right"></i>
+					</a>
+				</div>
+
+				<div class="election_step_area">
+					<h1>공약을 보고 한  줄 평을 남겨주세요!</h1>
+					<div class="election_step">
+						<h2>STEP 01 |  분야별 공약 살펴보기</h2>
+						<ul class="election_step_list">
+							<li>네플라에서 후보들의 공약을 분야별로 나란히 정리 해놓았어요.</li>
+							<li>공약 카드 클릭!:  여러 공약 카드 중 카드 중 하나를 누르면, 해당 분야만 모은 비교 표가 열립니다.</li>
+						</ul>
+					</div>
+
+					<div class="election_table_area">
+						<table class="election_table">
+							<thead>
+								<tr>
+									<th></th>
+									<th>
+										<p>한줄공약</p>
+									</th>
+									<th>
+										<p>산업진흥</p>
+									</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<th>
+										<div class="election_title election_thema_01">
+											<img src="STATIC/img/vote/election_symbol_01.svg" alt="민주당">
+											<div class="election_thumb">
+												<!-- <img src="STATIC/img/vote/profile_thumb.png"> -->
+											</div>
+											<span>OOO 후보</span>
+										</div>
+									</th>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+								</tr>
+								<tr>
+									<th>
+										<div class="election_title election_thema_02">
+											<img src="STATIC/img/vote/election_symbol_02.svg" alt="국민의힘">
+											<div class="election_thumb">
+												<!-- <img src="STATIC/img/vote/profile_thumb.png"> -->
+											</div>
+											<span>OOO 후보</span>
+										</div>
+									</th>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+								</tr>
+								<tr>
+									<th>
+										<div class="election_title election_thema_04">
+											<img src="STATIC/img/vote/election_symbol_03.svg" alt="개혁신당">
+											<div class="election_thumb">
+												<img src="STATIC/img/vote/candidate_03.jpg">
+											</div>
+											<span>이준석 후보</span>
+										</div>
+									</th>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+								</tr>
+								<tr>
+									<th>
+										<div class="election_title election_thema_05">
+											<img src="STATIC/img/vote/election_symbol_04.svg" alt="진보당">
+											<div class="election_thumb">
+												<img src="STATIC/img/vote/candidate_04.jpg">
+											</div>
+											<span>김재연 후보</span>
+										</div>
+									</th>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+									<td>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+										<p class="thumb_text"></p>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+
+					<div class="election_step_hr">
+						<p>STEP 01에서 충분히 비교했다면?</p>
+						<p>의견을 남겨 함께<br> ‘공약 한 줄 평’을 완성해 보세요.</p>
+					</div>
+					<h1>공약을 보고 한  줄 평을 남겨주세요!</h1>
+					<div class="election_step">
+						<h2>STEP 02  |  한 줄 평 남기기</h2>
+						<ul class="election_step_list">
+							<li>공약을 읽고 떠오른 생각을 짧고 간단히  적어주세요.</li>
+						</ul>
+					</div>
+				</div>
+				<hr>
+				<div class="landing_sub_header">
+					<h1>대한민국<br> 제<span>21</span>대 대통령 선거</h1>
+
+					<div class="tool">
+						<a href="" class="btn btn_bd">
+							<span>중앙선관위 바로가기</span>
+							<i class="icon icon_arrow_right"></i>
+						</a>
+					</div>
+				</div>
+
+				<div class="candidate_promise">
+					<h5 class="candidate_title">궁금한 공약을 클릭하고<br> 한 줄 평을 남겨주세요!</h5>
+					<div class="category-selector-wrap">
+    					<div class="category-selected" id="category_01">
+							<i class="thema_ball"></i>
+							<span>전체</span>
+						</div>
+    				</div>
+					<ul>
+						<li>
+							<div class="promise_card">
+								<p>어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약 어린이 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>청소년 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>청년 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>부부/중년 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>어르신 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>여성 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>장애인 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>노동 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>저소득층 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>소상공인/자영업자 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>중소기업 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="promise_card">
+								<p>벤처기업/창업가 공약</p>
+								<a href="" class="btn">
+									<span>자세히보기</span>
+									<i class="icon icon_arrow_right"></i>
+								</a>
+							</div>
+						</li>
+					</ul>
+				</div>
+
+				<div class="landing_visual">
+					<div class="landing_background">
+						<img src="STATIC/img/vote/landing_bg.png">
+					</div>
+					<div class="landing_visual_content">
+						<pre>
+							위 공약 비교 및 평가를 위해 게시되는 정보는 각 정당 및 후보가 발표한 공식자료를 그대로 사용합니다.
+							따라서 공식자료 이외의 출처에 근거하여서는 게시 정보가 수정되지 않으며, 공약 내용이 변경되거나 보완될 시에는, 후보 캠프나 네플라 회원이 공식자료 자체의 변경을 제보하여 주시는 경우 등과 같이 확정적인 근거가 있는 경우에 한하여, 공약 정보의 수정이 있을 수 있습니다.
+						</pre>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+				<ul class="footer-social-list">
+					<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+					<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+					<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+				</ul>
+				<footer id="footer">
+					<div class="footer-inner vw-inner">
+						<div class="ft-company">
+							<ul class="ft-company-gnb">
+								<li><a href="">이용약관</a></li>
+								<li><a href="">개인정보처리방침</a></li>
+								<li><a href="">공지사항</a></li>
+								<li><a href="">고객센터</a></li>
+							</ul>
+							<div class="ft-company-info">
+								<div class="ft-info-tit">네플라 주식회사</div>
+								<div>
+									<span>대표 : 최주선(겸직허가 완료)</span> | <span>사업자등록번호 : 317-86-01949</span>
+									<span> 문의 : <a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 11층</span>
+								</div>
+								<ul>
+									<li>
+										네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+									</li>
+									<li>
+										네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+									</li>
+								</ul>
+							</div>
+							<div class="ft-company-tit">
+								<a class="ft-logo" href="">
+									<img src="STATIC/img/logo/logo_gray.svg">
+								</a>
+								<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+							</div>
+						</div>
+					</div>
+				</footer>
+		</div>
+	</div>
+
+	<!-- modal -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+		<div class="modal-content" id="category_01_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">분야별 공약 목록</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap open" data-selector="category_01">
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+									<li class="category-option selected">
+										<i class="thema_ball"></i>
+										<span>전체</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_1b"></i>
+										<span>형사</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_2b"></i>
+										<span>민사</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_3b"></i>
+										<span>IT·정보·방송통신</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_4b"></i>
+										<span>지식재산·문화</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_5b"></i>
+										<span>근로, 직업과 자격</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_6b"></i>
+										<span>금융·투자·외국환</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_7b"></i>
+										<span>기업과 소비자</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_8b"></i>
+										<span>세금</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_9b"></i>
+										<span>농수축산과 동물보호</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_10b"></i>
+										<span>환경과 자원</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_11b"></i>
+										<span>교통과 운송</span>
+									</li>
+									<li class="category-option">
+	    								<i class="thema_ball thema_12b"></i>
+										<span>국토와 건설·부동산</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_13b"></i>
+										<span>주거와 임대차</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_14b"></i>
+										<span>가정과 아동·청소년</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_15b"></i>
+										<span>복지와 건강</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_16b"></i>
+										<span>학문과 교육</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_17b"></i>
+										<span>과학과 R&amp;D</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_18b"></i>
+										<span>행정과 안전</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_19b"></i>
+										<span>외교와 국적·출입국</span>
+									</li>
+									<li class="category-option">
+										<i class="thema_ball thema_20b"></i>
+										<span>국가와 민주주의</span>
+									</li>
+								</ul>
+	    					</div>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn btn_bd cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	</div>
+
+	<script type="text/javascript">
+		let background_arr = ['election_background_01.png', 'election_background_02.png'];
+		let background_target = document.querySelector('.election2_group_area')
+		let background_random = (target, arr) => {
+			let index = Math.floor(Math.random() * arr.length);
+			let path = './STATIC/img/vote/' +  arr[index];
+			console.log(index);
+			if(index == 1){
+				target.style.cssText = `background-image: url(${path}); text-align: center;`;
+			} else {
+				target.style.cssText = `background-image: url(${path})`;
+			}
+		}
+
+		background_random(background_target, background_arr);
+	</script>
+
+	<script type="text/javascript">
+		_showModal('#category_01', '#category_01_modal', null)
+
+		function optionSelected(e){
+			let target = e.currentTarget.closest('.category-selector-wrap').dataset.selector;
+			let selected = document.querySelector('#'+target);
+			let option = e.currentTarget.innerHTML;
+			siblingsRemove(e.currentTarget, 'selected');
+			selected.innerHTML = option;
+			modalDialog.close(e.currentTarget);
+		}
+		
+		let categorySelect = document.querySelectorAll('.category-selected');
+		let categoryOption = document.querySelectorAll('.category-option');
+		for(const option of categoryOption){
+			option.addEventListener('click', function(e){
+				e.preventDefault();
+				optionSelected(e);
+			});
+		}
+
+		let categroy_wiki_list = document.querySelectorAll('.categroy-wiki-list li');
+		for(const menu of categroy_wiki_list){
+			menu.addEventListener('click', function(e){
+				siblingsRemove(menu, 'selected');
+			});
+		}
+	</script>
+</body>
+</html>

@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_beta.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-head">
+			<div class="vw-inner">
+				<div class="content_writer">
+					<div class="content_writer_profile">
+						<div class="profile_thumb">
+							<img src="STATIC/img/profile/dump.png">
+						</div>
+						<div class="profile_meta">
+							<div class="profile_name">양진영 변호사</div>
+							<div class="profile_title">
+								<p>항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+							</div>
+						</div>
+					</div>
+					<div class="btn_area">
+						<div role="button" class="wiki_copy_btn">
+							<span>링크 복사</span>
+							<i class="icon icon_copy_b"></i>
+						</div>
+						<a href="" class="btn btn_bd btn_primary">
+							<span class="medium">내 정보 관리</span>
+							<i class="icon icon_gear_p"></i>
+						</a>
+					</div>
+				</div>
+
+				<ul class="tab_navigation">
+					<li>
+						<a href="">작성한 위키글 <span class="badge_new"></span></a>
+					</li>
+					<li class="active">
+						<a href="">네스트 자유글 <span class="badge_new"></span></a>
+					</li>
+					<li>
+						<a href="">오늘의 기록 <span class="badge_new"></span></a>
+					</li>
+					<li>
+						<a href="">좋아하는 글 <span class="badge_new"></span></a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				
+				<div class="nest_container g_12">
+					<!-- // aside -->
+					<aside class="nest_aside_wrap">
+						<div class="nest_aside_content">
+							<div class="aside_head">
+								<h4 class="title_medium">소개</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body aside_scroller">
+								<div class="aside_comment"><pre>지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+지식재산 분야에서 10년 경력을 쌓아온 양진영입니다.</pre> 
+								</div>
+							</div>
+						</div>
+						<div class="nest_aside_content aside_minimum">
+							<div class="aside_head">
+								<h4 class="title_medium">저와 만날 수 있는 곳</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body">
+								<ul class="contact_list aside_scroller">
+									<li>
+										<a href="" target="_blank" class="contact_link disabled">
+											<i class="icon icon_link"></i>
+											<span class="els">www.minwho.kr</span>
+										</a>
+									</li>
+									<li>
+										<a href="tel:02-555-3282" class="contact_link">
+											<i class="icon icon_phone"></i>
+											<span class="els">02-555-3282</span>
+										</a>
+									</li>
+									<li>
+										<a href="mailto:﻿" class="contact_link">
+											<i class="icon icon_email"></i>
+											<span class="els">himinwhonepla2021020209000@gail.com</span>
+										</a>
+									</li>
+									<li>
+										<a href="mailto:﻿" class="contact_link">
+											<i class="icon icon_email"></i>
+											<span class="els">himinwhonepla2021020209000@gail.com</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</aside>
+					<!-- aside // -->
+
+					<div class="nest_content">
+						<div class="nest_edit_wrap gradient_border">
+							<div class="nest_edit_head">
+								<div class="nset_edit_tit">주식회사의 의미</div>
+								<div class="nest_edit_control">
+									<div class="wiki_pannel">
+										<div class="drop_select wiki_menu">
+											<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+											<ul class="drop_select_list">
+												<li class="option" data-option="modify">수정하기</li>
+												<li class="option" data-option="delete">삭제하기</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="nest_edit_author">
+								<div class="profile_md">
+									<div class="profile_md_thumb">
+										<img src="STATIC/img/profile/profile_thumbnail.png">
+									</div>
+									<span class="title_small">양진영 변호사</span>
+									<span class="gray">2024-05-02 11:02</span>
+								</div>
+							</div>
+							<div class="nest_edit_content">
+								<div class="nest_detail">
+									<div style="width: 698px; margin: 0 auto;">
+										<img src="STATIC/img/upload/bbs_thumbnail.png">
+									</div>
+									<p>
+										“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+										“주식”이란 주식회사에서의 사원의 지위를 말합니다. 주식은 주식회사의 입장에서는 자본금을 구성하는 요소이면서 동시에 주주의 입장에서는 주주의 자격을 얻기 위해 회사에 납부해야 하는 출자금액의 의미를 갖습니다. 회사는 주식을 발행할 때 액면주식으로 발행할 수 있으며, 정관으로 정한 경우에는 주식의 전부를 무액면주식으로 발행할 수도 있습니다.
+										※ “액면주식”이란 1주의 금액이 정해져 있는 주식을 말하며 “무액면주식”이란 1주의 금액이 정해져 있지 않은 주식을 말합니다. 액면주식의 금액은 균일해야 하며, 1주의 금액은 100원 이상으로 해야 합니다
+										자본금은 주주가 출자하여 회사성립의 기초가 된 자금을 말합니다. 자본금은 다음과 같이 액면주식을 발행한 경우와 무액면주식을 발행한 경우에 따라 다르게 구성됩니다. 회사의 자본금은 액면주식을 무액면주식으로 전환하거나 무액면주식을 액면주식으로 전환함으로써 변경할 수 없습니다. 한편, 주식회사의 최저자본금은 종전에는 5000만원 이상이었으나, 개정으로 최저자본금제도를 폐지하여 누구라도 손쉽게 저렴한 비용으로 회사를 설립할 수 있도록 하였습니다.
+										자본금은 주주가 출자하여 회사성립의 기초가 된 자금을 말합니다. 자본금은 다음과 같이 액면주식을 발행한 경우와 무액면주식을 발행한 경우에 따라 다르게 구성됩니다. 회사의 자본금은 액면주식을 무액면주식으로 전환하거나 무액면주식을 액면주식으로 전환함으로써 변경할 수 없습니다. 한편, 주식회사의 최저자본금은 종전에는 5000만원 이상이었으나, 개정으로 최저자본금제도를 폐지하여 누구라도 손쉽게 저렴한 비용으로 회사를 설립할 수 있도록 하였습니다.
+									</p>
+								</div>
+							</div>
+							<div class="nest_hashtag">
+								<span class="hashtag_label">해시테그</span>
+								<span class="hashtag_label">hashtag</span>
+								<span class="hashtag_label">hashtag hashtag</span>
+							</div>
+							<div class="nest_detail_tool">
+								<div role="button" class="wiki_like_btn">52</div>
+								<div role="button" class="wiki_comment_btn">
+									<i class="icon icon_comment_b"></i>
+									<span>45</span>
+								</div>
+								<div role="button" class="wiki_copy_btn">
+									<span>링크 복사</span>
+									<i class="icon icon_copy_b"></i>
+								</div>
+							</div>
+						</div>
+						<!-- // snackbar -->
+						<div class="nest_snackbar">
+							<p>하고 싶은 이야기를 자유롭게 남겨주세요.</p>
+							<a href="" class="btn btn_bd btn_primary">
+								<span>글쓰기</span>
+								<i class="icon icon_edit_p"></i>
+							</a>
+						</div>
+						<!-- snackbar // -->
+
+						<!-- // head -->
+						<div class="nest_content_head">
+							<div class="title_medium">네스트 자유글</div>
+							<div class="title_small primary">총 0개</div>
+
+							<ul class="tab_sort">
+								<li tabindex="1" class="active">최신순</li>
+								<li tabindex="1">위키넘버순</li>
+							</ul>
+						</div>
+						<!-- head // -->
+						<div class="nest_detail_content gradient_border">
+							<ul class="bbs_list">
+								<li>
+									<div class="bbs_list_prev">
+										<div class="bbs_prev_head">
+											<div class="badge_p badge_lg">현재 페이지</div>
+											<div class="title_medium els primary">주식회사의 의미 식회사의 의미식회사의 의미식회사의 의미식회사의 의미식회사의 의미식회사의 의미식회사의 의미식회사의 의미식회사의 의미</div>
+											<div class="wiki_pannel">
+												<div class="drop_select wiki_menu">
+													<!-- 선택됨 -->
+													<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+													<!-- 선택됨 -->
+													<!-- 목록 -->
+													<ul class="drop_select_list">
+														<li class="option" data-option="delte">목록에서 삭제</li>
+														<li class="option" data-option="copy">링크 복사하기</li>
+													</ul>
+													<!-- 목록 // -->
+												</div>
+											</div>
+										</div>
+										<div class="bbs_prev_body">
+											<div class="bbs_prev_col">
+												<p class="els3 text_small primary">
+												“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+												</p>
+												<div class="bbs_metadata">
+													<span>방금</span>
+													<span>좋아요 6</span>
+													<span>댓글 5</span>
+												</div>
+											</div>
+											<div class="bbs_thumbnail">
+												<img src="STATIC/img/upload/bbs_thumbnail2.png">
+											</div>
+										</div>
+									</div>
+								</li>
+								<li>							
+									<div class="bbs_list_prev">
+										<div class="bbs_prev_head">
+											<div class="title_medium els">주식회사의 의미</div>
+											<div class="wiki_pannel">
+												<div class="drop_select wiki_menu">
+													<!-- 선택됨 -->
+													<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+													<!-- 선택됨 -->
+													<!-- 목록 -->
+													<ul class="drop_select_list">
+														<li class="option" data-option="delte">목록에서 삭제</li>
+														<li class="option" data-option="copy">링크 복사하기</li>
+													</ul>
+													<!-- 목록 // -->
+												</div>
+											</div>
+										</div>
+										<div class="bbs_prev_body">
+											<div class="bbs_prev_col">
+												<p class="els3 text_small">
+												“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+												</p>
+												<div class="bbs_metadata">
+													<span>방금</span>
+													<span>좋아요 6</span>
+													<span>댓글 5</span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="bbs_list_prev">
+										<div class="bbs_prev_head">
+											<div class="title_medium els">주식회사의 의미</div>
+											<div class="wiki_pannel">
+												<div class="drop_select wiki_menu">
+													<!-- 선택됨 -->
+													<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+													<!-- 선택됨 -->
+													<!-- 목록 -->
+													<ul class="drop_select_list">
+														<li class="option" data-option="delte">목록에서 삭제</li>
+														<li class="option" data-option="copy">링크 복사하기</li>
+													</ul>
+													<!-- 목록 // -->
+												</div>
+											</div>
+										</div>
+										<div class="bbs_prev_body">
+											<div class="bbs_prev_col">
+												<p class="els3 text_small">
+												
+												</p>
+												<div class="bbs_metadata">
+													<span>방금</span>
+													<span>좋아요 6</span>
+													<span>댓글 5</span>
+												</div>
+											</div>
+											<div class="bbs_thumbnail">
+												<img src="STATIC/img/upload/bbs_thumbnail.png">
+											</div>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="bbs_list_prev">
+										<div class="bbs_prev_head">
+											<div class="title_medium els">표만 등록 했을 시 아래 처럼 텍스트가 노출</div>
+											<div class="wiki_pannel">
+												<div class="drop_select wiki_menu">
+													<!-- 선택됨 -->
+													<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+													<!-- 선택됨 -->
+													<!-- 목록 -->
+													<ul class="drop_select_list">
+														<li class="option" data-option="delte">목록에서 삭제</li>
+														<li class="option" data-option="copy">링크 복사하기</li>
+													</ul>
+													<!-- 목록 // -->
+												</div>
+											</div>
+										</div>
+										<div class="bbs_prev_body">
+											<div class="bbs_prev_col">
+												<p class="els3 text_small">
+												행1-1 행 1-2 행 1-3 행 2-1 행 2-2 행 2-3 행 3-1 행 3-2 행 3-3 행4-1 행 4-2 행 4-3 행 5-1 행 5-2 행 5-3 행 6-1 행 6-2 행 6-3  행7-1 행7-2 행 7-3 행 8-1 행 8-2 행 8-3 행 9-1 행 9-2 행 9-3 행 10-1 행 10-2 행 10-3 행 11-1 행 11-2 행 11-3 행 12-1 행 12-2 행 12-3 행 13-1 행 13-2 행 13-3 행 12-1 행 12-2 행 12-3 행1-1 행 1-2 행 1-3 행 2-1 행 2-2 행 2-3 행 3-1 행 3-2 행 3-3 행4-1 행 4-2 행 4-3 행 5-1 행 5-2 행 5-3 행 6-1 행 6-2 행 6-3  행7-1 행7-2 행 7-3 행 8-1 행 8-2 행 8-3 행 9-1 행 9-2 행 9-3 행 10-1 행 10-2 행 10-3 행 11-1 행 11-2 행 11-3 행 12-1 행 12-2 행 12-3 행 13-1 행 13-2 행 13-3 행 12-1 행 12-2 행 12-3 
+												</p>
+												<div class="bbs_metadata">
+													<span>방금</span>
+													<span>좋아요 6</span>
+													<span>댓글 5</span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="bbs_list_prev">
+										<div class="bbs_prev_head">
+											<div class="title_medium els">표 안이든 밖에든 이미지 등록했을 시 현재 리스트 처럼 나온다.</div>
+											<div class="wiki_pannel">
+												<div class="drop_select wiki_menu">
+													<!-- 선택됨 -->
+													<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+													<!-- 선택됨 -->
+													<!-- 목록 -->
+													<ul class="drop_select_list">
+														<li class="option" data-option="delte">목록에서 삭제</li>
+														<li class="option" data-option="copy">링크 복사하기</li>
+													</ul>
+													<!-- 목록 // -->
+												</div>
+											</div>
+										</div>
+										<div class="bbs_prev_body">
+											<div class="bbs_prev_col">
+												<p class="els3 text_small">
+												행1-1 행 1-2 행 1-3 행 2-1 행 2-2 행 2-3 행 3-1 행 3-2 행 3-3 행4-1 행 4-2 행 4-3 행 5-1 행 5-2 행 5-3 행 6-1 행 6-2 행 6-3  행7-1 행7-2 행 7-3 행 8-1 행 8-2 행 8-3 행 9-1 행 9-2 행 9-3 행 10-1 행 10-2 행 10-3 행 11-1 행 11-2 행 11-3 행 12-1 행 12-2 행 12-3 행 13-1 행 13-2 행 13-3 행 12-1 행 12-2 행 12-3 행1-1 행 1-2 행 1-3 행 2-1 행 2-2 행 2-3 행 3-1 행 3-2 행 3-3 행4-1 행 4-2 행 4-3 행 5-1 행 5-2 행 5-3 행 6-1 행 6-2 행 6-3  행7-1 행7-2 행 7-3 행 8-1 행 8-2 행 8-3 행 9-1 행 9-2 행 9-3 행 10-1 행 10-2 행 10-3 행 11-1 행 11-2 행 11-3 행 12-1 행 12-2 행 12-3 행 13-1 행 13-2 행 13-3 행 12-1 행 12-2 행 12-3 
+												</p>
+												<div class="bbs_metadata">
+													<span>방금</span>
+													<span>좋아요 6</span>
+													<span>댓글 5</span>
+												</div>
+											</div>
+											<div class="bbs_thumbnail">
+												<img src="STATIC/img/upload/bbs_thumbnail.png">
+											</div>
+										</div>
+									</div>
+								</li>
+							</ul>
+
+							<div class="pagination">
+								<div class="pagination_button">
+									<i class="icon page_prev"></i>
+								</div>
+								<ul class="pagination_ul">
+									<li class="active"><span>1</span></li>
+									<li><span>2</span></li>
+									<li><span>3</span></li>
+								</ul>
+								<div class="pagination_button">
+									<i class="icon page_next"></i>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_footer">
+							<footer id="footer">
+								<div class="footer-inner vw-inner">
+									<div class="ft-company">
+										<div class="ft-company-tit">
+											<div class="ft-logo">
+												<img src="STATIC/img/logo/logo_gray.png">
+											</div>
+											<div class="ft-copyright">
+												COPYRIGHT© NEPLA CORP.<br>
+												ALL RIGHTS RESERVED.
+											</div>
+										</div>
+										<ul class="ft-company-gnb">
+											<li><a href="">서비스 이용약관</a></li>
+											<li><a href="">개인정보 처리방침</a></li>
+										</ul>
+									</div>
+									<div class="ft-company-info">
+										네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+										통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+										주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+										대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+									</div>
+									<ul class="ft-social-list">
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+									</ul>
+								</div>
+							</footer>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="floating_wrap">
+			<div class="vw-inner">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="맨위로" id="pageTop">
+							<img src="STATIC/img/icon/common/icon-page-top.svg" alt="맨위로">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn btn_primary" title="자유글 작성">
+							<img src="STATIC/img/icon/common/icon-floating-04.svg" alt="자유글 작성">
+							<div class="hover_text"><span>자유글<br>작성</span></div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<!-- 삭제하기 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="del_history_modal">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+					<h2 class="modal-title">글을 삭제하시겠습니까?</h2>
+					<div class="modal-body-content">
+						<ul class="list_type_03">
+							<li><p>삭제한 글은 <span class="primary">복구가 불가능</span>합니다.</p></li>
+						</ul>
+					</div>
+					<div class="btn_area">
+						<div class="btn cancel">취소</div>
+						<button class="btn btn_primary submit">삭제하기</button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 삭제하기 // -->
+
+	<script type="text/javascript">
+		// like toggle
+		let likeBtn = document.querySelectorAll('.wiki_like_btn');
+		(function(){
+			for(const btn of likeBtn){
+				btn.addEventListener('click', function(e){
+					btn.classList.toggle('active');
+				});
+			}
+		})();
+	</script>
+
+	<script type="text/javascript">
+
+		// 삭제하기
+		function EtcCallback(option){
+			if(option == 'delete'){
+				modalDialog.confirm('#del_history_modal', function (res) {
+		            if (res) {
+		                alert('삭제');
+		            }
+		        });
+			}
+		}
+
+		// floating
+		function scrollAni(offset) {
+			window.scrollTo({
+				top: offset,
+				left: 0,
+				behavior: 'smooth',
+			});
+		}
+		let pageTop = document.querySelector('#pageTop'); // 맨위
+		pageTop.addEventListener('click', function(e) {
+            scrollAni(0);              
+        });
+
+
+		//  etc
+		let wikiEtc = document.querySelectorAll('.wiki_menu');
+		for(let menu of wikiEtc){
+	        menu.addEventListener('click', function(e) {
+	            if(e.target.closest('.option')){
+	            	let option = e.target.dataset.option;
+	                console.log(option)
+	                EtcCallback(option);
+	            }
+	            menu.classList.toggle('on');
+	        })
+		}
+        // 메뉴 닫기
+        function offSelect(e){
+        	let dropSelectMenu = document.querySelectorAll('.drop_select');
+        	for(const select of dropSelectMenu) {
+	            if(!e.target.closest('.drop_select') || !select.contains(e.target)){
+	                select.classList.remove('on');
+	            }
+			}
+        }
+
+        // 각 요소 제외 클릭시 닫기
+        window.addEventListener('click', function(e) {
+        	offSelect(e);
+            //...
+        });
+	</script>
+</body>
+</html>

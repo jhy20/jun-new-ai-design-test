@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/fileReader.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				<div class="content_location_wrap">
+					<div class="content_location_current">
+						<div class="hisback">
+							<i class="icon icon_anchor_left_g"></i>
+						</div>
+						<h3>최주선 변호사의 nest</h3>
+					</div>
+				</div>
+				<div class="wiki_container g_12">
+					<aside class="wiki_aside_wrap">
+						<div class="mypage_aside offset3">
+							<div class="aside_tool">
+								<h3 class="wiki_aside_title">내 정보 관리</h3>
+							</div>
+							<ul class="aside_menu">
+								<li><a href="">회원정보 수정</a></li>
+								<li><a href="">비밀번호 변경</a></li>
+								<li class="active"><a href="">동의 현황</a></li>
+							</ul>
+						</div>
+					</aside>
+					<div class="wiki_content">
+						<form class="mypage_wrap" novalidate onsubmit="return validCheck(this)" id="form">
+							<h1 class="text_center">동의현황</h1>
+							<div class="mypage_terms_wrap">
+								<ul class="mypage_terms">
+									<li>
+										<div class="checkbox check-type-01">
+											<input type="checkbox" name="terms" checked>
+											<label class="text14"><span class="gray">[선택] </span>개인정보 수집·이용 동의</label>
+										</div>
+										<div class="view-line" id="btn03">
+											<span class="text14">내용 확인하기</span>
+											<i class="icon icon-arrow-right-g"></i>
+										</div>
+									</li>
+									<li>
+										<div class="checkbox check-type-01">
+											<input type="checkbox" name="terms">
+											<label class="text14"><span class="gray">[선택] </span>마케팅 정보 수신 동의</label>
+										</div>
+										<div class="view-line" id="btn04">
+											<span class="text14">내용 확인하기</span>
+											<i class="icon icon-arrow-right-g"></i>
+										</div>
+									</li>
+									<li>
+										<div class="checkbox check-type-01">
+											<input type="checkbox" name="terms">
+											<label class="text14"><span class="gray">[선택] </span>뉴스레터 수신 동의</label>
+										</div>
+										<div class="view-line" id="btn05">
+											<span class="text14">내용 확인하기</span>
+											<i class="icon icon-arrow-right-g"></i>
+										</div>
+									</li>
+								</ul>
+								<ul class="mypage_terms">
+									<li>
+										<div class="view-line" id="btn01">
+											<span class="text14">동의현황 상세보기</span>
+											<i class="icon icon-arrow-right-g"></i>
+										</div>
+									</li>
+									<li>
+										<div class="view-line" id="btn02">
+											<span class="text14">회원 탈퇴하기</span>
+											<i class="icon icon-arrow-right-g"></i>
+										</div>
+									</li>
+								</ul>
+							</div>
+							<div class="btn_area">
+								<button class="btn btn_primary" type="submit"><span>변경하기</span></button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- 동의현황 상세보기 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="terms01">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-private">
+						<h2 class="text_center">동의현황 상세보기</h2>
+						<div class="table_wrap">
+							<table class="table_type_default">
+								<colgroup>
+									<col width="120px">
+									<col>
+									<col>
+									<col width="120px">
+								</colgroup>
+								<thead>
+									<tr>
+										<th>번호</th>
+										<th>동의사항</th>
+										<th>동의일시</th>
+										<th>동의여부</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td>5</td>
+										<td>개인정보 수집·이용동의</td>
+										<td>0000-00-00 00:00</td>
+										<td>미동의</td>
+									</tr>
+									<tr>
+										<td>4</td>
+										<td>개인정보 수집·이용동의</td>
+										<td>0000-00-00 00:00</td>
+										<td>미동의</td>
+									</tr>
+									<tr>
+										<td>3</td>
+										<td>개인정보 수집·이용동의</td>
+										<td>0000-00-00 00:00</td>
+										<td>미동의</td>
+									</tr>
+									<tr>
+										<td>2</td>
+										<td>개인정보 수집·이용동의</td>
+										<td>0000-00-00 00:00</td>
+										<td>미동의</td>
+									</tr>
+									<tr>
+										<td>1</td>
+										<td>개인정보 수집·이용동의</td>
+										<td>0000-00-00 00:00</td>
+										<td>미동의</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+	    				<div class="pagination">
+							<div class="pagination_button">
+								<i class="icon page_prev"></i>
+							</div>
+							<ul class="pagination_ul">
+								<li class="active"><span>1</span></li>
+								<li><span>2</span></li>
+								<li><span>3</span></li>
+							</ul>
+							<div class="pagination_button">
+								<i class="icon page_next"></i>
+							</div>
+						</div>
+	    				<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit">확인</button>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 동의현황 상세보기 // -->
+
+	<!-- -->
+	<script type="text/javascript">
+		function callback(e){
+			// e = open btn event 
+			let parent = e.currentTarget.parentElement;
+			let chekcbox = parent.querySelector('input[type=checkbox]');
+			chekcbox.checked = true;
+		}
+		_showModal('#btn01', '#terms01', callback); // 필수 이용약관 동의
+		_showModal('#btn02', '#terms02', callback); // 개인정보 수집·이용 동의
+
+
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+</body>
+</html>

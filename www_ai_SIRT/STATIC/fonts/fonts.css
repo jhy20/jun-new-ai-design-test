@@ -1,0 +1,14 @@
+/*@import url("NotoSansKR/NotoSansKR.css");*/
+@import url("Pretendard-1.3.3/pretendard.css");
+@import url("noto-sans-korean/css/noto-sans-korean.css");
+:root {
+	--font-family: "Noto Sans Korean", "Helvetica Neue", Helvetica, Arial, sans-serif;
+	--font-family-sub : 'Pretendard';
+}
+* { 
+	letter-spacing: -0.03em;
+	font-family: var(--font-family);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-smooth: never; 
+}

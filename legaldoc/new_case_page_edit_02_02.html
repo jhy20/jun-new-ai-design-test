@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>사건명 검색결과</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<div class="header_search">
+						<input type="search" name="" placeholder="사건, 서면, 자료의 제목 또는 메모 내용을 검색하세요." id="keyWordField">
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_tool_wrap">
+			<div class="field_pre_area">
+				<span data-name="courtHouse">서울남부지방법원</span>
+				<span data-name="courtNumber">2023구합54253</span>
+				<span data-name="courtName">개보위 메타 본사건</span>
+			</div>
+			<div class="field_area hidden">
+				<div class="field_selector_lg">
+					<select id="select2" name="courtHouse">
+						<option value="" hidden>(선택) 법원명을 선택해 주세요</option>
+						<option>미입력</option>
+						<option>대법원</option>
+						<option>서울고등법원</option>
+						<option>부산고등법원</option>
+						<option>대구고등법원</option>
+						<option>광주고등법원</option>
+						<option>대전고등법원</option>
+						<option>서울중앙지방법원</option>
+						<option selected>서울남부지방법원</option>
+						<option>서울동부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+					</select>
+				</div>
+				<div class="field_input_lg">
+					<input type="" name="courtNumber" placeholder="사건번호" value="2023구합54253">
+				</div>
+				<div class="field_input_lg">
+					<input type="" name="courtName" placeholder="사건명" required value="개보위 메타 본사건">
+				</div>
+			</div>
+
+			<div class="btn_area">
+				<button type="button" class="btn btn_mix btn_red" onclick="deleteModal()">
+					<i class="icon icon_white icon_delete"></i>
+					<span>사건삭제</span>
+				</button>
+			</div>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 사건 수정 -->
+			<div class="issue_edit_area bg_gray">
+				<div class="issue_edit">
+					<h1>이 사건과 관련된 자료나 서면을 등록, 작성하고 관리하세요!</h1>
+					<div class="issue_edit_menu">
+						<button type="button">
+							<i class="icon iso_edit_files"></i>
+							<div class="issue_edit_desc">
+								<p>자료풀 관리 바로가기</p>
+								<ul class="list_style_disc">
+									<li>이 사건과 관련해서 의뢰인으로부터 전달받은 자료, 내가 수집한 자료, 상대방이 제출한 자료 등 다양한 자료를 모두 등록하고 관리할 수 있어요.</li>
+									<li>이미 법원 등 기관에 제출 완료된 자료(기제출 자료)와 아직 제출되지 않은 자료(미제출 자료)를 구분해서 관리할 수 있어요.  </li>
+								</ul>
+							</div>
+						</button>
+						<button type="button">
+							<i class="icon iso_edit_search"></i>
+							<div class="issue_edit_desc">
+								<p>서면 관리 바로가기</p>
+								<ul class="list_style_disc">
+									<li>이 사건에서 작성되거나 제출된 서면을 등록하고 관리할 수 있어요.</li>
+									<li>새로운 서면을 자료풀과 연동하여 훨씬 편리하게 작성할 수 있어요.</li>
+								</ul>
+							</div>
+						</button>
+					</div>
+				</div>
+			</div>
+			<!-- 새 사건 수정 // -->
+		</div>
+	</div>
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+
+		<!-- 필수입력 -->
+		<div class="modal-content" id="requiredModal">
+			<div class="modal-header">
+				<h1>필수값을 입력해주세요.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>법원명과 사건번호는 입력하지 않아도 되지만,<br> 사건명은 반드시 입력해 주셔야 해요.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 필수입력 // -->
+
+		<!-- 삭제확인 -->
+		<div class="modal-content" id="deleteModal">
+			<div class="modal-header">
+				<h1>삭제하시겠습니까?</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>삭제된 자료는 복구가 불가능 합니다. <br> 삭제하시겠습니까?</p></li>
+				</ul>
+				<br>
+				<label class="checkbox check-type-02">
+					<input type="checkbox" name="" id="deleteConfirm">
+					<span>위 내용을 확인하였습니다.</span>
+				</label>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>취소</span>
+				</button>
+				<button type="button" class="btn btn_delete modal-button-submit" disabled>
+					<span>삭제</span>
+				</button>
+			</div>
+		</div>
+		<!-- 삭제확인 // -->
+
+		<!-- 삭제완료 -->
+		<div class="modal-content" id="deleteConfirmModal">
+			<div class="modal-header">
+				<h1>삭제되었습니다.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>'확인' 버튼을 클릭하시면 리걸독스 와이즈 홈으로 이동합니다. </p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_delete modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 삭제완료 // -->
+	</div>
+
+	<!-- 삭제하기 -->
+	<script type="text/javascript">
+		// 삭제하기
+		const deleteModal = () => {
+			modal.confirm('#deleteModal', function(result) {
+			    if (result) {
+
+			    	// 확인 후 체크박스 및 버튼 활성화 초기화 
+			    	const submitBtn = document.querySelector('#deleteModal .modal-button-submit');
+			    	deleteConfirm.checked = false;
+					submitBtn.disabled = !this.checked;
+
+					// 삭제완료 팝업 
+			    	modal.timer = 0;
+			        deleteConfirmModal();
+			    }
+			});
+		}
+
+		// 삭제완료
+		const deleteConfirmModal = () => {
+			modal.timer = 300;
+			modal.confirm('#deleteConfirmModal', function(result) {
+			    if (result) {
+
+			    }
+			});
+		}
+
+		// 삭제 확인 체크
+		deleteConfirm.addEventListener('change', function(){
+			const submitBtn = document.querySelector('#deleteModal .modal-button-submit');
+			submitBtn.disabled = !this.checked;
+		})
+	</script>
+	<!-- 삭제하기 // -->
+
+	<!-- 수정하기 -->
+	<script type="text/javascript">
+
+		const tools = document.querySelector('.vh_tool_wrap');
+		const fieldPrev = tools.querySelector('.field_pre_area');
+		const fieldArea = tools.querySelector('.field_area');
+		const toolsBtn = tools.querySelector('.btn_delete');
+
+		tools.addEventListener('click', function(e){
+			if(fieldPrev && fieldPrev.contains(e.target)){
+		        fieldPrev.classList.add('hidden');
+		        fieldArea.classList.remove('hidden');
+		        toolsBtn.disabled = true;
+		    }
+		})
+
+		// 필수입력
+		const requiredModal = () => {
+			modal.confirm('#requiredModal', function(result) {
+			    if (result) {
+			    	// 필수입력 포커싱
+			        fieldArea.querySelector('input[required]').focus();
+			    }
+			});
+		}
+
+		// 변경갑 갱신
+		const prevChange = (el) => {
+			const value = el.value;	
+			const span = fieldPrev.querySelector(`span[data-name="${el.name}"]`);
+			if (span) {
+				span.textContent = value;
+			}
+		}
+
+		document.addEventListener('click', function(e){
+		    if (!e.target.closest('.vh_tool_wrap')) {
+		        // 필수입력 요소
+		        const requiredEls = fieldArea.querySelectorAll('input[required], select[required]');
+		        let hasEmpty = false;
+
+		        requiredEls.forEach(el => {
+		            if (el.value.trim().length === 0) {
+		                hasEmpty = true;
+		            }
+		        });
+
+		        if (hasEmpty) {
+		            requiredModal();
+		            // console.log('requiredModal');
+		        } else {
+		            // 모든 값이 채워져 있으면 prevChange 실행
+		            fieldPrev.classList.remove('hidden');
+		            fieldArea.classList.add('hidden');
+		            toolsBtn.disabled = false;
+
+		            fieldArea.querySelectorAll('input, select').forEach(el => {
+		                prevChange(el);
+		            });
+		            // console.log('prevChange');
+		        }
+		    }
+		});
+
+		// selector
+	    $('#select2').select2({
+			placeholder: '(선택) 법원명을 선택해 주세요',
+			// minimumResultsForSearch: Infinity,
+			language: {
+				noResults: function() {
+					return "결과가 없습니다.";
+				},
+				searching: function() {
+					return "검색 중입니다.";
+				},
+				inputTooShort: function() {
+					return "2글자 이상 입력해주세요";
+				}
+			},
+		}).on('select2:select', function (e) {
+			$('#select2 option').removeClass('selected');
+			$(this).next('.select2').find('.select2-selection').addClass('selected');
+			$(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+		}).on('select2:open', function() {
+			$('.select2-dropdown').addClass('courthouse-selector-max')
+			$('.select2-search__field').attr('placeholder', '법원명 검색하세요.');
+		});
+	</script>
+	<!-- 수정하기 // -->
+</body>
+</html>

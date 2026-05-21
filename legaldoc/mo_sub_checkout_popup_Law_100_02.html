@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>결제하기</title>
+</head>
+<body class="mo_page">
+	<div class="mo_vh_container">
+		<div class="mo_checkout">
+			<div class="mo_checkout_title">
+				<h1>
+					사용할 구성원 <br>
+					인원수를 <br>
+					설정해 주세요.
+				</h1>
+			</div>
+			
+
+			<div class="field_row">
+				<div class="field_head">
+					<span class="field_label">희망 구성원 인원수</span>
+				</div>
+				<div class="field_count_ctrl">
+					<button type="button" class="ctrl_button_decrement">
+						<i class="icon icon_black icon_minus_d"></i>
+					</button>
+					<input type="" name="" placeholder="사용할 구성원 자리 수를 숫자로 입력해 주세요." class="ctrl_counter_input">
+					<button type="button" class="ctrl_button_increment">
+						<i class="icon icon_black icon_plus_d"></i>
+					</button>
+				</div>
+			</div>
+			<div class="mo_payment_receipt">
+				<div class="mo_payment_receipt_table">
+					<div class="mo_payment_receipt_th">
+						<p>이용 및 인원</p>
+						<p>인당 월별 요금</p>
+						<p>합계 금액</p>
+					</div>
+					<div class="mo_payment_receipt_td">
+						<div class="mo_payment_receipt_tr">
+							<p class="txt_left">1개월  x - 명</p>
+							<p>34,900원</p>
+							<p>- 원</p>
+						</div>
+						<div class="mo_payment_receipt_tr mo_receipt_discount">
+							</td>
+							<p>- 0원 할인</p></td>
+							<p>- 원</p></td>
+						</div>
+						<div class="mo_payment_receipt_tr mo_receipt_total">
+							<p class="txt_left"><strong>최종 요금</strong></p>
+							<p><span>(VAT 포함)</span> <strong>  - 원</strong></p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="mo_checkout_btn_area">
+			<button type="button" class="btn btn_cancel">
+				<span>취소</span>
+			</button>
+			<button type="button" class="btn btn_primary">
+				<span>다음</span>
+				<i class="icon icon_white icon_arrow_right_sm"></i>
+			</button>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// input counter
+		const NumControls = new NumberCount(function(){});
+		document.addEventListener('DOMContentLoaded', NumControls.ready);
+
+	</script>
+
+	<!-- 모달-->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 거래 담당자 정보 입력 -->
+		<div class="modal-content modal-content-sub" id="planAccountModal">
+			<form class="plan_account_modal" id="planAccountForm">
+				<div class="modal-header">
+					<h1>거래 담당자 정보 입력</h1>
+					<button type="button" class="modal-button-cancel">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<ul class="modal-customer">
+						<li>
+							<span>입금 금액 :</span>
+							<p>1,616,760원</p>
+						</li>
+						<li>
+							<span>입금 계좌 :</span>
+							<p>
+								국민은행 <span id="copyText">279601-04-204766</span><br>네플라
+								<button type="button" class="link_btn" onclick="copyClopBoard('copyText')">
+									<span clas="primary">계좌번호 복사</span>
+								</button>
+							</p>
+						</li>
+						<li><span>입금이 확인되면 담당자님 연락처로 구독 안내를 드리겠습니다.</span></li>
+					</ul>
+
+					<div class="field_row">
+						<div class="field_label">
+							<span class="field_label_text">담당자명</span>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="담당자 이름을 입력해 주세요.">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_label">
+							<span class="field_label_text">담당자 이메일</span>
+						</div>
+						<div class="field_input_lg">
+							<input type="password" name="" placeholder="이메일을 입력해 주세요.">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_label">
+							<span class="field_label_text">휴대전화번호</span>
+						</div>
+						<div class="field_input_lg">
+							<input type="password" name="" placeholder="01012345678">
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>이전</span>
+					</button>
+					<button type="button" class="btn_mix btn_blue2 modal-button-submit" disabled>
+						<span>다음</span>
+					</button>
+				</div>
+			</form>
+		</div>
+		<!-- 거래 담당자 정보 입력 // -->
+	</div>
+
+	<script type="text/javascript">
+		// 거래 담당자 팝업
+		const planAccountModal = () => {
+			modal.confirm('#planAccountModal', function(result) {
+			    if (result) {
+
+			    }
+			});
+		}
+		
+		// 복사
+		const copyClopBoard = (id) => {
+		    const text = document.getElementById(id).textContent;
+		    navigator.clipboard.writeText(text).then(() => {
+		        toastMessage.toastAdd('복사되었습니다.', 'success');
+		    }).catch(err => {
+		        toastMessage.toastAdd('실패', 'fail');
+		    });
+		}
+
+
+		const form = document.querySelector('#planAccountForm');
+		const submitBtn = document.querySelector('#planAccountForm .modal-button-submit');
+		const requiredInputs = form.querySelectorAll("input");
+
+		const checkInputs = () => {
+			const allFilled = [...requiredInputs].every(input => input.value.trim() !== "");
+			submitBtn.disabled = !allFilled;
+		}
+
+		// input check
+		requiredInputs.forEach(input => {
+			input.addEventListener("input", checkInputs);
+		});
+
+		planAccountModal();
+	</script>
+</body>
+</html>

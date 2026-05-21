@@ -1,0 +1,68 @@
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Thin.ttf')format('truetype');
+	font-weight: 100;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Light.ttf')format('truetype');
+	font-weight: 300;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Regular.ttf')format('truetype');
+	font-weight: 400;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Medium.ttf')format('truetype');
+	font-weight: 500;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Bold.ttf')format('truetype');
+	font-weight: 700;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Black.ttf')format('truetype');
+	font-weight: 900;
+}
+
+
+/*@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Thin.otf')format('opentype'),
+		 url('NotoSansKR-Thin.ttf')format('turetype');
+	font-weight: 100;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Light.otf')format('opentype'),
+		 url('NotoSansKR-Light.ttf')format('turetype');
+	font-weight: 300;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Regular.otf')format('opentype'),
+		 url('NotoSansKR-Regular.ttf')format('turetype');
+	font-weight: 400;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Medium.otf')format('opentype'),
+		 url('NotoSansKR-Medium.ttf')format('turetype');
+	font-weight: 500;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Bold.otf')format('opentype'),
+		 url('NotoSansKR-Bold.ttf')format('turetype');
+	font-weight: 700;
+}
+@font-face {
+	font-family: 'NotoSansKR';
+	src: url('NotoSansKR-Black.otf')format('opentype'),
+		 url('NotoSansKR-Black.ttf')format('turetype');
+	font-weight: 900;
+}*/

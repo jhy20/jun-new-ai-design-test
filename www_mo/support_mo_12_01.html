@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<button type="button" title="메뉴" class="header-button" id="headerGnbBtn">
+						<i class="icon icon_bugger"></i>
+					</button>
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_large.svg" alt="로고">
+					</a>
+					<div class="hd-right">
+						<!-- <a href="" class="btn btn_primary">로그인</a> -->
+						<button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="inquiry_container">
+				<div class="inquiry_content">
+					<div class="inquiry_header">
+						<h1 class="inquiry_header_title">
+							법률과 기술의 정점,<br>
+							전문 상담을 시작하세요.
+						</h1>
+						<div class="inquiry_header_alert">
+							네플라의 전문가 그룹이 귀하의 비즈니스를<br>
+							위한 최적의 솔루션을 제안해 드립니다.
+						</div>
+					</div>
+					<form class="" novalidate onsubmit="return validCheck(this)" id="form">
+						<div class="form_fields">
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">실명</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="name" placeholder="홍길동">
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">소속</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="lawfirm" placeholder="○○ 법무법인">
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">휴대전화번호</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="phone" placeholder="01012345678">
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">이메일 주소</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="phone" placeholder="예. adcde@nepla.ai">
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">직책 및 직함</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="phone" placeholder="예. 파트너 변호사 / 법무팀장 등">
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">미팅 희망 날짜</span>
+									<span class="field_label_text gray"> (최대 3순위까지 선택 가능)</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="datetime" placeholder="1순위 YYYY-MM-DD 오전 00:00">
+								</div>
+								<div class="field_input">
+									<input type="" name="datetime" placeholder="2순위 YYYY-MM-DD 오전 00:00">
+								</div>
+								<div class="field_input">
+									<input type="" name="datetime" placeholder="3순위 YYYY-MM-DD 오전 00:00">
+								</div>
+								<div class="invalid_feedback"></div>
+							</div>
+						</div>
+						<div class="btn_area">
+							<button class="btn btn_primary" type="submit" disabled id="submitBtn">
+								<span>상담 신청하기</span> 
+								<i class="icon icon-14 icon_arrow_right_w"></i>
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="datetime_widget">
+		<div style="background-color: #fff; padding: 50px; margin: auto;"></div>
+	</div>
+
+	<script>
+		const datetimeWidget = document.querySelector('.datetime_widget');
+		const datePicker = document.querySelectorAll('input[name="datetime"]');
+		datePicker.forEach( function(el){
+			el.addEventListener('click', () => {
+				datetimeWidget.classList.toggle('open');
+			});
+		});
+		// dim close
+		datetimeWidget.addEventListener('click', (event) => {
+			if (event.target === datetimeWidget) {
+				datetimeWidget.classList.remove('open');
+			}
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>구독정보[전문가]</title>
+</head>
+<body class="sub_page">
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+
+					<ul class="header_gnb">
+						<li><a href="">사건목록</a></li>
+						<li class="active"><a href="">내 구독 관리</a></li>
+					</ul>
+
+					<div class="header_right">
+						<button class="icon_btn">
+							<i class="icon icon_user_guide"></i>
+						</button>
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<p class="profile_name" data-tooltip-content="법률법인네플라">법률법인네플라</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<div class="sub_content_wrap">
+				<div class="sub_content_inner vw_inner">
+					<aside class="sub_aside">
+						<div class="sub_aside_menu">
+							<h1 class="sub_aside_title">내 구독 관리</h1>
+							<ul class="sub_side_ul">
+								<li class="active">구독정보</li>
+								<li>스토리지 사용량</li>
+								<li>결제하기</li>
+								<li>결제내역</li>
+							</ul>
+						</div>
+					</aside>
+					<div class="sub_content">
+						<div class="sub_content_title">
+							<h1>구독정보</h1>
+						</div>
+						<div class="subscribe_history">
+							<div class="subscribe_history_row">
+								<div class="subscribe_history_header">
+									<div class="subscribe_history_title">
+										<div class="logo"><img src="STATIC/img/logo/logo_en.svg"></div>
+									</div>
+									<div class="subscribe_history_info">
+										<p>기관회원 월 구독(출시 기념 할인)</p>
+										<span class="subscribe_label">32일 남음</span>
+									</div>
+									<div class="subscribe_history_plan">
+										<ul class="li_style_disc">
+											<li><p>1개월 결제시 다음 1개월 무료, 이후 26년 12월까지 1인당 34,900원/월, 이후 1인당 49,900원/월</p></li>
+											<li><p>이용 기간: 2026. 2. 1. ~ 2026. 3. 31.</p></li>
+											<li><p>이용 구성원 수: 10명</p></li>
+										</ul>
+									</div>
+								</div>
+								<div class="subscribe_history_body">
+									<ul class="subscribe_history_detail">
+										<li>
+											<p>결제 예정일: 2026년 3월 31일</p>
+											<span class="link_btn" onclick="cancelSubscriptModal()">구독해지</span>
+										</li>
+										<li><p>결제 예정 금액: 349,000원</p></li>
+										<li>
+											<p>결제 카드: KB ···· 7023</p>
+											<div class="btn_area">
+												<span class="link_btn">변경</span>|
+												<span class="link_btn">삭제</span>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="subscribe_guide">
+							<ul class="li_style_disc">
+								<li><p>구독해지가 예정된 상태에서는 다음 정기 결제가 진행되지 않습니다. </p></li>
+								<li><p>이용 종료일까지는 그대로 서비스 이용이 가능합니다.</p></li>
+								<li><p>이용 종료일 이후에는 <span class="red">데이터가 영구 삭제</span>되므로, 필요시 <span class="primary underline">백업</span>하시기 바랍니다.</p></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer_inner vw_inner">
+					<ul class="ft-social-list">
+						<li><a href="" title="카카오톡"><i class="icon icon_28 icon_social_kakaotalk"></i></a></li>
+						<li><a href="" title="트위터X"><i class="icon icon_social_linkdein"></i></a></li>
+					</ul>
+					<div class="ft-top-area">
+						<div class="ft-top-menu">
+							<p>뉴스레터 & 이벤트 정보 구독</p>
+							<a href="">구독신청</a>
+						</div>
+						<div class="ft-top-menu">
+							<p>AD 문의</p>
+							<a href="">광고문의</a>
+						</div>
+					</div>
+				</div>
+				<div class="footer_inner vw_inner">
+					<div class="ft-bbs">
+						<div class="ft-bbs-head"><span>공지사항</span></div>
+						<ul class="ft-bbs-list">
+							<li>
+								<p>공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-bbs">
+						<div class="ft-bbs-head"><span>뉴스레터</span></div>
+						<ul class="ft-bbs-list">
+							<li>
+								<p>공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-bbs">
+						<div class="ft-bbs-head"><span>고객센터</span></div>
+						<ul class="ft-bbs-list">
+							<li>
+								<p>네플라 이용가이드</p>
+							</li>
+							<li>
+								<p>자주 묻는 질문</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer_inner vw_inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_nepla.svg">
+							</div>
+							<ul class="ft-company-gnb">
+								<li><a href="">서비스 이용약관</a></li>
+								<li><a href="">개인정보 처리방침</a></li>
+							</ul>
+						</div>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선(겸직허가 완료) | 사업자등록번호 : 317-86-01949 |<br>
+							문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a> | 주소 : 서울특별시 강남구 테헤란로134 11층 | 대표전화 : 02-555-3282 | <br>통신판매업신고번호 : 2019 - 서울영등포 - 0298호  
+						</div>
+						<div class="ft-copyright">
+							COPYRIGHT© NEPLA Co., Ltd.ALL RIGHTS RESERVED.
+						</div>
+					</div>
+					<div class="ft-doc">
+						<p>
+							네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다.  회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+						</p>
+						<p>
+							네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 
+							회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- 모달-->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+
+		<!-- 구독 취소 완료 -->
+		<div class="modal-content" id="cancelResultModal">
+			<div class="modal-header">
+				<h1>처리되었습니다.</h1>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 구독 취소 완료 // -->
+
+	
+		<!-- 구독해지 -->
+		<div class="modal-content" id="cancelSubscriptModal">
+			<form class="subscript_modal">
+				<div class="modal-header">
+					<h1>구독해지 요청</h1>
+					<button type="button" class="icon_btn modal-button-cancel">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<ul class="modal-customer">
+						<li><p>기관회원 월 구독(출시 기념 할인)</p></li>
+						<li>
+							<p>이용 기간: 2026. 1. 6. ~ 2026. 2. 4.</p>
+							<span class="red">ⓘ즉시 이용 종료</span>
+						</li>
+						<li><p>이용 종료일: 2026년 1월 13일</p></li>
+					</ul>
+					<ul class="subscript_trems">
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="">
+								<div class="checkbox_label">
+									<p>구독해지를 요청하면 다음 정기 결제가 진행되지 않습니다.</p>
+								</div>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="">
+								<div class="checkbox_label">
+									<p>구독 이용 시작일로부터 7일 이내에 해당되어, <span class="red">즉시 이용 종료</span> 됩니다.</p>
+								</div>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="">
+								<div class="checkbox_label">
+									<p>
+										위 이용 기간 결제금액은 전액 환불되며 (biz@nepla.ai 메일로 환불 요청) 
+										결제내역이 없는 무료 체험 기간 중에는 환불 금액이 발생하지 않습니다.
+									</p>
+								</div>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="">
+								<div class="checkbox_label">
+									<p>
+										이 경우 <span class="red">즉시 데이터가 영구 삭제</span>되므로, 필요시 ‘내 구독 관리 > 스토리지 
+										사용량 > 전체 자료 다운로드’ 기능을 통해 <span class="primary underline">백업</span>하시기 바랍니다.
+									</p>
+								</div>
+							</label>
+						</li>
+					</ul>
+					<div class="subscript_cpation">
+						<p>주의: 구독해지 후 다시 구독할 경우에는 무료체험 및 할인 혜택이 적용되지 않습니다.</p>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_primary modal-button-cancel">
+						<span>취소</span>
+					</button>
+					<button type="button" class="btn btn_cancel modal-button-submit" disabled>
+						<span>구독해지 요청</span>
+					</button>
+				</div>
+			</form>
+		</div>
+
+	</div>
+	<script type="text/javascript">
+
+		// 구독 취소 완료
+		const cancelResultModal = () => {
+			modal.confirm('#cancelResultModal', function(result) { // confirm callback 
+	            if (result) {
+
+	            }
+		    });
+		}
+
+		// 구독 취소
+		const cancelSubscriptModal = () => {
+			modal.confirm('#cancelSubscriptModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                cancelResultModal(); 
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                
+		            }
+		        }
+		    );
+		}
+		// cancelSubscriptModal();
+
+		const checkboxes = document.querySelectorAll('.subscript_modal input[type="checkbox"]');
+		const submitBtn = document.querySelector('.subscript_modal .modal-button-submit');
+		function checkAllChecked() {
+			const allChecked = [...checkboxes].every(checkbox => checkbox.checked);
+			console.log(allChecked);  // true / false
+
+			if (allChecked) {
+				submitBtn.disabled = false;
+			} else {
+				submitBtn.disabled = true;
+			}
+		}
+
+		checkboxes.forEach(chk => {
+			chk.addEventListener('change', checkAllChecked);
+		});
+	</script>
+</body>
+</html>

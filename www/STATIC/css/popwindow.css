@@ -1,0 +1,14 @@
+body { min-width: 100%; }
+.pop-container { padding: 47px 20px; max-width: 618px; min-width: 618px; margin: 0 auto; }
+
+/* singin */
+.sign-header { height: 70px; }
+.login_form_wrap,
+.form_fields,
+.account_links { width: 100%; }
+
+/* advertis */
+.pop-adv-wrap { display: flex; justify-content: center; align-items: center; padding: 15px 28px; gap: 30px; }
+.pop-adv-text { font-size: 20px; font-weight: 700; color: #fff; }
+.pop-adv-img { flex-shrink: 0; width: 160px; }
+.pop-adv-img img { width: 100%; }

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<button type="button" class="icon_btn"><i class="icon icon_search"></i></button>
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="메뉴" id="pageMenu">
+							<img src="STATIC/img/icon/common/icon-bugger.svg" alt="메뉴">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 :<a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 21층</span>
+							</div>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+
+		let tooltip = document.querySelectorAll('[data-tooltip-content]');
+		for(target of tooltip){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "custom",
+				placement: 'bottom-start',
+		        followCursor: true,
+		        arrow: false,
+		        content: content,
+		    });
+		}
+
+
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+
+		const searchResult = (e) => {
+			let keyword = e.target.value;
+			let parent = e.target.closest('.search-field');
+			if(keyword.length > 0){
+				parent.classList.add('show');
+			} else {
+				parent.classList.remove('show');
+			}
+		}
+		const searchFocusOut = (e) => {
+			let parent = e.target.closest('.search-field');
+			parent.classList.remove('show');
+		}
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+			searchResult(e);
+        });
+        // focus out 
+        searchField.addEventListener('focusout',searchFocusOut);
+        // focus
+        searchField.addEventListener('focus',searchResult);
+        searchClearBtn.addEventListener('click', searchClear);
+			
+
+		function Rolling(){
+		    let rolling_text = document.querySelectorAll('.project_name span');
+		    for(const target of rolling_text){
+				let parent = target.parentElement;
+				if(parent.offsetWidth < target.offsetWidth){
+					let duration = (target.offsetWidth*2)/70;
+
+					parent.classList.add('rolling');
+					target.style.cssText = `-webkit-animation-duration: ${duration}s; animation-duration: ${duration}s;`;
+					target.after(target.cloneNode(true));
+					target.animate({duration: duration*10000});
+				}
+			}
+		}
+		window.addEventListener('DOMContentLoaded', (event) => {
+		    Rolling();
+		});
+	</script>
+</body>
+</html>

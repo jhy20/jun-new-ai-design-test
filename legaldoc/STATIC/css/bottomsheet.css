@@ -1,0 +1,28 @@
+/* bottom sheet */
+  .bottomSheet-container { position: fixed; inset: 0; display: flex; justify-content: flex-end; align-items: stretch; flex-direction: column; z-index: 1000; }
+  .bottomSheet-container .overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.5); z-index: 1; }
+  .bottomSheet { position: absolute; left: 0; bottom: 0; right: 0; display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; z-index: 10;  }
+  .bottomSheet { background: #fff; border-radius: 20px 20px 0 0; box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.11); transform: translate3d(0, 100%, 0); }
+  .bs_head {  }
+  .bs_dragable { display: flex; justify-content: center; align-items: center; padding: 14px 0; }
+  .bs_dragable:before { content: ""; width: 54px; height: 4px; border-radius: 4px;  background: #F0F0F0; }
+  .bs_header { flex-shrink: 0; display: flex; justify-content: center; align-items: center; padding: 20px 16px 0; font-size: 16px; font-weight: 700; line-height: 1.3; }
+  .bs_content { padding: 18px 16px; flex-grow: 1; }
+  .bs_content .tit { display: flex; justify-content: flex-start; align-items: center; }
+  .bs_content .tit h1 { font-size: 14px; font-weight: 300; color: #404040; }
+  .bs_btn_area { flex-shrink: 0; display: flex; justify-content: center; align-items: stretch; gap: 10px; padding: 0 16px 20px; }
+  .bs_btn { display: flex; justify-content: center; align-items: center; padding: 11px 7px; background: transparent; border: 0; font-size: 14px; font-weight: 500; gap: 0; color: var(--black); opacity: 0.5; }
+  .bs_btn .icon { font-size: 24px; }
+
+  .bottomSheet-container,
+  .bottomSheet:not(.not-selectable) { -webkit-transition: all 0.3s; }
+  .bottomSheet-container[aria-hidden="true"] { display: block !important; visibility: hidden; pointer-events: none; opacity: 0; }
+  .bottomSheet-container[aria-hidden="false"] .bottomSheet { transform: translate3d(0,0,0); }
+  .bottomSheet-container.maximize .bottomSheet { border-radius: 0; }
+
+
+  /* login menu */
+  .login_menu {  }
+  .login_menu li { border-bottom: var(--border-solid); }
+  .login_menu a { display: flex; justify-content: flex-start; align-items: center; line-height: 1.7; letter-spacing: -0.02em; padding: 10px 0; }
+  .login_menu .icon { margin-left: auto; flex-shrink: 0; font-size: 24px; }

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_beta.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-head">
+			<div class="vw-inner">
+				<div class="content_writer">
+					<div class="content_writer_profile">
+						<div class="profile_thumb">
+							<img src="STATIC/img/profile/profile_thumbnail.png">
+						</div>
+						<div class="profile_meta">
+							<div class="profile_name">양진영 변호사</div>
+							<div class="profile_title">
+								<p class="placeholder">타이틀을 적어주세요.</p>
+							</div>
+						</div>
+					</div>
+					<div class="btn_area">
+						<div role="button" class="wiki_copy_btn">
+							<span>링크복사</span>
+							<i class="icon icon_copy_b"></i>
+						</div>
+						<a href="" class="btn btn_bd btn_primary">
+							<span class="medium">내 정보 관리</span>
+							<i class="icon icon_gear_p"></i>
+						</a>
+					</div>
+				</div>
+
+				<ul class="tab_navigation">
+					<li class="active">
+						<a href="">작성한 위키글</a>
+					</li>
+					<li>
+						<a href="">네스트 자유글</span></a>
+					</li>
+					<li>
+						<a href="">오늘의 기록</a>
+					</li>
+					<li>
+						<a href="">좋아하는 글</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				
+				<div class="nest_container g_12">
+
+					<!-- // aside -->
+					<aside class="nest_aside_wrap">
+						<div class="nest_aside_content">
+							<div class="aside_head">
+								<h4 class="title_medium">소개</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body aside_scroller">
+								<div class="aside_comment">
+									<pre class="text_small gray5">
+										소개글을 자유롭게 작성해보세요.
+										예시)
+										회사법 분야에서 5년 경력을 쌓아온 홍길동입니다. 
+										<학력>
+										OO대학교 법학과
+										OO대학교 법학대학원 지식재산전공과정
+										<경력>
+										변호사시험 제OO회 합격
+									</pre>
+								</div>
+							</div>
+						</div>
+						<div class="nest_aside_content aside_minimum">
+							<div class="aside_head">
+								<h4 class="title_medium">저와 만날 수 있는 곳</h4>
+								<div role="button">
+									<i class="icon icon_edit_g"></i>
+								</div>
+							</div>
+							<div class="aside_body">
+								<pre class="text_small gray5">
+									연락처를 자유롭게 추가해보세요.
+									예시) 웹사이트, 전화번호, 이메일, SNS 등
+								</pre>
+							</div>
+						</div>
+					</aside>
+					<!-- aside //-->
+
+					<div class="nest_content">
+						<div class="nest_content_head">
+							<div class="title_medium">작성한 위키글</div>
+							<div class="title_small primary">총 0개</div>
+
+							<ul class="tab_sort">
+								<li tabindex="1" class="active">최신순</li>
+								<li tabindex="1">위키넘버순</li>
+							</ul>
+						</div>
+						<div class="nest_detail_content">
+							<div class="histoy_empty">
+								<h3 class="empty_title">아직 작성한 위키글이 없습니다.</h3>
+								<div class="empty_message">위키글을 작성하여 다양한 사람들과 지식을 공유해보세요.</div>
+								<a href="" class="empty_direction">위키글 작성하는법 알아보기</a>
+							</div>
+						</div>
+						<div class="wiki_footer">
+							<footer id="footer">
+								<div class="footer-inner vw-inner">
+									<ul class="ft-social-list">
+										<li><a href="" alt="카카오톡"><i class="icon icon-social-04"></i></a></li>
+										<li><a href="" alt="트위터X"><i class="icon icon-social-02"></i></a></li>
+									</ul>
+
+									<ul class="wiki_footer_menu">
+										<li>
+											<a href="">뉴스레터 구독 신청</a>
+										</li>
+										<li>
+											<a href="">네플라 이용가이드</a>
+										</li>
+										<li>
+											<a href="">광고 문의</a>
+										</li>
+									</ul>
+								</div>
+								<div class="footer-inner vw-inner">
+									<div class="ft-company">
+										<div class="ft-company-tit">
+											<div class="ft-logo">
+												<img src="STATIC/img/logo/logo_gray.png">
+											</div>
+										</div>
+										<ul class="ft-company-gnb">
+											<li><a href="">서비스 이용약관</a></li>
+											<li><a href="">개인정보 처리방침</a></li>
+										</ul>
+										<div class="ft-company-info">
+											<p>
+												네플라 주식회사 대표 : 최주선(겸직허가 완료)<br>
+												사업자등록번호 : 317-86-01949<br>
+												문의 : info@nepla.ai | 주소 : 서울특별시 강남구 테헤란로134 11층
+											</p>
+										</div>
+										<div class="ft-copyright">
+											COPYRIGHT© NEPLA Co., Ltd.ALL RIGHTS RESERVED.
+										</div>
+									</div>
+									<div class="ft-doc">
+										<p>
+											네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 
+											회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+										</p>
+										<p>
+											네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 
+											회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+										</p>
+									</div>
+								</div>
+							</footer>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="floating_wrap">
+			<div class="vw-inner">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="맨위로" id="pageTop">
+							<img src="STATIC/img/icon/common/icon-page-top.svg" alt="맨위로">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn btn_primary" title="자유글 작성">
+							<img src="STATIC/img/icon/common/icon-floating-04.svg" alt="자유글 작성">
+							<div class="hover_text"><span>자유글<br>작성</span></div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		// floating
+		function scrollAni(offset) {
+			window.scrollTo({
+				top: offset,
+				left: 0,
+				behavior: 'smooth',
+			});
+		}
+		let pageTop = document.querySelector('#pageTop'); // 맨위
+		pageTop.addEventListener('click', function(e) {
+			pageIndex = 0;
+            scrollAni(0);              
+        });
+
+	</script>
+
+	<!-- toast -->
+	<div class="taost-container">
+		<div class="taost-content">
+		</div>
+	</div>
+	<!-- toast // -->
+
+	<!-- 링크복사 -->
+	<script type="text/javascript">
+		let toastMessage = new ToastMessage('.taost-content', 2500); // 2.5sec
+
+		let copyBtn = document.querySelector(".wiki_copy_btn");
+		copyBtn.addEventListener('click', async (e) => {
+			try {
+				await navigator.clipboard.writeText(location.href);
+				toastMessage.toastAdd('링크가 복사되었습니다..', 'success');
+			} catch (e) {
+				toastMessage.toastAdd('실패', 'fail');
+			}
+		});
+	</script>
+</body>
+</html>

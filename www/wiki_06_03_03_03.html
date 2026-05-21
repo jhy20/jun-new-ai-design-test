@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				<div class="wiki_container g_12">
+					<aside class="wiki_aside_wrap">
+						<div class="wiki_aside aisde_scrollable">
+							<div class="wiki_adie_content">
+								<div class="edit_aside_head">
+									<div class="hisback">
+										<i class="icon icon_anchor_left_g"></i>
+									</div>
+									<p>작성하기</p>
+								</div>
+								<div class="edit_aside_tool">
+									<ul class="con_tag_list">
+										<li class="active">작성 가이드</li>
+									</ul>
+								</div>
+								<ul class="edit_aside_guide">
+									<li>
+										내가 작성하는 동안 <span class="red">다른 회원의 작성이 제한</span>됩니다. 아무 동작 없이 <span class="red">30분이 경과하면 작성은 자동 취소</span>됩니다.
+									</li>
+									<li>
+										<span class="red">작성 취소</span> 버튼을 누르거나, <span class="red">자동 취소</span>되거나, <span class="red">예상치 못한 오류</span>가 발생하면 <span class="red">데이터가 보호되지 않습니다.</span> 한글, 워드, 메모장 등에 위키 내용 먼저 작성한 후 옮기는 방식을 추천 드립니다.
+									</li>
+								</ul>
+							</div>
+						</div>
+					</aside>
+					<div class="wiki_content">
+						<div class="wiki_edit_container">
+							<div class="wiki_edit_head">
+								<div class="wiki_edit_subject">
+									<a href="" class="thema_1c">1.</a>
+									<div class="edit_subject_field">
+										<div class="field_area field_count">
+											<div class="field_input">
+												<textarea placeholder="제목" id="subject" name="subject1" data-maxlength="150" rows="1">주식회사의 설립주식회사의</textarea>
+											</div>
+											<div class="field_row">
+												<div class="invalid_feedback"><!-- * 이미 사용 중인 이름입니다. --></div>
+												<div class="field_bit">(<span class="current">0</span>/150)</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="wiki_edit_writer">
+								<div class="wiki_part">
+									<div class="wiki_part_tit">생성자</div>
+									<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+								</div>
+								<div class="wiki_part project_member">
+									<div class="wiki_part_tit">기여자</div>
+									<ul class="profile_group">
+										<li>
+											<div class="profile_thumb">
+												<img src="STATIC/img/profile/dump.png">
+											</div>
+										</li>
+									</ul>
+								</div>
+								<div class="wiki_writ_meta">
+									<span>총 글자수</span>
+									<span>0</span>
+								</div>
+								<div class="wiki_writ_meta">
+									<span>새로 기여한 글자수</span>
+									<span class="blue">+10</span>
+								</div>
+
+								<div class="wiki_write_right">
+									<button type="button" class="text_btn">
+										<span class="primary">작성자 변경</span>
+									</button>
+								</div>
+							</div>
+							<div class="wiki_edit_content">
+								에디터 영역
+							</div>
+							<div class="wiki_edit_comment field_count">
+								<div class="field_input">
+									<textarea rows="1" placeholder="작성한 내용에 대해 간단히 요약해주세요. 전문성 홍보에 도움이 됩니다." id="comment" data-maxlength="150"></textarea>
+								</div>
+								<div class="field_bit">(<span class="current">0</span>/150)</div>							
+							</div>
+							<div class="wiki_edit_control">
+								<div class="btn_area">
+									<a href="" class="btn btn_bd">작성 취소</a>
+									<button class="btn btn_primary" type="submit" id="submit">작성 완료</button>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_footer">
+							<footer id="footer">
+								<div class="footer-inner vw-inner">
+									<ul class="ft-social-list">
+										<li><a href="" alt="카카오톡"><i class="icon icon-social-04"></i></a></li>
+										<li><a href="" alt="트위터X"><i class="icon icon-social-03"></i></a></li>
+									</ul>
+
+									<ul class="wiki_footer_menu">
+										<li>
+											<a href="">뉴스레터 구독 신청</a>
+										</li>
+										<li>
+											<a href="">네플라 이용가이드</a>
+										</li>
+										<li>
+											<a href="">광고 문의</a>
+										</li>
+									</ul>
+								</div>
+								<div class="footer-inner vw-inner">
+									<div class="ft-company">
+										<div class="ft-company-tit">
+											<div class="ft-logo">
+												<img src="STATIC/img/logo/logo_gray.png">
+											</div>
+										</div>
+										<ul class="ft-company-gnb">
+											<li><a href="">서비스 이용약관</a></li>
+											<li><a href="">개인정보 처리방침</a></li>
+										</ul>
+										<div class="ft-company-info">
+											<p>
+												네플라 주식회사 대표 : 최주선(겸직허가 완료) | 사업자등록번호 : <br>317-86-01949 문의 : info@nepla.ai | 주소 : 서울특별시 강남구 테헤란로134 11층 | 통신판매업신고번호 : 2019 - 서울영등포 - 0298호  
+											</p>
+										</div>
+										<div class="ft-copyright">
+											COPYRIGHT© NEPLA Co., Ltd.ALL RIGHTS RESERVED.
+										</div>
+									</div>
+									<div class="ft-doc">
+										<p>
+											네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 
+											회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+										</p>
+										<p>
+											네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 
+											회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+										</p>
+									</div>
+								</div>
+							</footer>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- 법조문 추가 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal01">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_edit_raw">
+						<h3 class="modal_title text_center">법조문 추가</h3>
+						<div class="search_field_sm">
+							<input type="search" name="" placeholder="위키를 검색해보세요">
+						</div>
+						<div class="category-tab-container" id="tab01">
+							<ul>
+								<li class="category-tab active">현행법령</li>
+								<li class="category-tab">연혁 법령</li>
+							</ul>
+						</div>
+						<div class="modal_search_wrap">
+							<div class="modal_search_total">총 <span class="red">30</span>건</div>
+							<ul class="modla_search_list">
+								<li>
+									<span class="index">1.</span>
+									<p class="subject">국회사무처법 [시행 2020. 5. 29.] [법률 제17337호, 2020. 5. 30., 일부개정]</p>
+									<div class="etc">
+										<span>내용 확인하기</span>
+										<i class="icon icon-arrow-right-g"></i>
+									</div>
+								</li>
+								<li>
+									<span class="index">2.</span>
+									<p class="subject">국회사무처법 [시행 2020. 5. 29.] [법률 제17337호, 2020. 5. 30., 일부개정]</p>
+									<div class="etc">
+										<span>내용 확인하기</span>
+										<i class="icon icon-arrow-right-g"></i>
+									</div>
+								</li>
+								<li>
+									<span class="index">3.</span>
+									<p class="subject">국회사무처법 [시행 2020. 5. 29.] [법률 제17337호, 2020. 5. 30., 일부개정]</p>
+									<div class="etc">
+										<span>내용 확인하기</span>
+										<i class="icon icon-arrow-right-g"></i>
+									</div>
+								</li>
+								<li>
+									<span class="index">4.</span>
+									<p class="subject">국회사무처법 [시행 2020. 5. 29.] [법률 제17337호, 2020. 5. 30., 일부개정]</p>
+									<div class="etc">
+										<span>내용 확인하기</span>
+										<i class="icon icon-arrow-right-g"></i>
+									</div>
+								</li>
+								<li>
+									<span class="index">10.</span>
+									<p class="subject">국회사무처법 [시행 2020. 5. 29.] [법률 제17337호, 2020. 5. 30., 일부개정]</p>
+									<div class="etc">
+										<span>내용 확인하기</span>
+										<i class="icon icon-arrow-right-g"></i>
+									</div>
+								</li>
+							</ul>
+							<div class="pagination">
+								<div class="pagination_button">
+									<i class="icon page_prev"></i>
+								</div>
+								<ul class="pagination_ul">
+									<li class="active"><span>1</span></li>
+									<li><span>2</span></li>
+									<li><span>3</span></li>
+									<li><span>4</span></li>
+									<li><span>5</span></li>
+								</ul>
+								<div class="pagination_button">
+									<i class="icon page_next"></i>
+								</div>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn btn_bd cancel">이전</div>
+							<button class="btn btn_primary submit" disabled id="nextBtn">다음</button>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+
+	<!-- 쟁점 추가 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal02">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_document_wrap">
+						<h3 class="modal_title text_center">법조문 추가</h3>
+						<div class="document_wrap">
+							<div class="document_head">
+								<p>금융지주회사법 [시행 2023. 9. 14.] [법률 제19700호, 2023. 9. 14., 타법개정]</p>
+								<p>제2조 정의</p>
+							</div>
+							<div class="document_body">
+								<div class="modal-scroll-container">
+									<div class="modal-scrollable">
+										<pre>
+											제2조(정의) ①이 법에서 사용하는 용어의 정의는 다음과 같다. <개정 2002. 4. 27., 2007. 8. 3., 2009. 7. 31., 2010. 5. 17., 2013. 8. 13., 2015. 7. 24., 2015. 7. 31., 2020. 12. 8., 2021. 4. 20.>
+											1. “금융지주회사”라 함은 주식(지분을 포함한다. 이하 같다)의 소유를 통하여 금융업을 영위하는 회사(이하 “금융기관”이라 한다) 또는 금융업의 영위와 밀접한 관련이 있는 회사를 대통령령이 정하는 기준에 의하여 지배(이하 “지배”라 한다)하는 것을 주된 사업으로 하는 회사로서 다음 각 목에 모두 해당하는 것을 말한다.
+											가. 1 이상의 금융기관을 지배할 것
+											나. 자산총액이 대통령령으로 정하는 기준 이상일 것
+											다. 제3조에 따라 금융위원회의 인가를 받을 것
+											2. “자회사”라 함은 금융지주회사에 의하여 지배받는 회사(외국 법인을 포함한다)를 말한다.
+											3. “손자회사”라 함은 자회사에 의하여 지배받는 회사(외국 법인을 포함한다)를 말한다.
+											3의2. “증손회사”란 손자회사에 의하여 지배받는 회사(외국 법인을 포함한다)를 말한다.
+											4. “완전지주회사” 및 “완전자회사”라 함은 각각 금융지주회사가 자회사의 발행주식총수를 소유하는 경우의 당해 금융지주회사 및 당해 자회사를 말한다.
+											5. “은행지주회사”라 함은 다음 각 목의 어느 하나에 해당하는 회사를 포함하여 1 이상의 금융기관을 지배하는 금융지주회사를 말한다.
+											가. 「은행법」에 따른 인가를 받아 설립된 은행
+											나. 삭제 <2009. 7. 31.>
+											다. 「은행법」 제2조제1항제1호의 은행업을 영위하는 금융기관으로서 대통령령이 정하는 금융기관
+											라. 가목 및 다목의 금융기관을 지배하는 금융지주회사
+											6. “지방은행지주회사”라 함은 다음 각목의 은행 또는 은행지주회사를 지배하지 아니하는 은행지주회사를 말한다.
+											가. 전국을 영업구역으로 하는 은행
+											나. 가목의 은행을 지배하는 은행지주회사
+											6의2. “비은행지주회사”란 제5호 각 목의 어느 하나에 해당하는 금융기관을 지배하지 아니하는 금융지주회사를 말한다.
+											6의3. “보험지주회사”란 「보험업법」 제2조제6호의 보험회사(이하 “보험회사”라 한다)를 포함하여 1 이상의 금융기관을 지배하는 비은행지주회사를 말한다.
+											6의4. “금융투자지주회사”란 「자본시장과 금융투자업에 관한 법률」 제8조제1항의 금융투자업자(이하 “금융투자업자”라 한다)인 1 이상의 금융기관을 지배하면서 다음 각 목의 어느 하나에 해당하는 금융기관을 지배하지 아니하는 비은행지주회사를 말한다.
+											가. 보험회사
+											나. 「상호저축은행법」 제6조에 따른 인가를 받아 설립된 상호저축은행
+											다. 「자본시장과 금융투자업에 관한 법률」제3조제1항의 투자성이 없는 계약을 체결하면서, 이익을 얻거나 손실을 회피할 목적으로 금전, 그 밖의 재산적 가치가 있는 것을 지급하기로 약정함으로써 불특정다수로부터 자금을 취득하여 그 자금을 운용하는 것을 업으로 하는 자로서 대통령령으로 정하는 금융기관
+											라. 가목부터 다목까지의 금융기관을 지배하는 금융지주회사
+											7. “동일인”이라 함은 본인 및 그와 대통령령이 정하는 특수관계에 있는 자(이하 “특수관계인”이라 한다)를 말한다.
+											8. “비금융주력자”라 함은 다음 각 목의 어느 하나에 해당하는 자를 말한다.
+											가. 동일인중 비금융회사(대통령령이 정하는 금융업이 아닌 업종을 영위하는 회사를 말한다. 이하 같다)인 자의 자본총액(재무상태표상 자산총액에서 부채총액을 차감한 금액을 말한다. 이하 같다)의 합계액이 당해 동일인중 회사인 자의 자본총액의 합계액의 100분의 25 이상인 경우의 당해 동일인
+											나. 동일인중 비금융회사인 자의 자산총액의 합계액이 2조원 이상으로서 대통령령이 정하는 금액 이상인 경우의 당해 동일인
+											다. 「자본시장과 금융투자업에 관한 법률」에 따른 투자회사(이하 “투자회사”라 한다)로서 가목 또는 나목의 자가 그 발행주식총수의 100분의 4를 초과하여 주식을 보유(동일인이 자기 또는 타인의 명의로 주식을 소유하거나 계약 등에 의하여 의결권을 가지는 것을 말한다. 이하 같다)하는 경우의 해당 투자회사
+											라. 「자본시장과 금융투자업에 관한 법률」에 따른 기관전용 사모집합투자기구(이하 “기관전용 사모집합투자기구”라 한다)로서 다음 각각의 어느 하나에 해당하는 기관전용 사모집합투자기구
+											(1) 가목부터 다목까지의 어느 하나에 해당하는 자가 기관전용 사모집합투자기구 출자총액의 100분의 10 이상의 지분을 보유하는 유한책임사원인 경우(이 경우 지분을 계산할 때 해당 사원 외의 유한책임사원으로서 해당 사원의 특수관계인인 자의 지분을 포함한다)
+											(2) 가목부터 다목까지의 어느 하나에 해당하는 자가 기관전용 사모집합투자기구의 무한책임사원인 경우. 다만, 가목부터 다목까지의 어느 하나에 해당하지 아니하는 무한책임사원이 다른 기관전용 사모집합투자기구를 통하여 비금융회사의 주식 또는 지분에 투자함으로써 가목부터 다목까지의 어느 하나에 해당하게 된 경우로서 해당 기관전용 사모집합투자기구의 유한책임사원(해당 사원 외의 유한책임사원으로서 해당 사원의 특수관계인인 자를 포함한다)이 그 다른 기관전용 사모집합투자기구에 출자하지 아니한 경우는 제외한다.
+											(3) 다른 상호출자제한기업집단(「독점규제 및 공정거래에 관한 법률」에 따른 상호출자제한기업집단을 말한다)에 속하는 각각의 계열회사(「독점규제 및 공정거래에 관한 법률」에 따른 계열회사를 말한다. 이하 같다)가 취득한 기관전용 사모집합투자기구의 지분의 합이 기관전용 사모집합투자기구 출자총액의 100분의 30 이상인 경우
+											마. 라목에 해당하는 기관전용 사모집합투자기구[「자본시장과 금융투자업에 관한 법률」에 따른 투자목적회사(이하 “투자목적회사”라 한다)의 주식 또는 지분을 취득한 자 중 가목부터 다목까지의 어느 하나에 해당하는 자를 포함한다]가 투자목적회사의 주식 또는 지분의 100분의 4를 초과하여 취득ㆍ보유하거나 임원의 임면 등 주요 경영사항에 대하여 사실상의 영향력을 행사하는 경우의 해당 투자목적회사
+											9. “대주주”란 「금융회사의 지배구조에 관한 법률」 제2조제6호에 따른 주주를 말한다.
+											10. “주요출자자”란 다음 각 목의 어느 하나에 해당하는 자를 말한다.
+											가. 은행지주회사의 주주 1인을 포함한 동일인이 은행지주회사의 의결권 있는 발행주식 총수의 100분의 10(지방은행지주회사의 경우에는 100분의 15)을 초과하여 주식을 보유하는 경우의 해당 주주 1인
+											나. 은행지주회사의 주주 1인을 포함한 동일인이 은행지주회사(지방은행지주회사를 제외한다)의 의결권 있는 발행주식 총수(제8조의2제2항에 따라 의결권을 행사하지 못하는 주식을 제외한다)의 100분의 4를 초과하여 주식을 보유하는 경우로서 해당 동일인이 최대주주이거나 대통령령으로 정하는 바에 따라 임원의 임면 등의 방법으로 해당 은행지주회사 및 그 자회사ㆍ손자회사ㆍ증손회사(제19조의2에 따라 금융지주회사에 편입된 다른 회사를 포함하며, 이하 “은행지주회사등”이라 한다)의 주요 경영사항에 대하여 사실상의 영향력을 행사하고 있는 자인 경우의 해당 주주 1인
+											②제1항제1호의 금융업의 범위, 금융업의 영위와 밀접한 관련이 있는 회사의 범위 및 주된 사업의 기준은 대통령령으로 정한다.
+										</pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn btn_bd modal-prev">이전</div>
+							<button class="btn btn_primary submit">추가하기</button>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+
+	<script type="text/javascript">
+		function modalCallback(){
+			alert('modal callback')
+		}
+
+		function modalCallback2(){
+			alert('추가하기')
+		}
+
+		//<!-- 법조문 목록 -->
+		let list = document.querySelector('.modla_search_list');
+        let listLI = list.querySelectorAll('li');
+        let listEtc = list.querySelectorAll('.etc');
+        let nextBtn = document.querySelector('#nextBtn');
+        listLI.forEach((el, index) => {
+            el.addEventListener('click', function(e) {
+                e.preventDefault();
+                siblingsRemove(e.currentTarget, 'active');
+                e.currentTarget.classList.add('active');
+                nextBtn.disabled = false;
+            });
+        });
+
+        _showModal('.modla_search_list .etc', '#modal02', modalCallback2); // 개인정보 수집·이용 동의
+	</script>
+
+	<script type="text/javascript">
+		modalDialog.confirm('#modal01', modalCallback);
+
+        // 법조문 탭
+        let tab = document.querySelector('#tab01');
+        let tebLI = tab.querySelectorAll('li');
+        function siblingsRemove(t, removeClass) {
+			const children = t.parentElement.children;
+
+			for (let i = 0; i < children.length; i++) {    
+			    children[i].classList.remove(removeClass)
+			}  
+		}
+        tebLI.forEach((el, index) => {
+            el.addEventListener('click', function(e) {
+                e.preventDefault();
+                siblingsRemove(e.currentTarget, 'active');
+                e.currentTarget.classList.add('active');
+            });
+        });
+
+		// resize
+		const fieldResizeHeight = (e) => {
+			e.target.style.height = '1.7em'; //height 초기화
+    		e.target.style.height = e.target.scrollHeight + 'px';
+		}
+	    function inputCount(e){
+	    	let parent, target, length, counter, limit;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+
+			console.log(length == 0);
+			length == 0 ? counter.classList.remove('valid'):counter.classList.add('valid');
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+	    // wiki subject 
+		const subjectField = document.querySelector(`#subject`);
+		subjectField.addEventListener('input', fieldResizeHeight);
+		subjectField.addEventListener("input", inputCount);
+
+		// wiki comment
+		let commentField = document.querySelector("#comment");
+		commentField.addEventListener("input", inputCount);
+
+		// submit alert
+		_showModal('#submit', '#modal01', null); // 개인정보 수집·이용 동의
+	</script>
+
+	<!-- -->
+	<script type="text/javascript">
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+
+
+
+	<!-- 법조문 추가 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal03">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_edit_raw">
+						<h2 class="modal_title text_center">작성자 변경</h2>
+						<div class="search_field_sm">
+							<input type="search" name="" placeholder="전문가회원, 기관회원을 검색하세요 (닉네임 또는 휴대전화번호 뒷자리)">
+						</div>
+						<div class="modal_search_wrap">
+							<!-- 검색 후 노출되는 영역입니다. -->
+							<div class="modal_search_total">총 <span class="red">30</span>건</div>
+							<div class="modal_writer_table">
+								<table>
+									<colgroup>
+										<col width="70px">
+										<col width="auto">
+										<col width="120px">
+										<col width="100px">
+										<col width="100px">
+									</colgroup>
+									<thead>
+										<th>No</th>
+										<th>회원 닉네임</th>
+										<th>휴대전화 뒷자리</th>
+										<th>생성자</th>
+										<th>기여자</th>
+									</thead>
+									<tbody>
+										<tr>
+											<td>1</td>
+											<td>홍길동 변호사</td>
+											<td>8510</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="constructor">
+													<label></label>
+												</div>
+											</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="contributor">
+													<label></label>
+												</div>
+											</td>
+										</tr>
+										<tr>
+											<td>2</td>
+											<td>홍길동 변호사</td>
+											<td>8510</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="constructor">
+													<label></label>
+												</div>
+											</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="contributor">
+													<label></label>
+												</div>
+											</td>
+										</tr>
+										<tr>
+											<td>3</td>
+											<td>홍길동 변호사</td>
+											<td>8510</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="constructor">
+													<label></label>
+												</div>
+											</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="contributor">
+													<label></label>
+												</div>
+											</td>
+										</tr>
+										<tr>
+											<td>4</td>
+											<td>홍길동 변호사</td>
+											<td>8510</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="constructor">
+													<label></label>
+												</div>
+											</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="contributor">
+													<label></label>
+												</div>
+											</td>
+										</tr>
+										<tr>
+											<td>5</td>
+											<td>홍길동 변호사</td>
+											<td>8510</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="constructor">
+													<label></label>
+												</div>
+											</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="contributor">
+													<label></label>
+												</div>
+											</td>
+										</tr>
+										<tr>
+											<td>6</td>
+											<td>홍길동 변호사</td>
+											<td>8510</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="constructor">
+													<label></label>
+												</div>
+											</td>
+											<td>
+												<div class="checkbox check-type-radio">
+													<input type="radio" name="contributor">
+													<label></label>
+												</div>
+											</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+							<div class="pagination">
+								<div class="pagination_button disabled">
+									<i class="icon page_prev"></i>
+								</div>
+								<ul class="pagination_ul">
+									<li class="active"><span>1</span></li>
+									<li><span>2</span></li>
+									<li><span>3</span></li>
+									<li><span>4</span></li>
+									<li><span>5</span></li>
+								</ul>
+								<div class="pagination_button">
+									<i class="icon page_next"></i>
+								</div>
+							</div>
+							<!-- 검색 후 노출되는 영역입니다. // -->
+						</div>
+						<div class="btn_area">
+							<div class="btn btn_min cancel">이전</div>
+							<button class="btn btn_primary submit" disabled id="changeBtn">변경하기</button>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<script type="text/javascript">
+		modalDialog.confirm('#modal03', modalCallback);
+
+		const changeBtn = document.querySelector('#changeBtn');
+
+		console.log()
+		const requiredGroups = ['constructor', 'contributor'];
+
+		function checkRadioStatus() {
+		    const allChecked = requiredGroups.every(function(name) {
+		        return document.querySelector(`input[name="${name}"]:checked`);
+		    });
+
+		    changeBtn.disabled = !allChecked;
+		}
+
+		document.addEventListener('change', function(e) {
+		    if (e.target.type === 'radio') {
+		        checkRadioStatus();
+		    }
+		});
+	</script>
+</body>
+</html>

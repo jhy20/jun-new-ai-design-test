@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/fileReader.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="signin_container">
+				<div class="signin_header">
+					<button type="button" class="icon_btn">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<form class="signin_form_wrap" novalidate onsubmit="return validCheck(this)" id="form">
+					<a class="signin_logo">
+						<img src="STATIC/img/logo/logo_large.svg">
+					</a>
+					<div class="form_fields">
+						<div class="field_area">
+							<div class="field_input">
+								<input type="" name="email" placeholder="아이디(이메일)를 입력해 주세요" required>
+							</div>
+							<div class="invalid_feedback"></div>
+						</div>
+						<div class="field_area">
+							<div class="field_input">
+								<input type="password" name="password" placeholder="비밀번호를 입력해 주세요">
+							</div>
+							<div class="invalid_feedback"></div>
+						</div>
+						<div class="field_area">
+							<div class="checkbox check-type-01 auto-log">
+								<input type="checkbox" name="">
+								<label>아이디 저장</label>
+							</div>
+						</div>
+					</div>
+					<div class="btn_area">
+						<button class="btn btn_primary" type="submit" id="submitBtn">
+							<span>로그인</span> <i class="icon icon-14 icon_arrow_right_w"></i>
+						</button>
+						<a class="btn btn_bd btn_primary" href="">
+							<span>회원가입</span> <i class="icon icon-14 icon_arrow_right_p"></i>
+						</a>
+					</div>
+					<div class="account_links">
+						<div class="account_find">
+							<a href="">아이디 찾기</a>
+							<a href="">비밀번호 찾기</a>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

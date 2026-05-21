@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="sign-container">
+				<div class="sign-header">
+					<a href=""><img src="STATIC/img/logo/logo.png"></a>
+				</div>
+				<div class="sign-content">
+					<form class="sign-form-wrap">
+						<div class="pagination-steps">
+							<span class="primary">2</span>/
+							<span>4</span>
+						</div>
+						<h1 class="text_center">네플라 이용약관에 동의해주세요</h1>
+						<div class="text16 text_center">네플라 이용을 위해 약관 동의가 필요해요.</div>
+						<ul class="sign-terms-wrap">
+							<li>
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="allCheck">
+									<label><p class="bold text16">전체동의</p></label>
+								</div>
+							</li>
+							<li>
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="terms" class="required">
+									<label class="text14"><span class="primary">[필수] </span>만 14세 이상입니다.</label>
+								</div>
+							</li>
+							<li>
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="terms" class="required">
+									<label class="text14"><span class="primary">[필수] </span>이용약관 동의</label>
+								</div>
+								<div class="view-line" id="btn01">
+									<span class="text14">내용 확인하기</span>
+									<i class="icon icon-arrow-right-g"></i>
+								</div>
+							</li>
+							<li>
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="terms" class="required">
+									<label class="text14"><span class="primary">[필수] </span>개인정보 수집·이용 동의</label>
+								</div>
+								<div class="view-line" id="btn02">
+									<span class="text14">내용 확인하기</span>
+									<i class="icon icon-arrow-right-g"></i>
+								</div>
+							</li>
+							<li>
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="terms">
+									<label class="text14"><span class="gray">[선택] </span>개인정보 수집·이용 동의</label>
+								</div>
+								<div class="view-line" id="btn03">
+									<span class="text14">내용 확인하기</span>
+									<i class="icon icon-arrow-right-g"></i>
+								</div>
+							</li>
+							<li>
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="terms">
+									<label class="text14"><span class="gray">[선택] </span>마케팅 정보 수신 동의</label>
+								</div>
+								<div class="view-line" id="btn04">
+									<span class="text14">내용 확인하기</span>
+									<i class="icon icon-arrow-right-g"></i>
+								</div>
+							</li>
+							<li>
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="terms">
+									<label class="text14"><span class="gray">[선택] </span>뉴스레터 수신 동의</label>
+								</div>
+								<div class="view-line" id="btn05">
+									<span class="text14">내용 확인하기</span>
+									<i class="icon icon-arrow-right-g"></i>
+								</div>
+							</li>
+						</ul>
+						<div class="btn_area">
+							<a href="" class="btn btn_white btn_bd">
+								<i class="icon icon-14 icon-arrow-left-g"></i>
+								<span>이전</span>
+							</a>
+							<button class="btn btn_primary" type="submit" disabled id="submitBtn"><span>다음</span> <i class="icon icon-14 icon-arrow-right-w"></i></button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+		let checkboxAll = document.querySelector('input[name=allCheck]');
+		let checkbox = document.querySelectorAll('input[name=terms]');
+		let submitBtn = document.querySelector('#submitBtn');
+		let required = false;
+
+		// 필수 유효성 검증
+		function requiredCheck(){
+			let input = document.querySelectorAll('.required');
+			for (var target of input) {
+				required = target.checked;
+				if(!required){
+					break;
+				}    
+			}
+	        submitBtn.disabled = !required;
+		}
+		// 전체동의
+        checkboxAll.addEventListener('change', function(e){
+        	if(e.target.checked){
+	            checkbox.forEach( function(input){
+		            input.checked = true;
+		        });
+        	}
+        	// 유효성 검증 
+	        requiredCheck();
+        });
+
+        // 개별동의
+		checkbox.forEach( function(input){          
+            input.addEventListener('change', function(e){
+            	// 체크 취소
+	           	if(!e.target.checked){
+		           checkboxAll.checked = false;
+	        	}
+	        	// 유효성 검증 
+	        	requiredCheck();
+	        });
+        });
+	</script>
+
+	<!-- 필수 이용약관 동의 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="terms01">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-terms">
+						<h2 class="text_center">이용약관 동의</h2>
+						<div class="modal-scroll-container">
+							<div class="modal-scrollable modal-terms-detail">
+								<p>텍스트</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit">동의하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 필수 이용약관 동의 // -->
+	<!-- 필수 개인정보 수집·이용 동의 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="terms02">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-terms">
+						<h2 class="text_center">개인정보 수집·이용 동의</h2>
+						<div class="modal-scroll-container">
+							<div class="modal-scrollable modal-terms-detail">
+								<p>텍스트</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit">동의하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 필수 개인정보 수집·이용 동의 // -->
+	<!-- 선택 개인정보 수집·이용 동의 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="terms03">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-terms">
+						<h2 class="text_center">개인정보 수집·이용 동의</h2>
+						<div class="modal-scroll-container">
+							<div class="modal-scrollable modal-terms-detail">
+								<p>텍스트</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit">동의하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 선택 개인정보 수집·이용 동의 // -->
+	<!-- 선택 마케팅 정보 수신 동의 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="terms04">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal-terms">
+						<h2 class="text_center">마케팅 정보 수신 동의</h2>
+						<div class="modal-scroll-container">
+							<div class="modal-scrollable modal-terms-detail">
+								<p>텍스트</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit">동의하기</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 선택 마케팅 정보 수신 동의 // -->
+	<!-- 선택 뉴스레터 수신 동의 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="terms05">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+					<h2 class="text_center">뉴스레터 수신 동의</h2>
+					<div class="modal-scroll-container">
+						<div class="modal-scrollable modal-terms-detail">
+							<p>텍스트</p>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+						</div>
+					</div>
+					<div class="btn_area">
+						<div class="btn cancel">취소</div>
+						<button class="btn btn_primary submit">동의하기</button>
+					</div>
+					
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 선택 뉴스레터 수신 동의 // -->
+	<script type="text/javascript">
+		function callback(e){
+			// e = open btn event 
+			let parent = e.currentTarget.parentElement;
+			let chekcbox = parent.querySelector('input[type=checkbox]');
+			chekcbox.checked = true;
+		}
+		_showModal('#btn01', '#terms01', callback); // 필수 이용약관 동의
+		_showModal('#btn02', '#terms02', callback); // 개인정보 수집·이용 동의
+		_showModal('#btn03', '#terms03', callback); // 개인정보 수집·이용 동의
+		_showModal('#btn04', '#terms04', callback); // 개인정보 수집·이용 동의
+		_showModal('#btn05', '#terms05', callback); // 개인정보 수집·이용 동의
+	</script>
+</body>
+</html>

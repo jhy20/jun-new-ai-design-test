@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li class="active"><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+						<li>
+							<a href="">경선</a>
+							<span class="ball"></span>
+						</li>
+					</ul>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="law_search_wrap">
+				<h1 class="text_center">법령명 또는 키워드를 검색하세요</h1>
+				<div class="search_field">
+					<input type="search" name="" id="keyWordField" placeholder="법령명 또는 키워드를 검색하세요.">
+					<div class="field-item">
+						<button title="검색" class="search_field_btn"></button>
+					</div>
+				</div>
+			</div>
+			<div class="content_tab_wrap">
+				<ul class="content_tab">
+					<li class="active"><a href="">최신 업데이트 법령</a></li>
+					<li><a href="">주간 인기 법령</a></li>
+				</ul>
+			</div>
+
+			<div class="law_content_wrap">
+				<ul class="law_list">
+					<li>
+						<a class="law_card" href="">
+							<div class="law_card_tit els2">물류시설의 개발 및 운영에 관한 법률 시행규칙 [시행 2025.04.01.] [국토교통부령 제270547호 2025.04.01. 일부개정]</div>
+							<div class="law_card_desc els3 gray">목적 이 규칙은 재외동포청에 두는 보조기관ㆍ보좌기관의 직급 및 직무등급과 직급별 정원 및 직무등급별 정원, 「정부조직법」 제2조제3항 및 제5항에 따라 국장 밑에 두는 보조기관과 이에 상당하는 보좌기관의 설치 및 사무분장 등 「재외동포청 직제」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.</div>
+						</a>
+					</li>
+					<li>
+						<a class="law_card" href="">
+							<div class="law_card_tit els2">대법원 1981. 3. 24. 선고 81도304 판결</div>
+							<div class="law_card_desc els3 gray">판시사항 [1] 상법 제724조 제2항 소정의 피해자의 보험</div>
+						</a>
+					</li>
+					<li>
+						<a class="law_card" href="">
+							<div class="law_card_tit els2">건강가정기본법 시행령 [시행 2025.04.01.] [대통령령 제270465호 2025.04.01. 일부개정]</div>
+							<div class="law_card_desc els3 gray">목적 이 규칙은 재외동포청에 두는 보조기관ㆍ보좌기관의 직급</div>
+						</a>
+					</li>
+				</ul>
+			</div>
+
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" title="카카오톡"><i class="icon icon_24 icon-social-04"></i></a></li>
+				<li><a href="" title="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" title="트위터X"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" title="링크드인"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">개인정보처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선(겸직허가 완료)</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 : <a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 11층</span>
+							</div>
+							<ul>
+								<li>
+									네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+								</li>
+								<li>
+									네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+								</li>
+							</ul>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+
+		// 검색 하이라이트 
+		const instance = new Mark(document.querySelectorAll(".wiki_search_list *"));
+		const keyWordField = document.querySelector('#keyWordField');
+
+		function higtlight_keyword(keyword){
+            instance.unmark(); // 하이라이트 제거 
+            instance.mark(keyword); // 하이라이트 추가
+		}
+
+		// 검색어입력 
+		keyWordField.addEventListener('input', function(e) {
+            higtlight_keyword(e.target.value);
+        });
+	</script>
+	<!-- select js -->
+</body>
+</html>

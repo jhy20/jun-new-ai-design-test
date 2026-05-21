@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">네플라 위키</a></li>
+						<li><a href="">판례 찾기</a></li>
+						<li><a href="">법령 찾기</a></li>
+					</ul>
+					<div class="hd-gnb-search">
+						<div class="search-field">
+							<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+							<div class="field-item">
+								<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+								<button title="검색" class="search-field-btn"></button>
+							</div>
+						</div>
+					</div>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				<div class="content_location_wrap">
+					<div class="content_location_current">
+						<h3>최주선 변호사의 nest</h3>
+					</div>
+				</div>
+				<div class="wiki_container g_12">
+					<aside class="wiki_aside_wrap">
+						<div class="wiki_aside aisde_scrollable offset3">
+							<div class="wiki_adie_content g_20">
+								<div class="nest_aside_head">
+									<div class="profile-wrap">
+										<div class="profile_thumb" title="프로필 사진"><img src="STATIC/img/profile/dump.png" alt="프로필 아이콘"></div>
+										<div class="profile-meta">
+											<div class="profile-name">양진영 법학교수</div>
+											<div class="profile-comment gray">
+												항상 의뢰인의 이익을 위해 최선을 다하겠습니다. 
+											</div>
+										</div>
+									</div>
+									<a href="" class="btn btn_bd btn_primary">
+										<span>내정보관리</span>
+										<i class="icon icon_edit_p"></i>
+									</a>
+								</div>
+								<div class="wiki_aside_scroller">
+									<div class="next_aside_comment">
+										<pre>
+											지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+											<학력>
+											서울대학교 법학과
+											서울대학교 법학대학원 지식재산전공과정
+											고려대학교 법학전문대학원 데이터·인공지능법 전문과정 수료
+											<경력>
+											사법시험 제52회 합격
+											사법연수원 제42기 수료
+											대한변호사협회 대의원
+											제53회 사법시험 제1차시험 경제법(공정거래법, 소비자보호법) 검토위원
+											<경력>
+											사법시험 제52회 합격
+											사법연수원 제42기 수료
+											대한변호사협회 대의원
+											제53회 사법시험 제1차시험 경제법(공정거래법, 소비자보호법) 검토위원
+
+											<문의>
+											yang@naver.com
+										</pre>
+									</div>
+								</div>
+								<div class="nest_aside_footer">
+									<div class="nest_aside_tit">
+										<span>저와 만날 수 있는 곳</span>
+										<div class="pointer" id="editBtn">
+											<i class="icon icon_edit_g"></i>
+										</div>
+									</div>
+									<ul class="nest_link">
+										<li><a href="" target="_blink">www.minwho.kr</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</aside>
+					<div class="wiki_content">
+						<div class="wiki_content_row">
+							<h1>항상 의뢰인의 이익을 위해 최선을 다하겠습니다 최선을 다하겠습니</h1>
+						</div>
+						<div class="wiki_content_row">
+							<div class="wiki_content_title">
+								<h3>오늘의 기록</h3>
+								<div class="wiki_control">
+									<div class="wiki_pannel">
+										<div class="drop_select wiki_menu">
+											<!-- 선택됨 -->
+											<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+											<!-- 선택됨 -->
+											<!-- 목록 -->
+											<ul class="drop_select_list">
+												<li class="option" data-option="수정하기">수정하기</li>
+												<li class="option" data-option="삭제하기">삭제하기</li>
+											</ul>
+											<!-- 목록 // -->
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="today_comment">
+								<div class="field_count">
+									<div class="field_input">
+										<textarea placeholder="오늘의 기록을 입력해주세요" id="countInp" data-maxlength="300"></textarea>
+									</div>
+									<div class="field_bit">
+										<div class="field_lock"></div>
+										<p>(<span class="current">0</span>/300)</p>
+									</div>
+								</div>
+								<div class="btn_area">
+									<button type="button" class="btn btn_primary" disabled id="commentBtn">
+										<span>작성 완료</span>
+										<i class="icon icon_edit_w"></i>
+									</button>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_content_row">
+							<div class="wiki_content_title">
+								<h3>작성한 위키 글</h3>
+								<span class="primary">총 15개</span>
+							</div>
+							<ul class="wiki_category">
+								<li><a class="category_sm_icon" href="" title="형사"><img src="STATIC/img/icon/sm/icon_1_sm.svg" alt="형사"></a></li>
+								<li><a class="category_sm_icon" href="" title="민사"><img src="STATIC/img/icon/sm/icon_2_sm.svg" alt="민사"></a></li>
+								<li><a class="category_sm_icon" href="" title="IT·정보·방송통신"><img src="STATIC/img/icon/sm/icon_3_sm.svg" alt="IT·정보·방송통신"></a></li>
+								<li><a class="category_sm_icon" href="" title="지식재산·문화·언론"><img src="STATIC/img/icon/sm/icon_4_sm.svg" alt="지식재산·문화·언론"></a></li>
+								<li><a class="category_sm_icon" href="" title="근로, 직업과 자격"><img src="STATIC/img/icon/sm/icon_5_sm.svg" alt="근로, 직업과 자격"></a></li>
+								<li><a class="category_sm_icon" href="" title="금융ㆍ투자ㆍ외국환"><img src="STATIC/img/icon/sm/icon_6_sm.svg" alt="금융ㆍ투자ㆍ외국환"></a></li>
+								<li><a class="category_sm_icon" href="" title="기업과 소비자"><img src="STATIC/img/icon/sm/icon_7_sm.svg" alt="기업과 소비자"></a></li>
+								<li><a class="category_sm_icon" href="" title="세금"><img src="STATIC/img/icon/sm/icon_8_sm.svg" alt="세금"></a></li>
+								<li><a class="category_sm_icon" href="" title="농수축산과 동물보호"><img src="STATIC/img/icon/sm/icon_9_sm.svg" alt="농수축산과 동물보호"></a></li>
+								<li><a class="category_sm_icon" href="" title="환경과 자원"><img src="STATIC/img/icon/sm/icon_10_sm.svg" alt="환경과 자원"></a></li>
+								<li><a class="category_sm_icon" href="" title="교통과 운송"><img src="STATIC/img/icon/sm/icon_11_sm.svg" alt="교통과 운송"></a></li>
+								<li><a class="category_sm_icon" href="" title="국토와 건설ㆍ부동산"><img src="STATIC/img/icon/sm/icon_12_sm.svg" alt="국토와 건설ㆍ부동산"></a></li>
+								<li><a class="category_sm_icon" href="" title="주거와 임대차"><img src="STATIC/img/icon/sm/icon_13_sm.svg" alt="주거와 임대차"></a></li>
+								<li><a class="category_sm_icon" href="" title="가정과 아동ㆍ청소년"><img src="STATIC/img/icon/sm/icon_14_sm.svg" alt="가정과 아동ㆍ청소년"></a></li>
+								<li><a class="category_sm_icon" href="" title="복지와 건강"><img src="STATIC/img/icon/sm/icon_15_sm.svg" alt="복지와 건강"></a></li>
+								<li><a class="category_sm_icon" href="" title="학문과 교육"><img src="STATIC/img/icon/sm/icon_16_sm.svg" alt="학문과 교육"></a></li>
+								<li><a class="category_sm_icon" href="" title="입찰ㆍ조달ㆍR&D"><img src="STATIC/img/icon/sm/icon_17_sm.svg" alt="입찰ㆍ조달ㆍR&D"></a></li>
+								<li><a class="category_sm_icon" href="" title="행정과 안전"><img src="STATIC/img/icon/sm/icon_18_sm.svg" alt="행정과 안전"></a></li>
+								<li><a class="category_sm_icon" href="" title="외교통상ㆍ국적ㆍ출입국"><img src="STATIC/img/icon/sm/icon_19_sm.svg" alt="외교통상ㆍ국적ㆍ출입국"></a></li>
+								<li><a class="category_sm_icon" href="" title="국가와 민주주의"><img src="STATIC/img/icon/sm/icon_20_sm.svg" alt="국가와 민주주의"></a></li>
+							</ul>
+							<ul class="wiki_list">
+								<li>
+									<a href="">
+										<p class="wiki_subject">자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">여객자동차운송 플랫폼사업 (여객자동차운수사업법)</p>
+										<div class="wiki_issue">소쟁점 5개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="wiki_subject">전동킥보드(개인형 이동장치, 퍼스널모빌리티)의 규제 내용</p>
+										<div class="wiki_issue">쟁점 0개</div>
+									</a>
+								</li>
+							</ul>
+							<div class="pagination">
+								<div class="pagination_button">
+									<i class="icon page_prev"></i>
+								</div>
+								<ul class="pagination_ul">
+									<li class="active"><span>1</span></li>
+									<li><span>2</span></li>
+									<li><span>3</span></li>
+								</ul>
+								<div class="pagination_button">
+									<i class="icon page_next"></i>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_footer">
+							<footer id="footer">
+								<div class="footer-inner vw-inner">
+									<div class="ft-company">
+										<div class="ft-company-tit">
+											<div class="ft-logo">
+												<img src="STATIC/img/logo/logo_gray.png">
+											</div>
+											<div class="ft-copyright">
+												COPYRIGHT© NEPLA CORP.<br>
+												ALL RIGHTS RESERVED.
+											</div>
+										</div>
+										<ul class="ft-company-gnb">
+											<li><a href="">서비스 이용약관</a></li>
+											<li><a href="">개인정보 처리방침</a></li>
+										</ul>
+									</div>
+									<div class="ft-company-info">
+										네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+										통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+										주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+										대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+									</div>
+									<ul class="ft-social-list">
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+										<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+									</ul>
+								</div>
+							</footer>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- 링크 추가 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal01">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_link_add">
+						<h2 class="text_center">저와 만날 수 있는 곳</h2>
+						<div class="modal_link_form">
+							<div class="field_area">
+								<div class="field_label">
+									<span class="field_label_text">URL (최대 3개)</span>
+								</div>
+								<div class="field_request">
+									<div class="field_input">
+										<input type="" name="" placeholder="URL을 입력해주세요" id="linkInp">
+									</div>
+									<button type="button" class="btn btn_rd btn_primary" disabled id="addBtn">
+										<i class="icon icon_add_w"></i>
+										<span>추가</span>
+									</button>
+								</div>
+							</div>
+							<div class="droggable_list">
+								<ul class="droggable_ul" id="sortable">
+									<li class="droggable_item" draggable="true">
+										<div class="draggable_pointer">
+											<i class="icon icon_bugger"></i>
+										</div>
+										<a href="" draggable="false" traget="_blink">www.minwho.kr1</a>
+										<div class="removeBtn">
+											<i class="icon icon_remove"></i>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<div class="btn_area">
+							<div class="btn cancel">취소</div>
+							<button class="btn btn_primary submit">작성 완료</button>
+						</div>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 링크 추가 // -->
+	<script type="text/javascript">
+		let linkInp = document.querySelector("#linkInp"); // 인풋
+		let addBtn = document.querySelector("#addBtn"); // 버튼
+		let dragDrop = document.getElementById("sortable"); // 목록
+		let draggedItem = null; // current drag target
+		let Itemleng = 1; // current item length
+
+		// 삭제
+		function linkRemove(e){
+			if(e.target.closest('.removeBtn')){
+				let target = e.target.closest('.droggable_item');
+				target.remove();
+				Itemleng--;
+			}
+		}
+
+		// 추가
+		function linkpush(e){
+			if(Itemleng < 3){
+				let temp = document.createElement('li');
+				temp.className = 'droggable_item';
+				temp.setAttribute('draggable', true);
+				temp.innerHTML = 
+				`<div class="draggable_pointer">
+						<i class="icon icon_bugger"></i>
+					</div>
+					<a href="" draggable="false" traget="_blink">${linkInp.value}</a>
+					<div class="removeBtn">
+						<i class="icon icon_remove"></i>
+					</div>`
+				dragDrop.append(temp);
+				linkInp.value = '';
+				addBtn.disabled = true;
+				addBtn.querySelector(".icon").classList.remove('icon_add_p');
+				Itemleng++;
+			}
+		}
+
+		function dragStart(e){
+	        draggedItem = e.target;
+	        setTimeout(() => draggedItem.classList.add("dragging"), 0);
+	        // Removing dragging class from item on dragend event
+	    	draggedItem.addEventListener("dragend", () => draggedItem.classList.remove("dragging"));
+		}
+
+		function dragEnd(e){
+	        setTimeout(() => {
+	            e.target.style.display = "";
+	            draggedItem = null;
+	        }, 0);
+		}
+
+		function dragOver(e){
+			const afterElement = getDragAfterElement(dragDrop, e.clientY);
+		    const currentElement = document.querySelector(".dragging");
+	        if (afterElement == null) {
+	            dragDrop.appendChild(
+	                draggedItem
+	            );
+	        } else {
+	            dragDrop.insertBefore(
+	                draggedItem,
+	                afterElement
+	            );
+	        }
+		}
+
+		const getDragAfterElement = (container, y) => {
+		    const draggableElements = [...container.querySelectorAll("li:not(.dragging)"),];
+		    return draggableElements.reduce((closest, child) => {
+		            const box = child.getBoundingClientRect();
+		            const offset = y - box.top - box.height / 2;
+		            if (offset < 0 && offset > closest.offset) {
+		                return {
+		                    offset: offset,
+		                    element: child,
+		                };
+		            } else {
+		                return closest;
+		            }
+		        },{
+		            offset: Number.NEGATIVE_INFINITY,
+		        }
+		    ).element;
+		}
+
+		// 입력
+		linkInp.addEventListener('input', function(e){
+			isValid = e.target.value.length > 0;
+			addBtn.disabled = !isValid;
+
+			// 아이콘 변경
+			if(!isValid){
+				addBtn.querySelector(".icon").classList.remove('icon_add_p');
+			} else {
+				addBtn.querySelector(".icon").classList.add('icon_add_p');
+			}
+        });
+
+		// 링크 추가 
+        addBtn.addEventListener('click', linkpush);
+        // 링크 삭제
+		dragDrop.addEventListener('click', linkRemove);
+
+		// drag event
+		dragDrop.addEventListener( "dragstart", dragStart);
+		dragDrop.addEventListener("dragend",dragEnd);
+		dragDrop.addEventListener("dragover",dragOver, false);
+
+		// modal
+		function callback(e){
+			alert('리스트 추가');
+		}
+		_showModal('#editBtn', '#modal01', callback); // 링크추가 팝업
+	</script>
+
+	<script type="text/javascript">
+		let wikiEtc = document.querySelector('.wiki_menu');
+        wikiEtc.addEventListener('click', function(e) {
+            if(e.target.closest('.option')){
+            	let option = e.target.dataset.option;
+                console.log(option)
+            }
+            wikiEtc.classList.toggle('on');
+        });
+        // 메뉴 닫기
+        function offSelect(e){
+        	let dropSelectMenu = document.querySelectorAll('.drop_select');
+        	for(const select of dropSelectMenu) {
+	            if(!e.target.closest('.drop_select') || !select.contains(e.target)){
+	                select.classList.remove('on');
+	            }
+			}
+        }
+
+        // 각 요소 제외 클릭시 닫기
+        window.addEventListener('click', function(e) {
+        	offSelect(e);
+            //...
+        });
+
+	    let lock = document.querySelector('.field_lock');
+	    let commentBtn  = document.querySelector('#commentBtn');
+	    const fieldResizeHeight = (e) => {
+			e.target.style.height = '1.7em'; //height 초기화
+    		e.target.style.height = e.target.scrollHeight + 'px';
+		}
+		function inputCount(e){
+	    	let parent, target, length, counter, limit, isValid;
+
+	    	target = e.target;
+	    	limit = parseInt(target.dataset.maxlength);
+	    	parent = target.closest('.field_count')
+	    	length = target.value.length;
+	    	counter = parent.querySelector('.field_bit .current');
+
+	    	isValid = length == 0;
+			isValid ? counter.classList.remove('valid'):counter.classList.add('valid');
+			isValid ? lock.classList.remove('on'):lock.classList.add('on');
+			commentBtn.disabled = isValid;
+
+	    	if(counter){
+				counter.innerHTML = length;
+				if(length > limit) {
+					counter.innerHTML = limit;
+					target.value = target.value.substr(0, limit);
+					target.value = target.value.substr(0, limit);
+				} else {
+					counter.innerHTML = length;
+				}
+	    	} 
+	    }
+
+	    let countInp = document.querySelector('#countInp');
+	    countInp.addEventListener("input", inputCount);
+	    countInp.addEventListener("input", fieldResizeHeight);
+	</script>
+	<!-- -->
+	<script type="text/javascript">
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+</body>
+</html>

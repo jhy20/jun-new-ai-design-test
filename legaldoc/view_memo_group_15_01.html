@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>메모 모아 보기</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+					<p class="header_path">2023구합54253 개보위_메타 본사건</p>
+					<div class="header_right">
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<p class="profile_name" data-tooltip-content="최주선 법률 자문 변호사">최주선 법률 자문 변호사</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 새 사건 생성 -->
+			<div class="memo_group_area bg_gray">
+				<div class="memo_group">
+					<h1>이 사건의 자료풀에 저장된 자료별 메모 보기</h1>
+					<div class="field_search">
+						<input type="search" name="" placeholder="제목 또는 내용을 검색하세요.">
+  					</div>
+					<h2>기제출 자료풀</h2>
+					<div class="memo_group_row">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_head">
+									<div class="field_label">
+										<span>갑 제1호증</span>
+										<span>갑 제1호증</span>
+									</div>
+								</div>
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<input type="" name="" placeholder="(선택) 메모 제목을 입력해 주세요." value="메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요." readonly>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+					<div class="memo_group_row">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_label">갑 제1호증</div>
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<input type="" name="" placeholder="(선택) 메모 제목을 입력해 주세요." value="메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요." readonly>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+
+					<h2>미제출 자료풀</h2>
+					<div class="memo_group_row selcted">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_label">갑 제1호증</div>
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<input type="" name="" placeholder="(선택) 메모 제목을 입력해 주세요." value="메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요." readonly>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+					<div class="memo_group_row">
+						<div class="field_row">
+							<div class="field_head">
+								<div class="field_head">
+								<div class="field_label">갑 제1호증</div>
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+								<div class="memo_wdiget_tool">
+									<button type="button" class="icon_btn" onclick="memoModal()">
+										<i class="icon icon_black icon_docs_edit"></i>
+									</button>
+									<button type="button" class="icon_btn" onclick="deleteModal()">
+										<i class="icon icon_black icon_delete"></i>
+									</button>
+								</div>
+							</div>
+							<div class="field_input">
+								<input type="" name="" placeholder="(선택) 메모 제목을 입력해 주세요." value="메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요." readonly>
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_textarea">
+								<textarea placeholder="메모 내용을 입력해 주세요." readonly>텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트</textarea>
+							</div>
+							<p>2024-04-08 15:00</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- 새 사건 생성 // -->
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		const focusInput = document.querySelector('.selcted input');
+		focusInput.focus();
+	</script>
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 삭제확인 -->
+		<div class="modal-content" id="deleteModal">
+			<div class="modal-header">
+				<h1>삭제하시겠습니까?</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>이 자료에 대한 메모 제목과 내용이 모두 삭제되고,<br>  복구가 불가능해요. 삭제하시겠어요?</p></li>
+				</ul>
+				<br>
+				<label class="checkbox check-type-02">
+					<input type="checkbox" name="" id="deleteConfirm">
+					<span>위 내용을 확인하였습니다.</span>
+				</label>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>취소</span>
+				</button>
+				<button type="button" class="btn btn_delete modal-button-submit" disabled>
+					<span>삭제</span>
+				</button>
+			</div>
+		</div>
+		<!-- 삭제확인 // -->
+
+		<!-- 삭제완료 -->
+		<div class="modal-content" id="deleteConfirmModal">
+			<div class="modal-header">
+				<h1>삭제되었습니다.</h1>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_delete modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 삭제완료 // -->
+
+		<!-- 저장완료 -->
+		<div class="modal-content" id="saveConfirmModal">
+			<div class="modal-header">
+				<h1>저장 완료.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>메모가 성공적으로 저장되었습니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 저장완료 // -->
+
+		<!-- 취소확인 -->
+		<div class="modal-content" id="cancelConfirmModal">
+			<div class="modal-header">
+				<h1>취소하시겠습니까?.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>메모가 저장되지 않았습니다. <br>취소하시겠습니까?</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>아니요</span>
+				</button>
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>네</span>
+				</button>
+			</div>
+		</div>
+		<!-- 취소확인 // -->
+
+		<!-- 메모 -->
+		<div class="modal-content" id="memoModal">
+			<div class="memo_modal">
+				<div class="modal-header">
+					<h1>메모</h1>
+				</div>
+				<div class="modal-body">
+					<div class="field_row">
+						<div class="field_label">
+							<span>갑 제1호증</span>
+							<span>갑 제1호증</span>
+						</div>
+						<div class="field_input">
+							<input type="" name="" placeholder="(선택) 메모 제목을 입력해 주세요." value="메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요." id="memoTitle" data-tooltip-content="메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.메모 제목을 입력해 주세요.">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_textarea">
+							<textarea placeholder="메모 내용을 입력해 주세요." maxlength="3000" id="momoText">텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 길어졌을때텍스트 </textarea>
+							<div class="btn_area">
+								<button type="button" class="btn btn_second" onclick="deleteModal();">
+									<i class="icon icon_delete"></i>
+									<span>삭제</span>
+								</button>
+								<button type="button" class="btn btn_primary ml_auto" onclick="saveConfirmModal()">
+									<i class="icon icon_check"></i>
+									<span>저장하기</span>
+								</button>
+							</div>
+						</div>
+						<p class="field_count">(<span class="current">900</span> / <span>3000</span>)</p>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-submit">
+						<span>취소</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!--  -->
+	</div>
+	<!-- modal // -->
+
+	<!-- memo widget -->
+	<script type="text/javascript">
+
+		// 저장완료
+		const saveConfirmModal = () => {
+			modal.confirm('#saveConfirmModal', function(result) {
+			    if (result) {
+			    	        
+			    }
+			});
+		}
+
+		// 취소확인
+		const cancelConfirmModal = () => {
+			modal.confirm('#cancelConfirmModal', 
+				function(result) { // confirm callback 
+				    if (result) {
+				    	        
+				    }
+				},
+				function(result) { 
+		            if (result) {
+		                memoModal(); 
+		            }
+		        },
+		        function(result) { 
+		            if (result) {
+		                memoModal(); 
+		            }
+		        }
+			);
+		}
+
+		// 메모 모달
+		const memoModal = () => {
+			modal.confirm('#memoModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                cancelConfirmModal(); 
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                cancelConfirmModal(); 
+		            }
+		        }
+		    );
+		}
+
+		// 삭제하기
+		const deleteModal = () => {
+			modal.confirm('#deleteModal', function(result) {
+			    if (result) {
+
+			    	// 확인 후 체크박스 및 버튼 활성화 초기화 
+			    	const submitBtn = document.querySelector('#deleteModal .modal-button-submit');
+			    	deleteConfirm.checked = false;
+					submitBtn.disabled = !this.checked;
+
+			        deleteConfirmModal();
+			    }
+			});
+		}
+
+		// 삭제완료
+		const deleteConfirmModal = () => {
+			modal.confirm('#deleteConfirmModal', function(result) {
+			    if (result) {
+
+			    }
+			});
+		}
+
+		// 삭제 확인 체크
+		deleteConfirm.addEventListener('change', function(){
+			const submitBtn = document.querySelector('#deleteModal .modal-button-submit');
+			submitBtn.disabled = !this.checked;
+		})
+
+
+		// 입력 카운트
+		const inputCount = (e) => {
+			//  e.target을 기준으로 
+			const parent = e.target.closest('.field_row')
+			const value = e.target.value;
+			const length = value.length;
+			const current = parent.querySelector('.current');
+			const button = parent.querySelector('button');
+			const maxLength = parseInt(e.target.getAttribute('maxlength'));
+
+			// 버튼 활성화/비활성화
+		    if (length > 0) {
+		        button.disabled = false;
+		    } else {
+		        button.disabled = true;
+		    }
+
+		    current.innerText = length;
+		}
+		const textarea = document.querySelector('#momoText');
+		textarea.addEventListener("input", inputCount);
+
+		// 타이틀 툴팁
+		const inputTooltip = (e) => {
+			e.target.dataset.tooltipContent = e.target.value;
+		}
+		const title = document.querySelector('#memoTitle');
+		const title_tip = tippy(title, {
+		    theme: "title",
+		    allowHTML: true,
+		    placement: 'bottom-start',
+		    followCursor: false,
+		    arrow: false,
+		    content: title.dataset.tooltipContent,
+		    onShow(instance) {
+		        // 값이 없으면 툴팁 표시 안함
+		        if (!instance.reference.value.trim()) {
+		            return false;
+		        }
+		    }
+		});
+		title.addEventListener("input", function(e){
+			inputTooltip(e);
+			title_tip.setContent(e.target.value);
+		});
+	</script>
+</body>
+</html>

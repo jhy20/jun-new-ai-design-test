@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<!-- <a href="" class="btn btn_primary">로그인</a> -->
+						<button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<!-- 작성자 -->
+			<div class="content_writer">
+				<div class="content_writer_profile">
+					<div class="profile_thumb">
+						<img src="STATIC/img/profile/profile_thumbnail.png">
+					</div>
+					<div class="profile_meta">
+						<div class="profile_name">양진영 변호사</div>
+						<div class="profile_title">
+							<p>항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- 소개 -->
+			<div class="nest_profile_wrap">
+				<div class="nest_profile_content">
+					<div class="nest_profile_head">
+						<h4 class="title_medium">소개</h4>
+						<a href="">
+							<i class="icon icon_edit"></i>
+						</a>
+					</div>
+					<div class="nest_profile_comment" id="comment">
+						<pre>
+							지식재산 분야에서 10년 경력을 쌓아온 양진영입니다. 
+
+							서울대학교 법학과
+							서울대학교 법학대학원 지식재산전공과정
+							고려대학교 법학전문대학원 데이터·인공지능법 전문과정 수료
+
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							사법시험 제52회 합격
+							사법연수원 제42기 수료
+							대한변호사협회 대의원
+							제53회 사법시험 제1차시험 경제법(공정거래법, 소비자보호법) 검토위원
+
+							yang@naver.com
+						</pre>
+					</div>
+				</div>
+				<div class="nest_profile_content">
+					<div class="nest_profile_head">
+						<h4 class="title_medium">저와 만날 수 있는 곳</h4>
+						<a href="">
+							<i class="icon icon_edit"></i>
+						</a>
+					</div>
+					<div class="nest_profile_comment">
+						<ul class="contact_list">
+							<li>
+								<a href="" target="_blank" class="contact_link">
+									<i class="icon icon_clip"></i>
+									<span class="els">www.minwho.kr</span>
+								</a>
+							</li>
+							<li>
+								<a href="tel:02-555-3282" class="contact_link">
+									<i class="icon icon_phone"></i>
+									<span class="els">02-555-3282</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_message"></i>
+									<span class="els">abcd@gmail.com</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_cellphone"></i>
+									<span class="els">02-1234-5678</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:﻿" class="contact_link">
+									<i class="icon icon_fax"></i>
+									<span class="els">02-1234-5678</span>
+								</a>
+							</li>
+						</ul>
+						<div class="btn_area">
+							<button type="button" class="btn" id="list_more_button">
+								<span>더보기</span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- 상세 -->
+			<div class="nest_details_wrap">
+				<div class="tab_navigation">
+					<ul>
+						<li>
+							<a href="">작성한 위키글 <span class="badge badge_new"></span></a>
+						</li>
+						<li>
+							<a href="">네스트 자유글<span class="badge badge_new"></span></a>
+						</li>
+						<li>
+							<a href="">오늘의 기록 <span class="badge badge_new"></span></a>
+						</li>
+						<li class="active">
+							<a href="">좋아하는 글 <span class="badge badge_new"></span></a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="nest_details_head">
+					<div class="nest_head_title">좋아하는 글</div>
+					<div class="nest_head_amount">총 0개</div>
+				</div>
+
+				<div class="nest_detail_content">
+					<div class="nset-tab-container">
+						<ul>
+							<li>
+								<div class="category_tab thema_1h">
+									<span>위키글</span>
+									<span class="medium">0000개</span>
+								</div>
+							</li>
+							<li>
+								<div class="category_tab thema_1h active">
+									<span>자유글</span>
+									<span class="medium">0000개</span>
+								</div>
+							</li>
+						</ul>
+					</div>
+
+					<ul class="bbs_list expanded">
+						<li>
+							<a class="bbs_list_prev" href="">
+								<div class="bbs_thumbnail">
+									<img src="STATIC/img/upload/bbs_thumbnail.png">
+								</div>
+								<div class="bbs_prev_head">
+									<div class="bbs_prev_subject els2">주식회사의 의미</div>
+								</div>
+								<p class="els2">
+									“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+								</p>
+								<div class="bbs_metadata">
+									<span>2024-03-08 15:00</span>
+									<span>좋아요 6</span>
+									<span>댓글 5</span>
+								</div>
+							</a>
+						</li>
+						<li>
+							<a class="bbs_list_prev" href="">
+								<div class="bbs_thumbnail">
+									<img src="STATIC/img/upload/bbs_thumbnail.png">
+								</div>
+								<div class="bbs_prev_head">
+									<div class="bbs_prev_subject els2">주식회사의 의미</div>
+								</div>
+								<p class="els2">
+									“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+								</p>
+								<div class="bbs_metadata">
+									<span>2024-03-08 15:00</span>
+									<span>좋아요 6</span>
+									<span>댓글 5</span>
+								</div>
+							</a>
+						</li>
+						<li>
+							<a class="bbs_list_prev" href="">
+								<div class="bbs_thumbnail">
+									<img src="STATIC/img/upload/bbs_thumbnail.png">
+								</div>
+								<div class="bbs_prev_head">
+									<div class="bbs_prev_subject els2">주식회사의 의미</div>
+								</div>
+								<p class="els2">
+									“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+								</p>
+								<div class="bbs_metadata">
+									<span>2024-03-08 15:00</span>
+									<span>좋아요 6</span>
+									<span>댓글 5</span>
+								</div>
+							</a>
+						</li>
+						<li>
+							<a class="bbs_list_prev" href="">
+								<div class="bbs_thumbnail">
+									<img src="STATIC/img/upload/bbs_thumbnail.png">
+								</div>
+								<div class="bbs_prev_head">
+									<div class="bbs_prev_subject els2">주식회사의 의미</div>
+								</div>
+								<p class="els2">
+									“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+								</p>
+								<div class="bbs_metadata">
+									<span>2024-03-08 15:00</span>
+									<span>좋아요 6</span>
+									<span>댓글 5</span>
+								</div>
+							</a>
+						</li>
+						<li>
+							<a class="bbs_list_prev" href="">
+								<div class="bbs_thumbnail">
+									<img src="STATIC/img/upload/bbs_thumbnail.png">
+								</div>
+								<div class="bbs_prev_head">
+									<div class="bbs_prev_subject els2">주식회사의 의미</div>
+								</div>
+								<p class="els2">
+									“주식회사”란 주식의 발행을 통해 여러 사람으로부터 자본금을 조달받고 설립된 회사를 말합니다. 주식을 매입하여 주주가 된 사원은 주식의 인수한도 내에서만 출자의무를 부담하고 회사의 채무에 대해서는 직접책임을 부담하지 하지 않습니다. 따라서 주식회사는 ① 주식, ② 자본금, ③ 주주의 유한책임이라는 3가지 요소를 본질로 합니다.
+								</p>
+								<div class="bbs_metadata">
+									<span>2024-03-08 15:00</span>
+									<span>좋아요 6</span>
+									<span>댓글 5</span>
+								</div>
+							</a>
+						</li>
+					</ul>
+				</div>
+
+			</div>
+
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="맨위" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-top.svg" alt="top">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 :<a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 21층</span>
+							</div>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- bottom sheet  -->
+	<div class="bottomSheet-container" aria-hidden="true">
+        <div class="overlay"></div>
+        <div class="bottomSheet">
+            <div class="bs_head">
+                <div class="bs_dragable"></div>
+            </div>
+            <div class="bs_header">
+            	<h4>신지윤 변호사</h4>
+            </div>
+            <div class="bs_content">
+                <ul class="login_menu">
+                	<li>
+                		<a href="">
+                			<p>신지윤 변호사의 네스트로 바로가기</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                	<li>
+                		<a href="">
+                			<p>로그아웃</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                </ul>
+            </div>
+            <div class="bs_btn_area">
+            	<button type="button" class="btn cancel">취소</button>
+            </div>
+        </div>
+    </div>
+    <!-- bottom sheet // -->
+
+    <!-- bottom sheet js -->
+	<script type="text/javascript">
+		const botSheet = new bottomSheetJS();
+        let login_profile = document.querySelector('.login_profile');
+        let clsoeBtn = document.querySelector('.bs_btn_area .cancel');
+        login_profile.addEventListener('click', function() {
+        	if(botSheet.target.getAttribute('aria-hidden') == 'true'){
+	        	botSheet.open();
+        	} else {
+	        	botSheet.close();
+        	}
+        });
+
+        clsoeBtn.addEventListener('click', function() {
+        	botSheet.close();
+        });
+	</script>
+	<!-- bottom sheet js // -->
+
+	<script type="text/javascript">
+		let moreBtn = document.querySelector('#list_more_button');
+		let moreComment = document.querySelector('#comment');
+		let contact_list = document.querySelector('.contact_list');
+
+		moreBtn.addEventListener('click', function(){
+			moreComment.classList.toggle('expanded');
+			contact_list.classList.toggle('open');
+			moreBtn.classList.toggle('active');
+
+			if(moreBtn.classList.contains('active')){
+				moreBtn.innerText = '접기';
+			} else {
+				moreBtn.innerText = '더보기';
+			}
+		});
+	</script>
+</body>
+</html>

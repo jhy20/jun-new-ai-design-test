@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>로그인</title>
+</head>
+<body class="mo_page">
+	<div class="mo_vh_container">
+		<div class="mo_vh_header_wrap">
+			<header id="header">
+				<div class="mo_header_inner vw_inner">
+					<a href="" class="mo_header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+
+					<!-- 로그인 전 -->
+					<div class="mo_header_right">
+						<a href="" class="mo_header_logo">
+							<img src="STATIC/img/logo/logo_nepla_p.svg">
+						</a>
+					</div>
+					<!-- 로그인 전 // -->
+				</div>	
+			</header>
+		</div>
+		<div class="mo_vh_content_wrap">
+			<div class="mo_sign_container">
+				<div class="mo_sign_content">
+					<form class="mo_sign_form" id="signinForm">
+						<div class="field_row">
+							<div class="field_input">
+								<input type="" name="email" placeholder="이메일 또는 아이디를 입력해 주세요">
+							</div>
+						</div>
+						<div class="field_row">
+							<div class="field_input">
+								<input type="password" name="password" placeholder="비밀번호를 입력해 주세요">
+							</div>
+						</div>
+
+						<div class="mo_sign_auth">
+							<label class="checkbox check-type-03">
+								<input type="checkbox" name="autoauth">
+								<div class="checkbox_label">
+									<span>아이디 저장</span>
+								</div>
+							</label>
+
+							<div class="mo_sign_auth_right">
+								<a href="">아이디 찾기</a href="">
+								<a href="">비밀번호 찾기</a>
+							</div>
+						</div>
+
+						<div class="btn_area">
+							<button type="submit" class="btn btn_rd btn_primary" id="submitBtn">
+								<span>로그인</span>
+								<i class="icon icon_white icon_arrow_right_sm"></i>
+							</button>
+						</div>
+
+						<div class="mo_sign_induce">
+							<div class="mo_sign_induce_content">
+								<h5>아직 네플라 회원이 아니신가요?</h5>
+								<p>
+									전문가회원으로 가입하시거나, 기관회원의 구성원으로 등록되시면 로그인 및 결제등록 후 리걸독스 와이즈를 이용하실 수 있어요!
+								</p>
+								<a href="" class="link_btn">
+									<span>회원가입하고 리걸독스 와이즈 신청하기</span>
+									<i class="icon icon_arrow_right_p"></i>
+								</a>
+							</div>
+							<div class="mo_sign_induce_payment">
+								<p>
+									아직 리걸독스 와이즈 결제등록 전이신가요? <br>
+									전문가회원과 기관회원은 여기서 로그인하신 후 결제등록 하시면
+									리걸독스 와이즈를 이용하실 수 있어요!<br>
+									기관회원의 구성원은 해당 기관 또는 <a class="link_btn" href="">네플라 고객센터</a>로 문의해 주세요. 
+								</p>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		const fieldMessage = (target, msg, boolean) => {
+			const field_row = target.closest('.field_row');
+			let field = target.parentElement;
+			let field_error_msg = field_row.querySelector('.field_error_msg');
+			let field_error_msg_text;
+
+			if (boolean) {
+				// 오류 해제
+				field.classList.remove('field_error');
+				if (field_error_msg) field_error_msg.remove();
+				return;
+			}
+
+			// 오류 표시
+			field.classList.add('field_error');
+
+			// field_error_msg 없으면 새로 생성
+			if (!field_error_msg) {
+				field_error_msg = document.createElement('div');
+				field_error_msg_text = document.createElement('p');
+				field_error_msg.className = 'field_error_msg';
+				field_error_msg.appendChild(field_error_msg_text);
+				field_row.appendChild(field_error_msg);
+			}
+
+			// 메시지 설정
+			field_error_msg_text = field_error_msg.querySelector('p');
+			field_error_msg_text.textContent = msg;
+		};
+
+		const userId = document.querySelector('[name="email"]');
+		const password = document.querySelector('[name="password"]');
+
+		document.querySelector('#signinForm').onsubmit = function (e) {
+			e.preventDefault(); // 폼 제출 방지 (검증만 수행)
+
+				// 아이디 비번 입력 확인
+			if (userId.value.trim() === '' && password.value.trim() === '') {
+				fieldMessage(userId,'* 이메일 또는 아이디를 입력해주세요.', false);
+				fieldMessage(password,'* 비밀번호를 입력해주세요.', false);
+				return;
+			}
+
+			// 아이디 입력 여부 확인
+			if (userId.value.trim() === '') {
+				// console.log('아이디입력필요');
+				fieldMessage(userId,'* 이메일 또는 아이디를 입력해주세요.', false);
+				return;
+			}
+
+			// 비밀번호 입력 여부 확인
+			if (password.value.trim() === '') {
+				// console.log('비밀번호입력필요');
+				fieldMessage(password,'* 비밀번호를 입력해주세요.', false);
+				return;
+			}
+
+			// 이메일 형식 확인
+			const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+			if (!emailPattern.test(userId.value.trim())) {
+				// console.log('이메일 형식오류');
+				fieldMessage(userId,'* 이메일  또는 아이디 형식이 올바르지 않습니다.', false);
+				return;
+			}
+
+			// 프론트 작업시 제거
+			return false;
+		};
+
+		userId.addEventListener('input', function(){
+			fieldMessage(userId,'', true);
+		})
+		password.addEventListener('input', function(){
+			fieldMessage(password,'', true);
+		})
+	</script>
+</body>
+</html>

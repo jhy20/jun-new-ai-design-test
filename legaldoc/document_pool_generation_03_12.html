@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<title>자료풀 관리_자료풀명 사용자 직접지정</title>
+</head>
+<body>
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<div class="header_search">
+						<input type="search" name="" placeholder="사건, 서면, 자료의 제목 또는 메모 내용을 검색하세요." id="keyWordField">
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_tool_wrap">
+			<div class="field_pre_area">
+				<span data-name="courtHouse">서울남부지방법원</span>
+				<span data-name="courtNumber">2023구합54253</span>
+				<span data-name="courtName">개보위 메타 본사건</span>
+			</div>
+			<div class="field_area hidden">
+				<div class="field_selector_lg">
+					<select id="select2" name="courtHouse" required>
+						<option value="" hidden>(선택) 법원명을 선택해 주세요</option>
+						<option>대법원</option>
+						<option>서울고등법원</option>
+						<option>부산고등법원</option>
+						<option>대구고등법원</option>
+						<option>광주고등법원</option>
+						<option>대전고등법원</option>
+						<option>서울중앙지방법원</option>
+						<option selected>서울남부지방법원</option>
+						<option>서울동부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+						<option>서울서부지방법원</option>
+					</select>
+				</div>
+				<div class="field_input_lg">
+					<input type="" name="courtNumber" placeholder="사건번호" required value="2023구합54253">
+				</div>
+				<div class="field_input_lg">
+					<input type="" name="courtName" placeholder="사건명" required value="개보위 메타 본사건">
+				</div>
+			</div>
+
+			<div class="btn_area">
+				<div class="field_search">
+					<input type="search" name="" placeholder="자료의 제목 또는 메모 내용을 검색하세요.">
+				</div>
+				<button type="button" class="btn btn_mix btn_evi">
+					<i class="icon icon_folder_check"></i>
+					<span>자료풀 관리</span>
+				</button>
+				<button type="button" class="btn btn_mix btn_docs">
+					<i class="icon icon_docs_edit"></i>
+					<span>서면 관리</span>
+				</button>
+			</div>
+		</div>
+		<div class="vh_content_wrap">
+			<!-- 자료풀 -->
+			<div class="docs_pool_wrap bg_gray">
+				<div class="docs_pool_inner">
+
+					<!-- 기제출 자료풀 -->
+					<div class="docs_pool_area">
+						<div class="docs_pool_head">
+							<h1>기제출 자료풀 관리</h1>
+							<p class="gray_500">ⓘ 이 사건에서 관할기관에 이미 제출되어 자료번호(증거번호 등)가 확정된 자료를 등록하세요.</p>
+						</div>
+						<div class="docs_pool_tool">
+							<div class="docs_pool_filter">
+								<div class="field_selector_sm">
+									<select id="filter_01">
+										<option value="">자료번호 양식 선택하기</option>
+										<option>갑 제0호증</option>
+										<option>을 제0호증</option>
+										<option>증 제0호증</option>
+										<option>소갑 제0호증</option>
+										<option>소을 제0호증</option>
+										<option>참고자료 0</option>
+										<option value="custom">사용자 지정</option>
+									</select>
+								</div>
+							</div>
+
+							<div class="btn_area">
+								<button type="button" class="text_btn">
+									<span>+ 자료번호 양식 추가</span>
+								</button>
+							</div>
+						</div>
+						<div class="docs_pool_board">
+							<div class="empty_area overflow_auto">
+								<div class="empty_alert">
+									<i class="icon icon_empty_files"></i>
+									<div class="empty_alert_msg">
+										<h5>등록된 기제출 자료가 없습니다.</h5>
+										<ul class="list_style_disc">
+											<li><p>Step01. ’자료번호 양식 선택하기’를 눌러 증거 또는 참고자료 번호 유형을 선택하거나 지정해 주세요.</p></li>
+											<li><p>Step02. ‘사용자 직접 지정’을 통해 번호 유형을 직접 설정하는 것도 가능합니다.</p></li>
+											<li><p>Step03. ‘자료번호 양식 추가’를 클릭하면 다른 번호 유형을 추가하여 자료를 정리할 수 있습니다.</p></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- 기제출 자료풀 // -->
+
+					<!-- 미제출 자료풀 관리 -->
+					<div class="docs_pool_area">
+						<div class="docs_pool_head">
+							<h1>미제출 자료풀 관리</h1>
+							<p class="gray_500">ⓘ 이 사건에서 아직 제출되지 않아 자료번호(증거번호 등)가 확정되지 않은 자료를 등록하세요.</p>
+						</div>
+						<div class="docs_pool_tool">
+							<div class="docs_pool_filter">
+								<div class="field_selector_sm">
+									<select id="filter_02">
+										<option value="">자료번호 양식 선택하기</option>
+										<option>갑 제0호증</option>
+										<option>을 제0호증</option>
+										<option>증 제0호증</option>
+										<option>소갑 제0호증</option>
+										<option>소을 제0호증</option>
+										<option>참고자료 0</option>
+										<option value="custom">사용자 지정</option>
+									</select>
+								</div>
+							</div>
+
+							<div class="btn_area">
+								<button type="button" class="text_btn">
+									<span>+ 자료번호 양식 추가</span>
+								</button>
+							</div>
+						</div>
+						<div class="docs_pool_board">
+							<div class="empty_area overflow_auto">
+								<div class="empty_alert">
+									<i class="icon icon_empty_docs"></i>
+									<div class="empty_alert_msg">
+										<h5>등록된 미제출 자료가 없습니다.</h5>
+										<ul class="list_style_disc">
+											<li><p>Step01. ’자료번호 양식 선택하기’를 눌러 증거 또는 참고자료 번호 유형을 선택하거나 지정해 주세요.</p></li>
+											<li><p>Step02. ‘사용자 직접 지정’을 통해 번호 유형을 직접 설정하는 것도 가능합니다.</p></li>
+											<li><p>Step03. ‘자료번호 양식 추가’를 클릭하면 다른 번호 유형을 추가하여 자료를 정리할 수 있습니다.</p></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- 미제출 자료풀 관리 // -->
+				</div>
+			</div>
+			<!-- 자료풀 // -->
+		</div>
+	</div>
+
+	<!-- modal -->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+
+		<!-- 자려양식 생성 -->
+		<div class="modal-content" id="customModal">
+			<div class="custom_option_modal">
+				<div class="modal-header">
+					<h1>자료번호 양식을 생성해 주세요</h1>
+				</div>
+				<div class="modal-body">
+					<div class="guide_box">
+						<p class="txt_left">가이드</p>
+						<ul>
+							<li><p>증거번호 작성 시 뒤에 ‘0’을 입력해 주세요. (Ex. ‘을 제0호증’)</p></li>
+							<li><p>참고자료를 제출할 당사자 유형을 반드시 지정하여 생성해 주세요. (Ex. ‘피고 보조 참가인 참고자료’)</p></li>
+							<li class="guide_box_depth"><p>당사자 유형 뒤에 ‘0’을 입력해 주세요.</p></li>
+						</ul>
+					</div>
+					<div class="field_input field_failed">
+						<input type="" name="" placeholder="자료번호 양식을 입력해 주세요. (Ex. ‘을나 제0호증’, ‘첨부자료 0’ 등)">
+					</div>
+					<div class="field_feedback">증거 번호등 자료 번호의 숫자가 입력되어야 할 자리에 "0"을 입력해 주세요.</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>취소</span>
+					</button>
+					<button type="button" class="btn btn_primary modal-button-submit" disabled>
+						<span>생성</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 자려양식 생성 // -->
+	</div>
+
+	<!-- 수정하기 -->
+	<script type="text/javascript">
+
+		const tools = document.querySelector('.vh_tool_wrap');
+		const fieldPrev = tools.querySelector('.field_pre_area');
+		const fieldArea = tools.querySelector('.field_area');
+
+		tools.addEventListener('click', function(e){
+			if(fieldPrev && fieldPrev.contains(e.target)){
+		        fieldPrev.classList.add('hidden');
+		        fieldArea.classList.remove('hidden');
+		    }
+		})
+
+		// 필수입력
+		const requiredModal = () => {
+			modal.confirm('#requiredModal', function(result) {
+			    if (result) {
+			    	// 필수입력 포커싱
+			        fieldArea.querySelector('input[required]').focus();
+			    }
+			});
+		}
+
+		// 변경갑 갱신
+		const prevChange = (el) => {
+			const value = el.value;	
+			const span = fieldPrev.querySelector(`span[data-name="${el.name}"]`);
+			if (span) {
+				span.textContent = value;
+			}
+		}
+
+		document.addEventListener('click', function(e){
+		    if (!e.target.closest('.vh_tool_wrap')) {
+		        // 필수입력 요소
+		        const requiredEls = fieldArea.querySelectorAll('input[required], select[required]');
+		        let hasEmpty = false;
+
+		        requiredEls.forEach(el => {
+		            if (el.value.trim().length === 0) {
+		                hasEmpty = true;
+		            }
+		        });
+
+		        if (hasEmpty) {
+		            requiredModal();
+		            // console.log('requiredModal');
+		        } else {
+		            // 모든 값이 채워져 있으면 prevChange 실행
+		            fieldPrev.classList.remove('hidden');
+		            fieldArea.classList.add('hidden');
+
+		            fieldArea.querySelectorAll('input, select').forEach(el => {
+		                prevChange(el);
+		            });
+		            // console.log('prevChange');
+		        }
+		    }
+		});
+
+		// selector
+	    $('#select2').select2({
+			placeholder: '(선택) 법원명을 선택해 주세요',
+			// minimumResultsForSearch: Infinity,
+			language: {
+				noResults: function() {
+					return "결과가 없습니다.";
+				},
+				searching: function() {
+					return "검색 중입니다.";
+				},
+				inputTooShort: function() {
+					return "2글자 이상 입력해주세요";
+				}
+			},
+		}).on('select2:select', function (e) {
+			$('#select2 option').removeClass('selected');
+			$(this).next('.select2').find('.select2-selection').addClass('selected');
+			$(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+		}).on('select2:open', function() {
+			$('.select2-dropdown').addClass('courthouse-selector-max')
+			$('.select2-search__field').attr('placeholder', '법원명 검색하세요.');
+		});
+
+
+		// 자료번호 양식 선택하기 
+		$('#filter_01, #filter_02').select2({
+			placeholder: '자료번호 양식 선택하기',
+			minimumResultsForSearch: Infinity,
+		}).on('select2:select', function (e) {
+			$('#select2 option').removeClass('selected');
+			$(this).next('.select2').find('.select2-selection').addClass('selected');
+			$(this).find('option[value="' + e.params.data.id + '"]').addClass('selected');
+
+			if(e.params.data.id == 'custom'){
+				filterCustom();
+			}
+		}).on('select2:open', function() {
+			$('.select2-dropdown').addClass('pool_selector_drodown')
+		});
+
+		const customModal = document.querySelector('#customModal');
+		const customInput = customModal.querySelector('input');
+		const customBtn = customModal.querySelector('.modal-button-submit');
+		customInput.addEventListener('input', function(){
+			customBtn.disabled = this.value.length == 0;
+		})
+		const filterCustom = () => {
+			modal.confirm('#customModal', function(result) {
+			    if (result) {
+			    	const val = customInput.value.trim();
+				    if(val) {
+				        // 이미 있는 옵션인지 확인
+				        if($('#filter_01 option[value="'+val+'"]').length === 0) {
+				            // 옵션 추가
+				            const newOption = new Option(val, val, true, true);
+				            $('#filter_01').append(newOption).trigger('change');
+				        } else {
+				            // 이미 존재하면 선택만
+				            $('#filter_01').val(val).trigger('change');
+				        }
+				        customInput.value = ''; // 입력 초기화
+				    }
+			        
+			    }
+			});
+		}
+
+	</script>
+	<!-- 수정하기 // -->
+</body>
+</html>

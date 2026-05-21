@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<!-- <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script> -->
+	<!-- <script src="STATIC/js/modal.js"></script> -->
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/lib/swiper/swiper-bundle.min.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+		<!-- 헤더광고 -->
+			<div class="fixed-adv">
+				<div class="swiper-container" id="headerAdvSwiper">
+					<div class="swiper-wrapper">
+						<a class="swiper-slide adv-slide-04" href="">
+							<img src="STATIC/img/banner/adv_slide_04.png">
+							<div class="fixed-adv-text">
+								<strong>우리 로펌 홈페이지,</strong>
+								<p>
+									<img src="STATIC/img/banner/adv_slide_04_01.png">
+									<strong>콘텐츠 팩토리</strong>
+									에서 기고문 1개로 매일 연성하세요.
+								</p>
+							</div>
+						</a>
+						<a class="swiper-slide adv-slide-01" href="">
+							<img src="STATIC/img/banner/adv_slide_01.png">
+							<div class="fixed-adv-text">
+								<strong>새로 나온 위키, 주요 법률 행사</strong><br>
+								<span>지금 네플라 뉴스레터로 한번에 받아보세요! </span>
+							</div>
+						</a>
+						<a class="swiper-slide adv-slide-02" href="">
+							<img src="STATIC/img/banner/adv_slide_02.png">
+							<div class="fixed-adv-text">
+								<strong>네플라 광고 문의</strong><br>
+								<span>지금, 법률 소비자에게 당신의 브랜드를!</span>
+							</div>
+						</a>
+						<a class="swiper-slide adv-slide-03" href="">
+							<img src="STATIC/img/banner/adv_slide_03.png">
+							<div class="fixed-adv-text">
+								<strong> 리걸독스 와이즈 출시</strong><br>
+								<span>증거번호 매기기 클릭 1번으로 1초만에 해결하세요!</span>
+							</div>
+						</a>
+					</div>
+				</div>
+				<button type="button" id="headerAdvRemove">
+					<i class="icon icon_remove"></i>
+				</button>
+			</div>
+			<!-- 헤더광고 // -->
+			 
+			 <!-- service nav -->
+			<div class="segment_navigation">
+				<nav class="segment_nav_inner">
+					<ul>
+						<li><a href="" target="_blank">네플라</a></li>
+						<li><a href="" target="_blank">콘텐츠 팩토리</a></li>
+						<li><a href="" target="_blank">리걸독스 와이즈</a></li>
+					</ul>
+				</nav>
+			</div>
+			<!-- service nav // -->
+
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<button type="button" title="메뉴" class="header-button" id="headerGnbBtn">
+						<i class="icon icon_bugger"></i>
+					</button>
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_large.svg" alt="로고">
+					</a>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인/회원가입</a>
+						<!-- <button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button> -->
+					</div>
+				</div>	
+			</header>
+		</div>
+
+		<div class="header_gnb_wrap">
+			<div class="header_gnb">
+				<div class="header_gnb_head">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_large.svg" alt="로고">
+					</a>
+					<div class="header_gnb_close">
+						<i class="icon icon_black quick_close"></i>
+					</div>
+				</div>
+				<div class="header_gnb_top">
+					<ul class="quick_menu">
+						<li>
+							<i class="icon quick_star"></i>
+							<span>즐겨찾기</span>
+						</li>
+						<li>
+							<i class="icon quick_guide"></i>
+							<span>이용가이드</span>
+						</li>
+						<li>
+							<i class="icon quick_notice"></i>
+							<span>공지사항</span>
+						</li>
+						<li>
+							<i class="icon quick_speaker"></i>
+							<span>광고문의</span>
+						</li>
+					</ul>
+				</div>
+				<ul class="header_gnb_menu">
+					<li><div class="header_gnb_title">법률위키</div></li>
+					<li><div class="header_gnb_title">판례</div></li>
+					<li>
+						<div class="header_gnb_title">법령</div>
+						<div class="header_bubble">
+							<img src="STATIC/img/banner/ai_bubble.svg">
+						</div>
+					</li>
+					<li><div class="header_gnb_title">Nest</div></li>
+					<li>
+						<div class="header_gnb_title">고객지원 <i class="icon icon_drop_dpwn"></i></div>
+						<ul class="header_gnb_depth">
+							<li><div class="header_gnb_title">이용가이드</div></li>
+							<li><div class="header_gnb_title">고객지원</div></li>
+						</ul>
+					</li>
+				</ul>
+				<div class="header_gnb_bot">
+					<a href="" class="btn btn_primary">
+						<span>상담 신청하기</span>
+					</a>
+					<a href="" class="btn btn_primary">
+						<span>로그인/회원가입</span>
+					</a>
+				</div>
+			</div>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="main_container">
+				<!-- search -->
+				<div class="sub_search_wrap">
+					<h2>
+						<p><span class="gradient">네플라</span>로 법률정보와</p>
+						<p>전문가 검색이 더 쉬워집니다!</p>
+					</h2>
+					<div class="search_field">
+						<textarea id="global_search" rows="1" placeholder="법률지식, 법률전문가를 검색하세요"></textarea>
+						<div class="field-item">
+							<button title="취소" class="search_clear_btn" aria-hidden="true"></button>
+							<button title="검색" class="search_field_btn"></button>
+						</div>
+
+						<div class="search_autocomplete" hidden>
+							<ul>
+								<li>
+									<i class="icon icon_clock"></i>
+									<p class="keyword_autocomplete">개인정보</p>
+									<div class="remove">
+										<i class="icon icon_remove_b"></i>
+									</div>
+								</li>
+								<li>
+									<i class="icon icon_clock"></i>
+									<p class="keyword_autocomplete">주식회사</p>
+									<div class="remove">
+										<i class="icon icon_remove_b"></i>
+									</div>
+								</li>
+							</ul>
+							<button type="button" class="text_button">
+								<span class="gray5">최근 검색어 전체 삭제</span>
+							</button>
+						</div>
+					</div>
+					<div class="search_total">
+						<i class="icon icon_doc"></i>
+						<p>2025.1.5. 기준</p>
+						<p>위키 15,123개, 판례 3,000,000개, 법령 5,913건</p>
+					</div>
+				</div>
+				<div class="coverflow_banner">
+					<div class="swiper-container" id="swiper_coverflow">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<a class="project_card" href="">
+									<span class="badge">Pick</span>
+									<div class="project_name thema_3c els2">형사 > 모바일은 영역까지만 노출 최대 두 줄 노출 끝에 말줄일표 노출 흐르는 애니메이션 없음</div>
+									<h3 class="project_tit els2">텍스트는 최대 두 줄 노출 끝에는 말줄임표 노출 됩니다.(TEST, TEST TEST)</h3>
+									<div class="project_member">
+										<ul class="profile_group">
+											<li>
+												<div class="profile_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+											<li>
+												<div class="profile_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+											<li>
+												<div class="profile_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+											<li>
+												<div class="profile_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+											<li>
+												<div class="profile_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+										</ul>
+										<div class="profile_group_total">외 32명</div>
+									</div>
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a class="project_card" href="">
+									<span class="badge">Pick</span>
+									<div class="project_name thema_3c els2">형사 > 모바일은 영역까지만 </div>
+									<h3 class="project_tit els2">텍스트는 최대 두 줄</h3>
+									<div class="project_member">
+										<ul class="profile_group">
+											<li>
+												<div class="profile_thumb">
+													<img src="STATIC/img/profile/dump.png">
+												</div>
+											</li>
+										</ul>
+										<div class="profile_group_total">외 32명</div>
+									</div>
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a class="project_card" href="">
+									<span class="badge">Pick</span>
+									<div class="project_name gray4">분야</div>
+									<h3 class="project_tit els2 gray4">위키 타이틀</h3>
+									<div class="project_member">
+										<ul class="profile_group">
+											<li>
+												<div class="profile_thumb"></div>
+											</li>
+										</ul>
+										<div class="profile_group_total">외 작성자 OO명</div>
+									</div>
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a class="advertis_card" href="">
+									<span class="badge">AD</span>
+									<div class="advertis_con">
+										<p class="gray4">광고 타이틀</p>
+										<h2 class="gray4 text_center">광고 타이틀</h2>
+									</div>
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a class="advertis_card" href="">
+									<span class="badge">AD</span>
+									<div class="advertis_bg">
+										<img src="STATIC/img/banner/advertis_ad_01.jpg">
+									</div>
+									<div class="advertis_con">
+										<p>개정 법률과 복잡한 실무를 모두 반영한</p>
+										<h2 class="white text_center">개인정보 분야 최고의 해설서</h2>
+									</div>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="swiper-pagination"></div>
+				</div>
+
+				<div class="advertis_card_slide">
+					<div class="swiper-container">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<a class="advertis_card" href="">
+									<div class="advertis_bg">
+										<img src="STATIC/img/banner/banner_index.png">
+									</div>
+								</a>
+								<a class="advertis_profile" href="">
+									<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<div class="profile_name">
+											<strong>김정현 변호사</strong>
+											<span>AD</span>
+										</div>
+										<p>“자유로운 창작을 지원합니다.”최대길이 자유로운 창작을 지원합니다.”최대길이 자유로운 창작을 지원합니다.”최대길이 자유로운 창작을 지원합니다.”최대길이 자유로운 창작을 지원합니다.”최대길이 </p>
+									</div>
+									<div class="btn">일이삼사오육</div>
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a class="advertis_card" href="">
+									<div class="advertis_bg">
+										<img src="STATIC/img/banner/banner_index.png">
+									</div>
+								</a>
+								<a class="advertis_profile" href="">
+									<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<div class="profile_name">
+											<strong>김정현 변호사</strong>
+											<span>AD</span>
+										</div>
+									</div>
+									<div class="btn">더 알아보기</div>
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a class="advertis_card" href="">
+									<div class="advertis_bg">
+										<img src="STATIC/img/banner/banner_index.png">
+									</div>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="advertis_slide_pagination">
+						<div class="swiper-pagination"></div>
+					</div>
+				</div>
+
+				<div class="wiki_category_wrap">
+					<div class="category_title">
+						<h1 class="text_center">분야별 법률 위키, 바로 가기</h1>
+						<!-- <a href="">
+							<p>위키 작성하기</p>
+							<i class="icon icon_arrow_link"></i>
+						</a> -->
+					</div>
+					<ul class="wiki_category_list">
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_1_sm.svg">
+								</div>
+								<p>형사</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_2_sm.svg">
+								</div>
+								<p>민사</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_3_sm.svg">
+								</div>
+								<p>IT·정보<br>·방송통신</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_4_sm.svg">
+								</div>
+								<p>지식재산</p>
+							</a>
+						</li>
+
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_5_sm.svg">
+								</div>
+								<p>근로, 직업과<br> 자격</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_6_sm.svg">
+								</div>
+								<p>금융·투자<br>·외국환</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_7_sm.svg">
+								</div>
+								<p>기업과<br>소비자</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_8_sm.svg">
+								</div>
+								<p>세금</p>
+							</a>
+						</li>
+
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_9_sm.svg">
+								</div>
+								<p>농수축산과<br>동물보호</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_10_sm.svg">
+								</div>
+								<p>환경과<br>에너지</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_11_sm.svg">
+								</div>
+								<p>교통과 운송</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_12_sm.svg">
+								</div>
+								<p>국토와 건설<br>·부동산</p>
+							</a>
+						</li>
+
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_13_sm.svg">
+								</div>
+								<p>주택과<br>임대차</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_14_sm.svg">
+								</div>
+								<p>가족과 아동<br>·청소년</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_15_sm.svg">
+								</div>
+								<p>복지와 건강</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_16_sm.svg">
+								</div>
+								<p>교육·문화<br>·언론</p>
+							</a>
+						</li>
+
+
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_17_sm.svg">
+								</div>
+								<p>입찰·조달<br>·R&D</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_18_sm.svg">
+								</div>
+								<p>행정과 안전</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_19_sm.svg">
+								</div>
+								<p>외교통상·<br>국적·출입국</p>
+							</a>
+						</li>
+						<li>
+							<a href="">
+								<div class="category_sm_icon">
+									<img src="STATIC/img/icon/sm/icon_20_sm.svg">
+								</div>
+								<p>국가와<br>민주주의</p>
+							</a>
+						</li>
+					</ul>
+				</div>
+				<hr class="line_hr">
+				<div class="wiki_category_wrap">
+					<!-- hot -->
+					<div class="hot_content g_20">
+						<div class="hot_content_list">
+							<div class="hot_content_label">Hot 클릭! 콘텐츠</div>
+							<div class="hot_content_rolling">
+								<ul>
+									<li>
+										<a href="">
+											<span class="badge">위키</span>
+											<p>자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										</a>
+									</li>
+									<li>
+										<a href="">
+											<span class="badge">위키</span>
+											<p>자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										</a>
+									</li>
+									<li>
+										<a href="">
+											<span class="badge">위키</span>
+											<p>자동차관리법위반죄 자동차 튜닝은 합법인가?</p>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<div class="hot_content_list">
+							<div class="hot_content_label">Hot 클릭! 전문가</div>
+							<div class="hot_content_rolling">
+								<ul>
+									<li>
+										<a href="">
+											<div class="profile_sm_thumb" data-tooltip-content="고길동">
+												<img src="STATIC/img/profile/dump.png">
+											</div>
+											<p>자김경환 변호사</p>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<!-- hot // -->
+				</div>
+				<hr class="line_hr">
+				<div class="wiki_category_wrap">
+					<div class="category_title">
+						<h1 class="text_center">
+							<p>새로 나온 위키, 지금 읽기</p>
+							<button type="button" title="툴팁" onclick="tooltip('#tooltip01')">
+								<i class="icon icon_info"></i>
+							</button>
+						</h1>
+						<a href="">
+							<p>다른 위키 더 보기</p>
+							<i class="icon icon_refresh"></i>
+						</a>
+					</div>
+					<ul class="category_bbs_list">
+						<li>
+							<a href="">
+								<div class="category_bbs_subject">
+									<p class="els2">소프트웨어 감사를 거절하면 SW사용계약이 해지될까? - 주된 의무와 부수적 의무의 구별</p>
+									<i class="icon icon_arrow_link"></i>
+								</div> 
+								<div class="category_bbs_prev">
+									<p class="els2">
+										계약을 체결하면 계약에서 정한 여러 가지 의무가 발생하게 된다. 그 중에는 계약의 핵심이 되는 중요한 의무도 있고, 부수적으로 규정되는 자잘한 의무들도 있기 마련이다. 
+									</p>
+								</div>
+							</a>
+						</li>
+						<li>
+							<a href="" class="category_bbs_subject">
+								<p>적법절차와 배제법칙</p>
+								<span>2025. 1. 6.</span>
+							</a>
+						</li>
+						<li>
+							<a href="" class="category_bbs_subject">
+								<p>민감정보 처리 관련 의무 위반시 제재</p>
+								<span>2025. 1. 5.</span>
+							</a>
+						</li>
+						<li>
+							<a href="" class="category_bbs_subject">
+								<p>민감정보 공개에 대한 정보주체의 결정권(선택권) 보호항</p>
+								<span>2025. 1. 5.</span>
+							</a>
+						</li>
+					</ul>
+					<div class="category_controls">
+						<a href="" class="btn btn_primary">
+							<span>최신 위키 모두 보기</span>
+							<i class="icon icon_arrow_right_w"></i> 
+						</a>
+					</div>
+				</div>
+				<hr class="line_hr">
+				<div class="wiki_category_wrap">
+					<div class="category_title">
+						<h1 class="text_center">
+							<p>전문가의 새 인사이트, 공유받기</p>
+							<button type="button" title="툴팁" onclick="tooltip('#tooltip05')">
+								<i class="icon icon_info"></i>
+							</button>
+						</h1>
+						<a href="">
+							<p>다른 인사이트 더 보기</p>
+							<i class="icon icon_refresh"></i>
+						</a>
+					</div>
+					<article>
+						<a href="" class="insite_card">
+							<div class="insite_card_thumb">
+								<img src="STATIC/img/upload/insite_thumb.jpg">
+							</div>
+							<div class="insite_card_text">
+								<div class="insite_card_text_tit">
+									<p>크롤링(스크래핑)에 관한 법적 쟁점과 크롤링시 고려 사항</p>
+									<span>김경환 변호사</span> <span>2025. 1. 5.</span>
+								</div>
+								<div class="insite_card_text_desc">
+									<p>
+										횡재한 핍스 선장 콜럼버스가 신대륙을 발견한 뒤,&nbsp;수백 년간 스페인은 바다를 호령하며 신대륙과 식민지에서 수많은 금은보화들을 실어 날랐습니다.&nbsp;하지만,&nbsp;바다는 종종 거센 풍랑과 비바람으로 제국의 보물선들을 삼켜버렸고, 1641년 막대한 보물을 싣고 스페인으로 향하던&nbsp;600톤급의&nbsp;‘콘셉시온 호’&nbsp;역시 허리케인의
+									</p>
+								</div>
+							</div>
+						</a>
+					</article>
+					<ul class="category_bbs_list">
+						<li>
+							<a href="">
+								<div class="category_bbs_subject">
+									<p class="els2">작전</p>
+									<i class="icon icon_arrow_link"></i>
+								</div> 
+								<div class="category_bbs_prev">
+									<p class="els2">
+										계약을 체결하면 계약에서 정한 여러 가지 의무가 발생하게 된다. 그 중에는 계약의 핵심이 되는 중요한 의무도 있고, 부수적으로 규정되는 자잘한 의무들도 있기 마련이다. 
+									</p>
+								</div>
+							</a>
+						</li>
+						<li>
+							<a href="" class="category_bbs_subject">
+								<p>가(家)와 부(富)의 대물림</p>
+								<i class="icon icon_arrow_link"></i>
+							</a>
+						</li>
+						<li>
+							<a href="" class="category_bbs_subject">
+								<p>[넾툰 1화] 세계가 변했다. 알을 깨고 나온 우리</p>
+								<i class="icon icon_arrow_link"></i>
+							</a>
+						</li>
+						<li>
+							<a href="" class="category_bbs_subject">
+								<p>크롤링(스크래핑)에 관한 법적 쟁점과 크롤링시 고려 사항</p>
+								<i class="icon icon_arrow_link"></i>
+							</a>
+						</li>
+					</ul>
+					<div class="category_controls">
+						<a href="" class="btn btn_primary">
+							<span>인사이트 바로가기</span>
+							<i class="icon icon_arrow_right_w"></i> 
+						</a>
+					</div>
+				</div>
+				<hr class="line_hr">
+				<div class="wiki_category_wrap">
+					<div class="induce_wrap">
+						<div class="induce_banner induce_wiki">
+							<div class="induce_banner_img">
+								<img src="STATIC/img/banner/induce_img_01.png">
+							</div>
+							<div class="induce_banner_text">
+								<h3>나도 위키 작성하기</h3>
+								<p>
+									잠재고객에게 변호사님의 글이 가장 먼저 닿는 지름길,네플라에 변호사님의 전문성을 남겨보세요.
+								</p>
+								<div class="induce_btn_area"> 
+									<a href="">
+										<p>회원가입</p>
+									</a>
+									<a href="">
+										<p>로그인</p>
+									</a>
+								</div>
+							</div>
+						</div>
+						<div class="induce_banner induce_law">
+							<div class="induce_banner_img">
+								<img src="STATIC/img/banner/induce_img_02.png">
+							</div>
+							<div class="induce_banner_text">
+								<h3>네플라, 100% 활용하는 법</h3>
+								<p>
+									SEO, AIEO 최적화 된 네플라를 더 잘 활용 할 수<br>
+									있도록 네플라 이용가이드가 도와 드립니다.
+								</p>
+								<div class="induce_btn_area"> 
+									<a href="">
+										<p>네플라 시작 가이드 바로가기</p>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<hr class="line_hr">
+				<div class="wiki_banner_slide">
+					<div class="category_title">
+						<h1 class="text_center">
+							<p>오늘의 위키 모아보기</p>
+							<button type="button" title="툴팁" onclick="tooltip('#tooltip02')">
+								<i class="icon icon_info"></i>
+							</button>
+						</h1>
+					</div>
+					<div class="swiper-container" id="swiper_coverflow2">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/wiki_today_01.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/wiki_today_02.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/wiki_today_03.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/wiki_today_04.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/wiki_today_05.png"></a>
+							</div>
+							<div class="swiper-slide">
+								<a href=""><img src="STATIC/img/banner/wiki_today_06.png"></a>
+							</div>
+						</div>
+						<!-- <div class="swiper-pagination"></div> -->
+					</div>
+				</div>
+				<hr class="line_hr">
+				<div class="wiki_category_wrap">
+					<div class="category_law_list">
+						<div class="category_title">
+							<h1 class="text_center">
+								<p>최근 추가된 판례, 정독하기</p>
+								<button type="button" title="툴팁" onclick="tooltip('#tooltip03')">
+									<i class="icon icon_info"></i>
+								</button>
+							</h1>
+							<a href="">
+								<p>다른 판례 더보기</p>
+								<i class="icon icon_refresh"></i>
+							</a>
+						</div>
+						<ul>
+							<li>
+								<a href="">
+									<p>대법원 2022. 12. 22. 선고 2020도16420 전원합의체 판결 [사기·전자금융거래법위반·교통사고처리특례법위반(치상)·도로교통법위반(무면허운전)·도로교통법위반(음주운전)]</p>
+									<span>2025. 1. 6.</span>
+									<i class="icon icon_arrow_link"></i>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p>대법원 2022. 12. 22. 선고</p>
+									<span>2025. 1. 6.</span>
+									<i class="icon icon_arrow_link"></i>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p>대법원 2022. 12. 22. 선고 2020도16420 전원합의체 판결 [사기·전자금융거래법위반·교통사고처리특례법위반(치상)·도로교통법위반(무면허운전)·도로교통법위반(음주운전)]</p>
+									<span>2025. 1. 6.</span>
+									<i class="icon icon_arrow_link"></i>
+								</a>
+							</li>
+						</ul>
+						<div class="category_controls">
+							<a href="" class="btn btn_primary">
+								<span>판례 바로가기</span>
+								<i class="icon icon_arrow_right_w"></i> 
+							</a>
+						</div>
+					</div>
+				</div>
+				<hr class="line_hr">
+				<div class="wiki_category_wrap">
+					<div class="category_law_list">
+						<div class="category_title">
+							<h1 class="text_center">
+								<p>최근 개정된 법령, 정독하기</p>
+								<button type="button" title="툴팁" onclick="tooltip('#tooltip04')">
+									<i class="icon icon_info"></i>
+								</button>
+							</h1>
+							<a href="">
+								<p>다른 법령 더보기</p>
+								<i class="icon icon_refresh"></i>
+							</a>
+						</div>
+						<ul>
+							<li>
+								<a href="">
+									<p>대법원 2022. 12. 22. 선고 2020도16420 전원합의체 판결 [사기·전자금융거래법위반·교통사고처리특례법위반(치상)·도로교통법위반(무면허운전)·도로교통법위반(음주운전)]</p>
+									<span>2025. 1. 6.</span>
+									<i class="icon icon_arrow_link"></i>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p>대법원 2022. 12. 22. 선고</p>
+									<span>2025. 1. 6.</span>
+									<i class="icon icon_arrow_link"></i>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p>대법원 2022. 12. 22. 선고 2020도16420 전원합의체 판결 [사기·전자금융거래법위반·교통사고처리특례법위반(치상)·도로교통법위반(무면허운전)·도로교통법위반(음주운전)]</p>
+									<span>2025. 1. 6.</span>
+									<i class="icon icon_arrow_link"></i>
+								</a>
+							</li>
+						</ul>
+						<div class="category_controls">
+							<a href="" class="btn btn_primary">
+								<span>법령 바로가기</span>
+								<i class="icon icon_arrow_right_w"></i> 
+							</a>
+						</div>
+					</div>
+				</div>
+				<hr class="line_hr">
+				<div class="magazine_slide">
+					<div class="swiper-container">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<a href="">
+									<img src="STATIC/img/banner/magazine_05.png" alt="이미지 설명">
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a href="">
+									<img src="STATIC/img/banner/magazine_01.png" alt="이미지 설명">
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a href="">
+									<img src="STATIC/img/banner/magazine_02.png" alt="이미지 설명">
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a href="">
+									<img src="STATIC/img/banner/magazine_03.png" alt="이미지 설명">
+								</a>
+							</div>
+							<div class="swiper-slide">
+								<a href="">
+									<img src="STATIC/img/banner/magazine_04.png" alt="이미지 설명">
+								</a>
+							</div>
+						</div>
+						<div class="swiper-pagination"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- floating -->
+		<div class="floating_wrap">
+			<ul class="floating_menu">
+				<li>
+					<div class="floating_btn" title="페이지업" id="pageUp">
+						<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+					</div>
+				</li>
+				<li>
+					<div class="floating_btn" title="페이지다운" id="pageDown">
+						<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+					</div>
+				</li>
+			</ul>
+		</div>
+		<!-- floating // -->
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" title="카카오톡"><i class="icon icon_24 icon-social-04"></i></a></li>
+				<li><a href="" title="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" title="트위터X"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" title="링크드인"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">개인정보처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">광고문의</a></li>
+							<li><a href="">뉴스레터 구독신청</a></li>
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">상담 신청하기</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<address>
+								<span>대표 : 최주선(겸직허가 완료)</span> | <span>사업자등록번호 : 317-86-01949</span>| 
+								<span>문의 : <a class="underline" href="mailto:info@nepla.ai">info@nepla.ai</a></span>| 
+								<span>주소 : 서울특별시 강남구 테헤란로134 11층</span>| 
+								<span>대표전화:<a href="tel:02-555-3282">02-555-3282</a></span>| 
+								<span>통신판매업신고번호:2019-서울영등포-0298호</span>
+							</address>
+							<ul>
+								<li>
+									네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+								</li>
+								<li>
+									네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+								</li>
+							</ul>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- 툴팁 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="tooltip01">
+	    	<div class="modal-tooltip">
+	    		<div class="modal-body">
+					<p class="text_center">실시간 업데이트되는 최신 위키입니다.</p>
+					<div class="btn_area">
+						<button class="btn cancel">확인 <i class="icon icon_arrow_right_g"></i></button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="tooltip02">
+	    	<div class="modal-tooltip">
+	    		<div class="modal-body">
+					<p class="text_center">실시간 업데이트되는 최신 위키입니다.</p>
+					<div class="btn_area">
+						<button class="btn cancel">확인 <i class="icon icon_arrow_right_g"></i></button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="tooltip03">
+	    	<div class="modal-tooltip">
+	    		<div class="modal-body">
+					<p class="text_center">매일 업데이트되는 최신 판례입니다. </p>
+					<div class="btn_area">
+						<button class="btn cancel">확인 <i class="icon icon_arrow_right_g"></i></button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	     <div class="modal-content" id="tooltip04">
+	    	<div class="modal-tooltip">
+	    		<div class="modal-body">
+					<p class="text_center">매일 업데이트되는 최신 법령입니다. </p>
+					<div class="btn_area">
+						<button class="btn cancel">확인 <i class="icon icon_arrow_right_g"></i></button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	     <div class="modal-content" id="tooltip05">
+	    	<div class="modal-tooltip">
+	    		<div class="modal-body">
+					<p class="text_center">지난 7일 조회수가 가장 많은 자유글입니다. </p>
+					<div class="btn_area">
+						<button class="btn cancel">확인 <i class="icon icon_arrow_right_g"></i></button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<script type="text/javascript">
+		let tooltip = (target) => {
+			modalDialog.confirm(target, function (res) {
+
+	        });
+		}
+	</script>
+	<!-- 툴팁 // -->
+
+	<!-- bottom sheet  -->
+	<div class="bottomSheet-container" aria-hidden="true">
+        <div class="overlay"></div>
+        <div class="bottomSheet">
+            <div class="bs_head">
+                <div class="bs_dragable"></div>
+            </div>
+            <div class="bs_header">
+            	<h4>신지윤 변호사</h4>
+            </div>
+            <div class="bs_content">
+                <ul class="login_menu">
+                	<li>
+                		<a href="">
+                			<p>신지윤 변호사의 네스트로 바로가기</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                	<li>
+                		<a href="">
+                			<p>로그아웃</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                </ul>
+            </div>
+            <div class="bs_btn_area">
+            	<button type="button" class="btn cancel">취소</button>
+            </div>
+        </div>
+    </div>
+    <!-- bottom sheet // -->
+
+    <!-- bottom sheet js -->
+	<script type="text/javascript">
+		const botSheet = new bottomSheetJS();
+        let login_profile = document.querySelector('.login_profile');
+        let clsoeBtn = document.querySelector('.bs_btn_area .cancel');
+        login_profile.addEventListener('click', function() {
+        	if(botSheet.target.getAttribute('aria-hidden') == 'true'){
+	        	botSheet.open();
+        	} else {
+	        	botSheet.close();
+        	}
+        });
+
+        clsoeBtn.addEventListener('click', function() {
+        	botSheet.close();
+        });
+	</script>
+	<!-- bottom sheet js // -->
+
+	<script type="text/javascript">
+		// rolling effect
+		function rollingAnimate(target, timer){
+			let index = 0;
+			let ul = target.querySelector('ul');
+			let children = target.querySelectorAll('li')
+			let heigth = children[0].clientHeight;
+
+			ul.style.cssText = 'transition: all 0s; -webkit-transition: all 0s; transform: translate3d(0,0,0); -webkit-transform: translate3d(0,0,0);';
+			let interval = setInterval(function(){
+				let clone = ul.querySelectorAll('li')[0].cloneNode(true);
+				ul.append(clone);
+				ul.style.cssText = `transform: translate3d(0,-${heigth}px,0); -webkit-transform: translate3d(0,-${heigth}px,0);`;
+
+				setTimeout( function(){
+					ul.querySelectorAll('li')[0].remove();
+					ul.style.cssText = 'transition: all 0s; -webkit-transition: all 0s; transform: translate3d(0,0,0); -webkit-transform: translate3d(0,0,0);';
+				},	1000);
+			}, timer);
+			return interval;
+		}
+		let rolling_list = document.querySelectorAll('.hot_content_rolling');
+		let rolling_interval = []
+		for(target of rolling_list){
+			rolling_interval.push(rollingAnimate(target, 3000));
+		}
+	</script>
+
+	<script type="text/javascript">
+		var coverflow_swiper = new Swiper('#swiper_coverflow', {
+			// spaceBetween: 280,
+			observer: true,
+			observeParents: true,
+			loop: true,
+			// centeredSlides: true,
+			paginationClickable: true,
+	        slidesPerView: "auto",
+			effect: 'coverflow',
+			coverflowEffect: {
+		        rotate: 0,
+		        stretch: 10,
+		        depth: 100,
+		        modifier: 1,
+		        slideShadows: false,
+		    },
+		    pagination: {
+				el: ".coverflow_banner .swiper-pagination",
+	    		clickable: true,
+			},
+	    })
+
+	    var coverflow_swiper2 = new Swiper('#swiper_coverflow2', {
+			// spaceBetween: 280,
+			observer: true,
+			observeParents: true,
+			loop: true,
+			// centeredSlides: true,
+			paginationClickable: true,
+	        slidesPerView: "auto",
+			effect: 'coverflow',
+			coverflowEffect: {
+		        rotate: 0,
+		        stretch: 10,
+		        depth: 100,
+		        modifier: 1,
+		        slideShadows: false,
+		    },
+	    })
+	</script>
+	<script type="text/javascript">
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search_clear_btn');
+		const autocomplete = document.querySelector('.search_autocomplete');
+
+
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+			autocomplete.hidden = true;
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+
+			let keyword = e.target.value;
+
+			if(keyword.length > 0){
+				autocomplete.hidden = false;
+			}
+        });
+        searchField.addEventListener('focusout', function(e){
+        	let keyword = e.target.value;
+			if(keyword.length == 0){
+				autocomplete.hidden = true;
+			}
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+		(function(){
+			for(const target of autocomplete.querySelectorAll('.remove')){
+				target.addEventListener('click', function(e) {
+					target.closest('li').remove();
+				});
+			}
+		})();
+	</script>
+
+	<script type="text/javascript">
+		// advertis slide 
+		var advertis_swiper = new Swiper('.advertis_card_slide .swiper-container', {
+	        slidesPerView: "auto",
+			spaceBetween: 0,
+			observer: true,
+			observeParents: true,
+			loop: true,
+			autoplay: {
+				delay: 6000,
+			},
+			pagination: {
+				el: ".advertis_card_slide .swiper-pagination",
+	    		clickable: true,
+			},
+	    })
+	</script>
+
+	<script type="text/javascript">
+		// 헤더 드롭다운 메뉴 열기/닫기
+		const headerGnbBtn = document.getElementById('headerGnbBtn');
+		const headerGnbClose = document.querySelector('.header_gnb_close');
+		const headerGnbMenu = document.querySelector('.header_gnb_wrap');
+		headerGnbBtn.addEventListener('click', function(e){
+			headerGnbMenu.classList.toggle('open');
+		});
+		headerGnbClose.addEventListener('click', function(e){
+			headerGnbMenu.classList.toggle('open');
+		});
+		headerGnbMenu.addEventListener('click', function(e){
+			if(event.target === headerGnbMenu){
+				headerGnbMenu.classList.toggle('open');
+			}
+		});
+
+		document.addEventListener("DOMContentLoaded", function () {
+			const header_titles = document.querySelectorAll(".header_gnb_title");
+			header_titles.forEach(function (title) {
+				const parentLi = title.closest("li");
+				const depthMenu = parentLi.querySelector(".header_gnb_depth");
+				if (depthMenu) {
+					title.addEventListener("click", function () {
+						const isOpen = depthMenu.classList.contains("active");
+						document.querySelectorAll(".header_gnb_depth.active").forEach(function (openMenu) {
+							if (openMenu !== depthMenu) {
+								openMenu.classList.remove("active");
+							}
+						});
+						title.classList.toggle("active", !isOpen)
+						depthMenu.classList.toggle("active", !isOpen);
+					});
+				}
+			});
+		});
+
+		// 헤더 광고 
+		const headerAdv = new Swiper('#headerAdvSwiper', {
+			effect: 'fade',
+			slidesPerView: 1,
+			spaceBetween: 0,
+			observer: true,
+			observeParents: true,
+			loop: true,
+			autoplay : {
+				delay : 5000,
+			},
+			navigation: {
+				nextEl: ".swiper-button-next",
+				prevEl: ".swiper-button-prev",
+			},
+	    })
+
+	    const headerAdvRemove = document.getElementById('headerAdvRemove');
+	    headerAdvRemove.addEventListener('click', function(e){
+			headerAdvRemove.closest('.fixed-adv').remove();
+		});
+
+
+	    // 소식 메거진
+		var magazine_swiper = new Swiper('.magazine_slide .swiper-container', {
+			observer: true,
+			observeParents: true,
+	        slidesPerView: 1,
+			spaceBetween: 0,
+		  	pagination: {
+				el: ".magazine_slide .swiper-pagination",
+			},
+	    })
+
+	    console.log(Swiper.version);
+	</script>
+</body>
+</html>

@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li class="active"><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+						<li>
+							<a href="">경선</a>
+							<span class="ball"></span>
+						</li>
+					</ul>
+					<div class="hd-right">
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+
+		<div class="vh-content-wrap">
+			<div class="case_detail_head">
+				<div class="case_detail_tracker">
+					<div class="case_detail_title">
+						<h3 class="case_title_h3">대법원 2021. 3. 18. 선고 2018다253444 전원합의체 판결</h3>
+						<div class="wiki_control">
+							<button type="button" id="edit_menu_button">
+								<i class="icon icon_etc_g"></i>
+							</button>
+						</div>
+					</div>
+					<div class="case_detail_title_sub">
+						[상표권침해금지등] <선출원 등록상표와 유사한 후출원 등록상표의 사용이 선출원 등록상표권에 대한 침해에 해당하는지 여부가 문제된 사건>
+					</div>
+				</div>
+			</div>
+			<div class="case_detail_content">
+				<div class="case_detail_empty">
+					<p>판례 정보가 없습니다.</p>
+				</div>
+			</div>
+
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="메뉴" id="pageMenu">
+							<img src="STATIC/img/icon/common/icon-bugger.svg" alt="메뉴">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" title="카카오톡"><i class="icon icon_24 icon-social-04"></i></a></li>
+				<li><a href="" title="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" title="트위터X"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" title="링크드인"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">개인정보처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선(겸직허가 완료)</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 : <a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 11층</span>
+							</div>
+							<ul>
+								<li>
+									네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+								</li>
+								<li>
+									네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+								</li>
+							</ul>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<script type="text/javascript">
+		const scrollTracker = (target) => {
+			let tracker = document.querySelector(target);
+			let trak_offset = tracker.clientHeight;
+
+			tracker.parentElement.style = `height: ${tracker.clientHeight}px`;
+
+			window.addEventListener('scroll', function() {
+				if (window.scrollY > trak_offset) {
+					tracker.classList.add('scrollDown')
+				} else {
+					tracker.classList.remove('scrollDown')
+				}
+			});
+		}
+
+		scrollTracker('.case_detail_tracker');
+	</script>
+
+	<!-- 더보기-->
+	<div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal-editMenu">
+	    	<div class="modal-confirm">
+	    		<div class="modal-body">
+	    			<div class="modal_edit_menu">
+						<h4 class="text_center">더보기</h4>
+	    				<ul class="modal_list_menu">
+							<li><button type="button">링크 복사하기</button></li></li>
+	    				</ul>
+	    				<div class="btn_area">
+							<div class="btn cancel">취소</div>
+						</div>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- 더보기 // -->
+	<script type="text/javascript">
+		_showModal('#edit_menu_button', '#modal-editMenu', function(){
+
+		});
+	</script>
+
+	<div class="law_filter_wrap">
+		<div class="law_filter">
+			<div class="law_filter_head">
+				<ul class="content_tab">
+					<li class="active" role="tab" id="option" aria-selected="true">목차</li>
+					<li id="history" role="tab" aria-selected="false">연혁</li>
+				</ul>
+			</div>
+			<div class="law_filter_panel" role="tabpanel" aria-labelledby="option">
+				<ul class="law_filter_tab">
+					<li class="active" data-tabid="본문"><p>본문</p></li>
+					<li data-tabid="부칙"><p>부칙</p></li>
+					<li data-tabid="별표"><p>별표</p></li>
+					<li data-tabid="서식"><p>서식</p></li>
+				</ul>
+				<div class="law_filter_list">
+					<ul data-panel="본문">
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제1편 총칙</p>
+							</div>
+							<ul class="law_filter_depth">
+								<li>
+									<div class="law_filter_option" data-tooltip-content="제1편 총칙">
+										<p>제1편 총칙</p>
+									</div>
+								</li>
+								<li>
+									<div class="law_filter_option" data-tooltip-content="제2편 총칙">
+										<p>제2편 총칙</p>
+									</div>
+								</li>
+								<li>
+									<div class="law_filter_option"  data-tooltip-content="제374조(특정물인도채무자의 선관의무관련자료 입니다.)">
+										<p>제374조(특정물인도채무자의 선관의무관련자료 입니다.)</p>
+									</div>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제2편 총칙</p>
+							</div>
+							<ul class="law_filter_depth">
+								<li>
+									<div class="law_filter_option">
+										<p>제1편 총칙</p>
+									</div>
+								</li>
+								<li>
+									<div class="law_filter_option">
+										<p>제2편 총칙</p>
+									</div>
+								</li>
+								<li>
+									<div class="law_filter_option">
+										<p>제3편 총칙</p>
+									</div>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제3편 총칙</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제1편 총칙</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제1편 총칙</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제1편 총칙</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제1편 총칙</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제1편 총칙</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<i class="icon icon_arrow_right_g"></i>
+								<p>제1편 총칙</p>
+							</div>
+						</li>
+					</ul>
+
+					<ul data-panel="부칙" hidden>
+						<li>
+							<div class="law_filter_option" data-tooltip-content="<법률 제8393호, 2007. 4. 27.>">
+								<p><법률 제8393호, 2007. 4. 27. 법률 제8393호, 2007. 4. 27.></p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p><법률 제8392호, 2007. 4. 27.></p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p><법률 제8392호, 2007. 4. 27.></p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p><법률 제8392호, 2007. 4. 27.></p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p><법률 제8392호, 2007. 4. 27.></p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p><법률 제8392호, 2007. 4. 27.></p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p><법률 제8392호, 2007. 4. 27.></p>
+							</div>
+						</li>
+					</ul>
+
+					<ul data-panel="별표" hidden>
+						<li>
+							<div class="law_filter_option" data-tooltip-content="[별표 1] 삭제">
+								<p>[별표 1] 삭제</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>[별표 2] 정근수당 지급 구분표(제7조제1항 관련)</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>[별표 2] 정근수당 지급 구분표(제7조제1항 관련)</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>[별표 2] 정근수당 지급 구분표(제7조제1항 관련)</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>[별표 2] 정근수당 지급 구분표(제7조제1항 관련)</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>[별표 2] 정근수당 지급 구분표(제7조제1항 관련)</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>[별표 2] 정근수당 지급 구분표(제7조제1항 관련)</p>
+							</div>
+						</li>
+					</ul>
+
+					<ul data-panel="서식" hidden>
+						<li>
+							<div class="law_filter_option" data-tooltip-content="[서식 1] 정보 조회 요청서">
+								<p>[서식 1] 정보 조회 요청서</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>[서식 2의3] (저작물, 실연, 음반, 방송 데이터 베이스)이용 승인신청서</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>서식 1] 정보</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>서식 1] 정보</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>서식 1] 정보</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>서식 1] 정보</p>
+							</div>
+						</li>
+						<li>
+							<div class="law_filter_option">
+								<p>서식 1] 정보</p>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="law_filter_panel" role="tabpanel" aria-labelledby="history" hidden>
+				<div class="law_filter_list">
+					<ul>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_mint">시행예정</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_blue">현행</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+						<li class="law_history_option">
+							<div class="law_history_top">
+								<p>[시행예정 2026. 1. 1.] </p>
+								<span class="wiki_badge badge_gray">연혁</span>
+							</div>
+							<p>[법률 제 20432호 2024.09.20. 일부개정]</p>
+						</li>
+					</ul>
+
+					<div class="law_filter_empty" hidden>
+						<p>연혁이 없습니다.</p>
+					</div> 
+				</div>
+			</div>
+			<div class="law_filter_control">
+				<button type="button" class="btn btn_bd btn_white" id="cancel">닫기</button>
+				<button type="button" class="btn btn_primary" id="sumibt">이동</button>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">
+		let tooltip = document.querySelectorAll('[data-tooltip-content]');
+		for(target of tooltip){
+			let content = target.dataset.tooltipContent;
+			tippy(target, {
+				theme: "custom",
+				placement: 'bottom',
+		        followCursor: false,
+		        arrow: true,
+		        content: content,
+		    });
+		}
+
+
+		let filter = document.querySelector('.law_filter_wrap');
+		let filter_tab = filter.querySelectorAll('.law_filter_head li');
+		let filter_tab_sub = filter.querySelectorAll('.law_filter_tab li');
+		let filter_sub_panel = filter.querySelectorAll('[data-panel]');
+		let filter_option = filter.querySelectorAll('.law_filter_option');
+		let filter_history_option = filter.querySelectorAll('.law_history_option');
+
+		// 열기
+		pageMenu.addEventListener('click', function(){
+			filter.classList.add('open');
+		});
+		// 닫기
+		cancel.addEventListener('click', function(){
+			filter.classList.remove('open');
+		});
+		// 이동
+		sumibt.addEventListener('click', function(){
+			filter.classList.remove('open');
+		});
+
+
+		// 목차, 연혁
+		filter_tab.forEach( function(el){
+			el.addEventListener('click', function(){
+				for(const tab of filter_tab){
+					tab.classList.remove('active');
+				}
+				el.classList.add('active');
+
+				for(const panel of filter.querySelectorAll('.law_filter_panel')){
+					panel.hidden = true;
+				}
+				filter.querySelector(`[aria-labelledby="${el.id}"]`).hidden = false;
+				filter.querySelector('.law_filter_control .btn_primary').disabled = el.id == 'history'
+			});
+		});
+
+		// 본문, 부칙, 별표, 서식
+		filter_tab_sub.forEach( function(el, index){
+			el.addEventListener('click', function(){
+				for(const tab of filter_tab_sub){
+					tab.classList.remove('active');
+				}
+
+				for(const panel of filter_sub_panel){
+					panel.hidden = true;
+				}
+
+				filter_tab_sub[index].classList.add('active');
+				filter_sub_panel[index].hidden = false;
+			});
+		});
+
+		// option
+		filter_option.forEach( function(el){
+			el.addEventListener('click', function(){
+				let parent = el.closest('[data-panel]');
+				let depth = el.nextElementSibling;
+				if(depth){
+					el.classList.toggle('open');
+					$(depth).slideToggle(300);
+				} else {
+					for(const option of parent.querySelectorAll('.law_filter_option')){
+						option.classList.remove('active');
+					}
+					el.classList.add('active');
+				}
+			});
+		});
+
+		filter_history_option.forEach( function(el){
+			el.addEventListener('click', function(){
+				for(const option of filter_history_option){
+					option.classList.remove('active');
+				}
+				el.classList.add('active');
+			});
+		});
+	</script>
+</body>
+</html>

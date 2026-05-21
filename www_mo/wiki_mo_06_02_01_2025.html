@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li class="active"><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<button type="button" class="icon_btn"><i class="icon icon_search"></i></button>
+						<a href="" class="btn btn_primary">로그인</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="wiki_container">
+				<!-- tab -->
+				<div class="content_tab_wrap">
+					<ul class="content_tab">
+						<li>
+							<a href="">최신 위키</a>
+						</li>
+						<li class="active">
+							<a href="">전체 위키</a>
+						</li>
+					</ul>
+					<div class="search_total">
+						<i class="icon icon_doc"></i>
+						<p>오늘 새 위키 15개 (2025.1.5. 기준: 위키 15,123개)</p>
+					</div>
+				</div>
+
+				<!-- search -->
+				<div class="sub_search_wrap">
+					<div class="search_field">
+						<input placeholder="위키를 검색해보세요">
+						<div class="field-item">
+							<button title="취소" class="search_clear_btn" aria-hidden="true"></button>
+							<button title="검색" class="search_field_btn"></button>
+						</div>
+					</div>
+				</div>
+
+				<div class="wiki_filter_wrap">
+    				<div class="category-selector-wrap">
+    					<div class="category-selected" id="category_01">
+							<i class="thema_ball thema_1b"></i>
+							<span>형사</span>
+						</div>
+    				</div>
+    				<div class="category-selector-wrap">
+    					<div class="category-selected" id="category_02">
+    						<p class="category-selector-placeholder">영역 선택하기</p>
+    					</div>
+    					<div class="category-selector-menu">
+    						<ul class="category-option-list">
+    							<li class="category-option">
+    								<span>인공지능ㆍ자율주행</span>
+    							</li>
+    							<li class="category-option">
+    								<span>민사</span>
+    							</li>
+    							<li class="category-option">
+    								<span>ITㆍ정보ㆍ방송통신</span>
+    							</li>
+    							<li class="category-option">
+    								<span>지식재산ㆍ문화ㆍ언론</span>
+    							</li>
+    							<li class="category-option">
+    								<span>근로ㆍ직업ㆍ자격</span>
+    							</li>
+    							<li class="category-option">
+    								<span>금융ㆍ투자ㆍ외국환</span>
+    							</li>
+    							<li class="category-option">
+    								<span>기업ㆍ소비자</span>
+    							</li>
+    							<li class="category-option">
+    								<span>세금</span>
+    							</li>
+    							<li class="category-option">
+    								<span>농수축산ㆍ동물보호</span>
+    							</li>
+    							<li class="category-option">
+    								<span>기업ㆍ소비자</span>
+    							</li>
+    							<li class="category-option">
+    								<span>세금</span>
+    							</li>
+    							<li class="category-option">
+    								<span>농수축산ㆍ동물보호</span>
+    							</li>
+    						</ul>
+    					</div>
+    				</div>
+    				<ul class="wiki_chapter_list">
+						<li>
+							<div class="wiki_chapter">
+								<a class="wiki_chapter_row" href="">
+									<div class="wiki_chapter_title els2">
+										<span class="thema_1c">0.</span>
+										<span>개인정보ㆍ위치정보ㆍ신용정보의 작성가이드</span>
+									</div>
+									<div class="wiki_chapter_etc">
+										<span class="wiki_issue">쟁점 3개</span>
+										<span class="badge badge_new"></span>
+									</div>
+								</a>
+							</div>
+						</li>
+						<li>
+							<div class="wiki_chapter">
+								<a class="wiki_chapter_row" href="">
+									<div class="wiki_chapter_title els2">
+										<span class="thema_1c">1.</span>
+										<span>유럽연합의 인공지능 법률(EU AI ACT) 소개 두줄일 때 예시 두 줄일 때 예시 두 줄일 때 예시 두 줄일 때 예시</span>
+									</div>
+									<div class="wiki_chapter_etc">
+										<span class="wiki_issue">쟁점 3개</span>
+										<div class="badge_gradient">경선 특집</div>
+										<div class="wiki_pin"> 
+											<i class="icon icon_pin"></i>
+										</div>
+										<span class="badge badge_new"></span>
+									</div>
+								</a>
+								<button class="icon_btn"><i class="icon icon_arrow_right_g"></i></button>
+							</div>
+							<ul class="wiki_chapter_depth">
+								<li>
+									<div class="wiki_chapter">
+										<button class="icon_btn"><i class="icon icon_arrow_right_g"></i></button>
+										<a class="wiki_chapter_row" href="">
+											<div class="wiki_chapter_title els2">
+												<span class="thema_1c">1.1.</span>
+												<span>개인정보ㆍ위치정보ㆍ신용정보의 작성가이드</span>
+											</div>
+											<div class="wiki_chapter_etc">
+												<span class="wiki_issue">소쟁점 1개</span>
+												<span class="badge badge_new"></span>
+											</div>
+										</a>
+									</div>
+									<ul class="wiki_chapter_depth">
+										<li>
+											<div class="wiki_chapter">
+												<button class="icon_btn"><i class="icon icon_arrow_right_g"></i></button>
+												<a class="wiki_chapter_row" href="">
+													<div class="wiki_chapter_title els2">
+														<span class="thema_1c">1.1.1.</span>
+														<span>세목 제목 노출 두 줄일 때 예시 두 줄일 때 예시 두 줄일 때 예시 두 줄일 때 예시t Injection)</span>
+													</div>
+													<div class="wiki_chapter_etc">
+														<span class="wiki_issue">세목 1개</span>
+														<span class="badge badge_new"></span>
+													</div>
+												</a>
+											</div>
+											<ul class="wiki_chapter_depth">
+												<li>
+													<div class="wiki_chapter">
+														<a class="wiki_chapter_row wiki_chapter_child" href="">
+															<div class="wiki_chapter_title">
+																<span class="thema_1c">1.1.1.1.</span>
+																<span>세목 제목 노출</span>
+															</div>
+														</a>
+													</div>
+												</li>
+											</ul>
+										</li>
+									</ul>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<div class="wiki_chapter">
+								<a class="wiki_chapter_row" href="">
+									<div class="wiki_chapter_title els2">
+										<span class="thema_1c">2.</span>
+										<span>개인정보ㆍ위치정보ㆍ신용정보의 작성가이드</span>
+									</div>
+									<div class="wiki_chapter_etc">
+										<span class="wiki_issue">쟁점 3개</span>
+										<div class="badge_gradient">대선 특집</div>
+										<div class="wiki_pin"> 
+											<i class="icon icon_pin"></i>
+										</div>
+										<span class="badge badge_new"></span>
+									</div>
+								</a>
+								<button class="icon_btn"><i class="icon icon_arrow_right_g"></i></button>
+							</div>
+						</li>
+					</ul>
+    			</div>
+			</div>
+			
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+
+		<div class="vh-foooter-wrap">
+			<ul class="footer-social-list">
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+				<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+			</ul>
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<ul class="ft-company-gnb">
+							<li><a href="">이용약관</a></li>
+							<li><a href="">개인정보처리방침</a></li>
+							<li><a href="">공지사항</a></li>
+							<li><a href="">고객센터</a></li>
+						</ul>
+						<div class="ft-company-info">
+							<div class="ft-info-tit">네플라 주식회사</div>
+							<div>
+								<span>대표 : 최주선(겸직허가 완료)</span> | <span>사업자등록번호 : 317-86-01949</span>
+								<span> 문의 : <a href="mailto:info@nepla.ai">info@nepla.ai</a></span> | <span>주소 : 서울특별시 강남구 테헤란로134 11층</span>
+							</div>
+							<ul>
+								<li>
+									네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. 회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+								</li>
+								<li>
+									네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+								</li>
+							</ul>
+						</div>
+						<div class="ft-company-tit">
+							<a class="ft-logo" href="">
+								<img src="STATIC/img/logo/logo_gray.svg">
+							</a>
+							<div class="ft-copyright">COPYRIGHT© NEPLA Co., Ltd. ALL RIGHTS RESERVED.</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- modal -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+		<div class="modal-content" id="category_01_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">분야 목록</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap open" data-selector="category_01">
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+	    							<li class="category-option selected">
+	    								<i class="thema_ball thema_1b"></i>
+	    								<span>형사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_2b"></i>
+	    								<span>민사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_3b"></i>
+	    								<span>ITㆍ정보ㆍ방송통신</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_4b"></i>
+	    								<span>지식재산ㆍ문화ㆍ언론</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_5b"></i>
+	    								<span>근로ㆍ직업ㆍ자격</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_6b"></i>
+	    								<span>금융ㆍ투자ㆍ외국환</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_7b"></i>
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_8b"></i>
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_9b"></i>
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_7b"></i>
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_8b"></i>
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_9b"></i>
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn btn_bd cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="category_02_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">영역 목록</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap open" data-selector="category_02">
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+	    							<li class="category-option">
+	    								<span>인공지능ㆍ자율주행</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>민사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>ITㆍ정보ㆍ방송통신</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>지식재산ㆍ문화ㆍ언론</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>근로ㆍ직업ㆍ자격</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>금융ㆍ투자ㆍ외국환</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn btn_bd cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	</div>
+	<script type="text/javascript">
+
+		function optionSelected(e){
+			let target = e.currentTarget.closest('.category-selector-wrap').dataset.selector;
+			let selected = document.querySelector('#'+target);
+			let option = e.currentTarget.innerHTML;
+			siblingsRemove(e.currentTarget, 'selected');
+			selected.innerHTML = option;
+			modalDialog.close(e.currentTarget);
+		}
+		
+		let categorySelect = document.querySelectorAll('.category-selected');
+		let categoryOption = document.querySelectorAll('.category-option');
+		for(const option of categoryOption){
+			option.addEventListener('click', function(e){
+				e.preventDefault();
+				optionSelected(e);
+			});
+		}
+
+		let categroy_wiki_list = document.querySelectorAll('.categroy-wiki-list li');
+		for(const menu of categroy_wiki_list){
+			menu.addEventListener('click', function(e){
+				siblingsRemove(menu, 'selected');
+			});
+		}
+
+		// 위키 메뉴
+		_showModal('#category_01', '#category_01_modal', null)
+		_showModal('#category_02', '#category_02_modal', null)
+
+
+
+	</script>
+
+	<script type="text/javascript">
+		// wiki_chapter
+		let wikiChapter = document.querySelectorAll('.wiki_chapter');
+		(function(){
+			for(const chapter of wikiChapter){
+				chapter.addEventListener('click', function(e){
+					chapter.classList.toggle('open');
+				})
+			}
+		})();
+	</script>
+	<script type="text/javascript">
+		const searchField = document.querySelector('.search_field input');
+		const searchClearBtn = document.querySelector('.search_clear_btn');
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchClearToggle(e);
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+	</script>
+</body>
+</html>

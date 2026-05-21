@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<!-- <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script> -->
+	<!-- <script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script> -->
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_ai.svg" alt="로고">
+					</a>
+					<div class="hd-right">
+						<a href="" target="">
+							<i class="icon icon_pen icon-24"></i>
+							<span>새 채팅</span>
+						</a>
+						<a href="" target="">
+							<i class="icon icon_gear icon-24"></i>
+							<span>내 정보 관리</span>
+						</a>
+						<a href="" target="">
+							<i class="icon icon_signout icon-24"></i>
+							<span>로그아웃</span>
+						</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+
+		<div class="vh-content-wrap">
+			
+		</div>
+	</div>
+
+	<!-- 회원 전용 -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="modal01">
+	    	<div class="modal-alert">
+	    		<div class="modal-body">
+	    			<div class="modal-title">
+						<h1>회원 전용 서비스입니다.</h1>
+	    			</div>
+					<ul class="modal-disc">
+						<li>로그인 이후 이용 가능합니다.</li>
+						<li>회원이 아니신 경우 로그인 화면에서 [회원가입]을 이후 이용 가능합니다.</li>
+					</ul>
+					<div class="modal-controls">
+						<button type="button" class="modal-button modal-button-cancel">아니요</button>
+						<button type="button"  class="modal-button modal-button-submit">로그인 하기</button>
+					</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	<script type="text/javascript">
+		modal.confirm('#modal01', function(result) {
+		    if (result) {
+		        console.log("Confirmed!");
+		    }
+		});
+    </script>
+	<!-- 회원 전용 -->
+</body>
+</html>

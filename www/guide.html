@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/sub.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-content-wrap">
+			<div class="vertical_container">
+				<div class="sub_header">
+					<a href="" alt="홈으로"><img src="STATIC/img/logo/logo.png"></a>
+				</div>
+				<div class="sub_content_wrap">
+					<div class="sub_content pd30">
+						<div class="sub_content_tit"><h1>네플라 이용가이드</h1></div>
+						<div class="sub_content_tool">
+							<div class="category-tab-container" id="category_tab">
+								<ul class="category-tab-wrapper">
+									<li><div class="category-tab active" data-category_index="04">홈</div></li>
+									<li><div class="category-tab" data-category_index="04">회원가입</div></li>
+									<li><div class="category-tab" data-category_index="04">네플라 위키</div></li>
+									<li><div class="category-tab" data-category_index="04">판례 찾기</div></li>
+									<li><div class="category-tab" data-category_index="04">법령 찾기</div></li>
+									<li><div class="category-tab" data-category_index="04">nest</div></li>
+									<li><div class="category-tab" data-category_index="04">통합검색</div></li>
+									<li><div class="category-tab" data-category_index="04">광고문의</div></li>
+								</ul>
+							</div>
+						</div>
+						<div class="nepla_guide_containre">
+							<div class="nepla_guide_row">
+								<div class="nepla_guide_alert">
+									<div class="guide_alert_tit">베타테스터가 처음인 분들을 위한 <b>네플라 이용가이드</b></div>
+									<a href="" class="link_btn" title="홈으로">
+										<span>베타테스트용 이용가이드-홈</span>
+										<i class="icon icon_clip"></i>
+									</a>
+									<div class="guide_alert_desc">
+										<pre>
+											본 이용 가이드는 베타테스터 전용으로 만들었습니다.
+											그래서 실제 개발 할 때 쓰이는 기능 및 테스트 용어를 사용했습니다.
+											또한 재미있는 테스트를 위해 여러 피드백 예시를 함께 담았습니다.
+											모두가 자주 찾고 좋아하는 서비스를 같이 만들어갑시다.
+											- 네플라 개발팀 -
+										</pre>
+									</div>
+								</div>
+							</div>
+							<div class="nepla_guide_row">
+								<div class="nepla_guide_title">
+									<p class="primary">홈</p>
+									<h1 class="primary">기능 소개</h1>
+								</div>
+								<div class="nepla_guide_content">
+									<div class="nepla_guide_img">
+										<img src="STATIC/img/guide/home_01.png">
+									</div>
+									<div class="nepla_guide_caption">
+										<table class="nepla_guide_table">
+											<tbody>
+												<tr>
+													<th class="red">
+														<span class="table_num">1</span>
+														<span>GNB</span>
+													</th>
+													<td>
+														<p>Global Navigation Bar의 약자, 웹사이트 상단에 항상 나오는 내비게이션 바</p>
+														<p class="gray medium text12">＠서비스 메뉴(네플라 위키, 판례 찾기, 법령 찾기)와 전문가 등록, 로그인 버튼이 있다.</p>
+													</td>
+												</tr>
+												<tr>
+													<th class="red">
+														<span class="table_num">2</span>
+														<span>통합검색</span>
+													</th>
+													<td>
+														<p>전체 서비스 내용을 모두 검색할 수 있는 창. 위키, 판례, 법령의 제목과 본문 내용을 검색</p>
+														<p class="gray medium text12">@이용자가 원하는 방향으로 검색 결과가 나오는 것이 좋다.</p>
+													</td>
+												</tr>
+												<tr>
+													<th class="red">
+														<span class="table_num">3</span>
+														<span>배너 - 위키</span>
+													</th>
+													<td>
+														<p>네플라 위키 중에서 이용자들에게 더 많이 보여주고 싶은 글을 선정해 노출하는 공간</p>
+														<p class="gray medium text12">@관리자가 추천하는 글, 이용자가 좋아하는 글 등 기준을 다양하게 정할 수 있다.</p>
+													</td>
+												</tr>
+												<tr>
+													<th class="red">
+														<span class="table_num">4</span>
+														<span>배너 - 광고</span>
+													</th>
+													<td>
+														<p>유료로 배너광고를 게시하는 공간</p>
+														<p class="gray medium text12">@네플라 정책과 이용자 문화에 따라 가능한 광고의 범위를 정할 수 있다.</p>
+													</td>
+												</tr>
+												<tr>
+													<th class="red">
+														<span class="table_num">5</span>
+														<span>우수전문가</span>
+													</th>
+													<td>
+														<p>네플라 위키를 작성한 전문가 중에서 우수한 전문가를 선정해 노출하는 공간</p>
+														<p class="gray medium text12">@20개 분야와 200여개 영역별로 노출된다. 선정 주기와 기준을 다양하게 정할 수 있다.</p>
+													</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+								</div>
+							</div>
+							<div class="nepla_guide_row">
+								<div class="nepla_guide_title">
+									<p class="primary">홈</p>
+									<h1 class="primary">피드백 예시</h1>
+									<ul class="nepla_guide_ul">
+										<li><p>피드백 작성 시 <span class="medium primary">화면을 캡처하고, 해당 부분을 표시</span>해주세요.</p></li>
+										<li><p>기능 관련 피드백은 <span class="medium primary">운영체제, 브라우저</span>를 꼭 함께 알려주세요.</p></li>
+									</ul>
+								</div>
+								<div class="nepla_guide_content">
+									<div class="nepla_guide_caption">
+										<table class="nepla_guide_table">
+											<tbody>
+												<tr>
+													<th class="red">
+														<img src="STATIC/img/guide/home_02_td_01.png">
+														<span>버그</span>
+													</th>
+													<td>
+														<p>예상하지 못한 잘못된 결과나 나오거나, 오류 또는 오작동이 있는 것</p>
+													</td>
+												</tr>
+												<tr>
+													<th class="green">
+														<img src="STATIC/img/guide/home_02_td_02.png">
+														<span>개선</span>
+													</th>
+													<td>
+														<p>버그는 아니지만, 디자인 또는 기능 면에서 개선이 필요한 것 </p>
+													</td>
+												</tr>
+												<tr>
+													<th class="blue">
+														<img src="STATIC/img/guide/home_02_td_03.png">
+														<span>새 기능</span>
+													</th>
+													<td>
+														<p>현재는 없지만 서비스 방향성을 보았을 때 추가하면 좋을 기능을 제안하는 것</p>
+													</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+									<div class="nepla_guide_list">
+										<ul>
+											<li>
+												<div class="nepla_guide_card">
+													<div class="nepla_card_tit">
+														<div class="nepla_card_tag red">
+															<img src="STATIC/img/guide/home_02_td_01.png">
+															<span>버그</span>
+														</div>
+														<p>“홈 버튼 누르면 화면이 일시적으로 어두워짐”</p>
+													</div>
+													<div class="nepla_card_desc">
+														홈 버튼을 누르면 홈으로 바로 이동하긴 하는데,<br>
+														중간에 화면이 일시적으로 어두워집니다. (윈도우11, 크롬)
+													</div>
+													<div class="nepla_guide_img">
+														<img src="STATIC/img/guide/home_02_sub_01.png">
+													</div>
+												</div>
+											</li>
+											<li>
+												<div class="nepla_guide_card">
+													<div class="nepla_card_tit">
+														<div class="nepla_card_tag red">
+															<img src="STATIC/img/guide/home_02_td_01.png">
+															<span>버그</span>
+														</div>
+														<p>“작성일시 표시가 일관되지 않습니다”</p>
+													</div>
+													<div class="nepla_card_desc">
+														똑같이 오늘 작성했는데, 어떤 건 OO 전, 어떤 건 날짜로 표시됩니다.<br>
+														최근 일주일은 OO분 전, OO시간 전, OO일 전으로,<br>
+														나머지는 날짜로 표시하면 좋겠습니다. (윈도우10, 엣지)
+													</div>
+													<div class="nepla_guide_img">
+														<img src="STATIC/img/guide/home_02_sub_02.png">
+													</div>
+												</div>
+											</li>
+											<li>
+												<div class="nepla_guide_card">
+													<div class="nepla_card_tit">
+														<div class="nepla_card_tag green">
+															<img src="STATIC/img/guide/home_02_td_02.png">
+															<span>개선</span>
+														</div>
+														<p>“전문가 등록 버튼이 별도로 없어도 될 듯”</p>
+													</div>
+													<div class="nepla_card_desc">
+														전문가 등록을 누르니, 전문가 회원의 회원가입 페이지로 가네요. <br>
+														굳이 중복으로 버튼이 있을 필요는 없을 것 같습니다.<br>
+														차라리 공지사항 버튼으로 바꾸는 건 어떨까요? (윈도우11, 크롬)
+													</div>
+													<div class="nepla_guide_img">
+														<img src="STATIC/img/guide/home_02_sub_03.png">
+													</div>
+												</div>
+											</li>
+											<li>
+												<div class="nepla_guide_card">
+													<div class="nepla_card_tit">
+														<div class="nepla_card_tag green">
+															<img src="STATIC/img/guide/home_02_td_02.png">
+															<span>개선</span>
+														</div>
+														<p>“1명은 너무 적고 2~3명이 보이면 좋겠음”</p>
+													</div>
+													<div class="nepla_card_desc">
+														20개 분야, 200여개 영역별로 1명의 우수 전문가를 보여주는데,<br>
+														너무 적은 것 같습니다. 위키글을 덜 보여주고 사람을 2~3명으로<br>
+														늘리는 건 어떨까요? (윈도우11, 웨일)
+													</div>
+													<div class="nepla_guide_img">
+														<img src="STATIC/img/guide/home_02_sub_04.png">
+													</div>
+												</div>
+											</li>
+											<li>
+												<div class="nepla_guide_card">
+													<div class="nepla_card_tit">
+														<div class="nepla_card_tag blue">
+															<img src="STATIC/img/guide/home_02_td_03.png">
+															<span>새 기능</span>
+														</div>
+														<p>“검색창 밑에 내가 검색했던 키워드 노출”</p>
+													</div>
+													<div class="nepla_card_desc">
+														통합검색창 밑에 내가 검색했던 키워드 5~10개 정도 보여주면 좋겠습니다.<br>
+														반복해서 사용하는 검색어가 있기 때문에 전에 검색했던 것 누르기만 하면<br>
+														바로 검색되게요. (맥, 사파리)
+													</div>
+													<div class="nepla_guide_img">
+														<img src="STATIC/img/guide/home_02_sub_05.png">
+													</div>
+												</div>
+											</li>
+											<li>
+												<div class="nepla_guide_card">
+													<div class="nepla_card_tit">
+														<div class="nepla_card_tag blue">
+															<img src="STATIC/img/guide/home_02_td_03.png">
+															<span>새 기능</span>
+														</div>
+														<p>“말줄임표에 마우스 올리면 풀 네임으로”</p>
+													</div>
+													<div class="nepla_card_desc">
+														말줄임표가 있는 경우 뒤의 텍스트를 알 수 없으니,<br>
+														마우스 올렸을 때 풀네임이 나타나도록 하면 좋겠습니다. (윈도우10, 엣지)
+													</div>
+													<div class="nepla_guide_img">
+														<img src="STATIC/img/guide/home_02_sub_06.png">
+													</div>
+												</div>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+</body>
+</html>

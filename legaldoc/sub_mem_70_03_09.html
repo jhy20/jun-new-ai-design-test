@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>구성원 관리</title>
+</head>
+<body class="sub_page">
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+					<div class="header_right">
+						<button class="icon_btn">
+							<i class="icon icon_user_guide"></i>
+						</button>
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<p class="profile_name" data-tooltip-content="최주선 법률 자문 변호사">최주선 법률 자문 변호사</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<div class="sub_content_wrap">
+				<div class="sub_content_inner vw_inner">
+					<aside class="sub_aside">
+						<div class="sub_aside_menu">
+							<h1 class="sub_aside_title">내 구독 관리</h1>
+							<ul class="sub_side_ul">
+								<li>구독정보</li>
+								<li>결제내역</li>
+								<li>스토리지 사용량</li>
+								<li class="active">구성원 관리</li>
+							</ul>
+						</div>
+					</aside>
+					<div class="sub_content">
+						<div class="sub_content_title">
+							<h1>구성원 관리</h1>
+
+							<div class="sub_content_title_desc">
+								<ul class="li_style_disc">
+									<li>구매한 좌석 수 범위 안에서 기관회원의 소속 구성원을 관리(등록, 변경, 삭제)할 수 있습니다.</li>
+									<li>구성원을 변경 또는 삭제하더라도 좌석이 남아있으면 이용 중이던 데이터는 삭제되지 않습니다.</li>
+									<li>다만 좌석 수를 줄이는 경우에는 해당 좌석의 데이터가 영구 삭제되므로, 필요시 백업하시기 바랍니다. </li>
+								</ul>
+							</div>
+						</div>
+						<div class="sub_table_tool">
+							<div class="sub_data_amount">
+								<span>현재 구성원:</span>
+								<span> 0 / 5</span>
+							</div>
+							<div class="sub_alert_msg">
+								<p>구성원 자리 수 변경을 원하시는 경우, 고객센터로 문의해 주세요. (<a href="">고객센터 바로가기</a>)</p>
+							</div>
+						</div>
+						<div class="sub_table sub_mem_table">
+							<table>
+								<colgroup>
+									<col width="100px">
+									<col width="">
+									<col width="">
+									<col width="">
+									<col width="100px">
+								</colgroup>
+								<thead>
+									<th>좌석번호</th>
+									<th>닉네임</th>
+									<th>이메일</th>
+									<th>휴대전화번호</th>
+									<th></th>
+								</thead>
+								<tbody>
+									<tr>
+										<td><span>01</span></td>
+										<td><span>최주선 변호사</span></td>
+										<td><span>nepla01@naver.com</span></td>
+										<td><span>010-****-0925</span></td>
+										<td>
+											<div class="sub_table_td_tool">
+												<button type="button" class="icon_btn" id="selectBtn">
+													<i class="icon icon_more_p"></i>
+												</button>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td><span>01</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td>
+											<div class="sub_table_td_tool">
+												<span class="tool_btn" onclick="addMemberModal()">등록</span>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td><span>01</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td>
+											<div class="sub_table_td_tool">
+												<span class="tool_btn" onclick="addMemberModal()">등록</span>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td><span>01</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td>
+											<div class="sub_table_td_tool">
+												<span class="tool_btn" onclick="addMemberModal()">등록</span>
+											</div>
+										</td>
+									</tr>
+									<tr>
+										<td><span>01</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td><span>-</span></td>
+										<td>
+											<div class="sub_table_td_tool">
+												<span class="tool_btn" onclick="addMemberModal()">등록</span>
+											</div>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer_inner vw_inner">
+					<ul class="ft-social-list">
+						<li><a href="" title="카카오톡"><i class="icon icon_28 icon_social_kakaotalk"></i></a></li>
+						<li><a href="" title="트위터X"><i class="icon icon_social_linkdein"></i></a></li>
+					</ul>
+					<div class="ft-top-area">
+						<div class="ft-top-menu">
+							<p>뉴스레터 & 이벤트 정보 구독</p>
+							<a href="">구독신청</a>
+						</div>
+						<div class="ft-top-menu">
+							<p>AD 문의</p>
+							<a href="">광고문의</a>
+						</div>
+					</div>
+				</div>
+				<div class="footer_inner vw_inner">
+					<div class="ft-bbs">
+						<div class="ft-bbs-head"><span>공지사항</span></div>
+						<ul class="ft-bbs-list">
+							<li>
+								<p>공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-bbs">
+						<div class="ft-bbs-head"><span>뉴스레터</span></div>
+						<ul class="ft-bbs-list">
+							<li>
+								<p>공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+							<li>
+								<p>공약 위키 한줄평 운영정책</p>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-bbs">
+						<div class="ft-bbs-head"><span>고객센터</span></div>
+						<ul class="ft-bbs-list">
+							<li>
+								<p>네플라 이용가이드</p>
+							</li>
+							<li>
+								<p>자주 묻는 질문</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer_inner vw_inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_nepla.svg">
+							</div>
+							<ul class="ft-company-gnb">
+								<li><a href="">서비스 이용약관</a></li>
+								<li><a href="">개인정보 처리방침</a></li>
+							</ul>
+						</div>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선(겸직허가 완료) | 사업자등록번호 : 317-86-01949 |<br>
+							문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a> | 주소 : 서울특별시 강남구 테헤란로134 11층 | 대표전화 : 02-555-3282 | <br>통신판매업신고번호 : 2019 - 서울영등포 - 0298호  
+						</div>
+						<div class="ft-copyright">
+							COPYRIGHT© NEPLA Co., Ltd.ALL RIGHTS RESERVED.
+						</div>
+					</div>
+					<div class="ft-doc">
+						<p>
+							네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다.  회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.
+						</p>
+						<p>
+							네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. 
+							회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- selec widget -->
+	<div class="select_widget">
+		<ul>
+			<li onclick="issuePwdModal()">임시 비밀번호 재발급</li>
+			<li onclick="modifyMemberModal()">정보 변경하기</li>
+			<li onclick="deleteModal()">정보 삭제하기</li>
+		</ul>
+	</div>
+	<!-- selec widget // -->
+
+	<!-- 모달-->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 삭제확인 -->
+		<div class="modal-content" id="deleteModal">
+			<div class="modal-header">
+				<h1>이 구성원을 삭제하시겠습니까?</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul">
+					<li><p>구성원을 삭제하더라도 자리가 남아있으면 이용 중이던 데이터는 삭제되지 않습니다.</p></li>
+					<li><p>해당 데이터에 접근하려면 다른 구성원의 정보를 등록하여 로그인 하시기 바랍니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_cancel modal-button-cancel">
+					<span>취소</span>
+				</button>
+				<button type="button" class="btn btn_delete modal-button-submit">
+					<span>삭제</span>
+				</button>
+			</div>
+		</div>
+		<!-- 삭제확인 // -->
+
+		<!-- 삭제실패 -->
+		<div class="modal-content" id="deleteFailedmModal">
+			<div class="modal-header">
+				<h1>이 구성원을 삭제할 수 없습니다.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul left">
+					<li><p>“아이디명노출”님 스토리지에 사건 데이터가 있습니다.</p>
+					<li><p>사건을 다른 구성원에게 이관하거나 “아이디명노출”님 스토리지의 사건을 먼저 삭제해 주세요.</p>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 삭제실패 // -->
+
+		<!-- 구성원 등록 step 1 -->
+		<div class="modal-content" id="addMemberModal">
+			<form class="addMember_modal" id="addMemberForm">
+				<div class="modal-header">
+					<h1>구성원 등록</h1>
+					<button type="button" class="icon_btn modal-button-cancel" aria-label="닫기">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<div class="guide_text">
+						<p>변호사, 법률 사무직 등 기관회원의 소속 구성원으로 자유롭게 등록하실 수 있으며, 다만 기존 네플라 회원 계정의 이메일과 중복될 수 없습니다. </p>
+					</div>
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">이름</div>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="이름을 입력해주세요">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">이메일</div>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="이메일을 입력해 주세요">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">휴대전화번호</div>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="휴대전화번호를 ‘-’ 없이 입력해 주세요">
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_primary modal-button-submit" disabled>
+						<span>다음</span>
+					</button>
+				</div>
+			</form>
+		</div>
+
+		<!-- 구성원 등록 step 2 -->
+		<div class="modal-content" id="addMember2Modal">
+			<form class="addMember_modal">
+				<div class="modal-header">
+					<h1>구성원 등록</h1>
+					<button type="button" class="icon_btn modal-button-cancel" aria-label="닫기">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">직업</div>
+						</div>
+						<div class="field_checkbox_group">
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs" checked>
+								<div class="checkbox_label">
+									<p>변호사</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>외국변호사</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>판사</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>검사</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>법학교수</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>법학박사</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>기업 법무담당자</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>기타 전문직</p>
+								</div>
+							</label>
+							<label class="checkbox check-type-text">
+								<input type="radio" name="jobs">
+								<div class="checkbox_label">
+									<p>법률 사무직</p>
+								</div>
+							</label>
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">비밀번호</div>
+						</div>
+						<div class="field_guide">
+							<p>
+								구성원 등록 완료시, 임시 비밀번호가 자동 생성되어 이메일로 발송됩니다. <br>
+								이후 구성원이 처음 로그인할 때 비밀번호를 변경하도록 요청합니다.
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_cancel modal-button-cancel">
+						<span>이전</span>
+					</button>
+					<button type="button" class="btn btn_primary modal-button-submit">
+						<span>등록 완료</span>
+					</button>
+				</div>
+			</form>
+		</div>
+
+		<!-- 생성완료 -->
+		<div class="modal-content" id="confirmModal">
+			<div class="modal-header">
+				<h1>구성원 생성완료.</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul left">
+					<li><p>구성원이 성공적으로 생성되었습니다.</p></li>
+					<li><p>생성 시 등록한 이메일로 아이디, 임시 비밀번호, 초대 버튼이 전송되었습니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 생성완료 // -->
+
+		<!-- 구성원 수정 -->
+		<div class="modal-content" id="modifyMemberModal">
+			<form class="addMember_modal" id="modifyMemberForm">
+				<div class="modal-header">
+					<h1>구성원 변경(수정)</h1>
+					<button type="button" class="icon_btn modal-button-cancel" aria-label="닫기">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<div class="guide_text">
+						<p>변호사, 법률 사무직 등 기관회원의 소속 구성원으로 자유롭게 등록하실 수 있으며, 다만 기존 네플라 회원 계정의 이메일과 중복될 수 없습니다. </p>
+					</div>
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">이름</div>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="이름을 입력해주세요" value="홍길동">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">이메일</div>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="이메일을 입력해 주세요" value="test@test.com">
+						</div>
+					</div>
+					<div class="field_row">
+						<div class="field_head">
+							<div class="field_label">휴대전화번호</div>
+						</div>
+						<div class="field_input_lg">
+							<input type="" name="" placeholder="휴대전화번호를 ‘-’ 없이 입력해 주세요" value="12345678910">
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_primary modal-button-submit" disabled>
+						<span>다음</span>
+					</button>
+				</div>
+			</form>
+		</div>
+
+		<!-- 수정완료 -->
+		<div class="modal-content" id="modifyconfirmModal">
+			<div class="modal-header">
+				<h1>구성원 수정완료</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul left">
+					<li><p>구성원 정보가 수정되었습니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 수정완료 // -->
+
+		<!-- 임시번호 발급 -->
+		<div class="modal-content modal-minify" id="issuePwdModal">
+			<div class="modal-header">
+				<h1>임시 비밀번호 발송 완료</h1>
+			</div>
+			<div class="modal-body">
+				<p>nepla01@naver.com 메일로<br>  임시 비밀번호가 발송되었습니다.</p>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 임시번호 발급 // -->
+
+		<!-- 임시번호 재발급 -->
+		<div class="modal-content" id="issuanceModal">
+			<div class="modal-header">
+				<h1>임시 비밀번호 재발급</h1>
+			</div>
+			<div class="modal-body">
+				<ul class="modal-alert-ul left">
+					<li><p>“이메일 노출”로 임시 비밀번호가 재발급되었습니다.</p></li>
+				</ul>
+			</div>
+			<div class="modal-button-area">
+				<button type="button" class="btn btn_primary modal-button-submit">
+					<span>확인</span>
+				</button>
+			</div>
+		</div>
+		<!-- 임시번호 재발급 // -->
+	</div>
+	<script type="text/javascript">
+		const confirmModal = () => {
+			modal.confirm('#confirmModal', function(result) { // confirm callback 
+	            if (result) {
+	                cancelConfirmModal(); 
+	            }
+		    });
+		}
+
+		// 구성원 생성 step
+		const addMemberModal = () => {
+			modal.confirm('#addMemberModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                addMember2Modal(); 
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                
+		            }
+		        }
+		    );
+		}
+
+		// 구성원 생성 step2
+		const addMember2Modal = () => {
+			modal.confirm('#addMember2Modal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                confirmModal(); 
+		            }
+		        },
+		        function(result) { // 취소, dimlayer callback
+		            if (result) {
+		                // addMemberModal();
+		            }
+		        },
+		        function(result) { // 이전 callback
+		            if (result) {
+		                addMemberModal();
+		            }
+		        }
+		    );
+		}
+
+		// 임시번호 발급
+		const issuePwdModal = () => {
+			modal.confirm('#issuePwdModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		               
+		            }
+		        }
+		    );
+		}
+
+
+		const form = document.querySelector('#addMemberForm');
+		const submitBtn = document.querySelector('#addMemberForm .modal-button-submit');
+		const requiredInputs = form.querySelectorAll("input");
+		const checkInputs = () => {
+			const allFilled = [...requiredInputs].every(input => input.value.trim() !== "");
+			submitBtn.disabled = !allFilled;
+		}
+		// input check
+		requiredInputs.forEach(input => {
+			input.addEventListener("input", checkInputs);
+		});
+
+
+		// 삭제 확인
+		const deleteModal = () => {
+			modal.confirm('#deleteModal', function(result) { // confirm callback 
+	            if (result) {
+
+	            }
+		    });
+		}
+
+		//삭제 실패
+		const deleteFailedmModal = () => {
+			modal.confirm('#deleteFailedmModal', function(result) { // confirm callback 
+	            if (result) {
+
+	            }
+		    });
+		}
+
+		// 구성원 완료
+		const modifyconfirmModal = () => {
+			modal.confirm('#modifyconfirmModal', function(result) { // confirm callback 
+	            if (result) {
+
+	            }
+		    });
+		}
+
+		// 임시번호 재발급
+		const issuanceModal = () => {
+			modal.confirm('#issuanceModal', function(result) { // confirm callback 
+	            if (result) {
+
+	            }
+		    });
+		}
+
+		// 구성원 수정
+		const modifyMemberModal = () => {
+			modal.confirm('#modifyMemberModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		                addMember2Modal(); 
+		            }
+		        },
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                // issuanceModal(); 
+		            }
+		        }
+		        ,
+		        function(result) { // dimlayer callback
+		            if (result) {
+		                issuanceModal(); 
+		            }
+		        }
+		    );
+		}
+
+		const modifyForm = document.getElementById('modifyMemberForm');
+		const modifySubmitBtn = document.querySelector('#modifyMemberForm .modal-button-submit');
+		const inputs = modifyForm.querySelectorAll('input');
+
+		// 초기 값 저장
+		const initialValues = {};
+		inputs.forEach(el => {
+			initialValues[el.name] = el.value;
+		});
+
+		// 값 변경 여부 확인
+		function isChanged() {
+			return Array.from(inputs).some(el => el.value !== initialValues[el.name]);
+		}
+
+		// 미입력 값 존재 여부
+		function hasEmptyRequired() {
+			return Array.from(inputs).some(el =>
+				el.required && el.value.trim() === ''
+			);
+		}
+
+		// 상태 업데이트
+		function updateSubmitState() {
+			if (isChanged() && !hasEmptyRequired()) {
+				modifySubmitBtn.disabled = false;
+			} else {
+				modifySubmitBtn.disabled = true;
+			}
+		}
+
+		// 이벤트 바인딩
+		inputs.forEach(el => {
+			el.addEventListener('input', updateSubmitState);
+			el.addEventListener('change', updateSubmitState);
+		});
+	</script>
+
+	<!-- select widget -->
+	<script type="text/javascript">
+		const select = document.querySelector('.select_widget'); // 위젯
+		const selectBtn = document.getElementById('selectBtn');
+
+		const selectWidget = (e) => {
+			const target = e.target;
+
+			// 먼저 보이게 해서 정확한 크기 계산
+			select.classList.add('show');
+
+			const rect = target.getBoundingClientRect();
+			const widgetWidth = select.offsetWidth;
+			const widgetHeight = select.offsetHeight;
+
+			select.style.position = 'absolute';
+
+			// 🔽 하단 중앙
+			select.style.margin = '20px 0';
+			select.style.top = `${rect.bottom + window.scrollY}px`;
+			select.style.left = `${
+				rect.left + rect.width / 2 - widgetWidth / 2 + window.scrollX
+			}px`;
+		};
+
+		selectBtn.addEventListener('click', (e) => {
+		    selectWidget(e);
+		});
+
+		select.addEventListener('click', (e) => {
+		    select.classList.remove('show');
+		});
+
+		document.addEventListener('click', (e) => {
+		    if (!select.contains(e.target) && !selectBtn.contains(e.target)) {
+		        select.classList.remove('show');
+		    }
+		});
+
+		window.addEventListener('resize', () => {
+		    select.classList.remove('show');
+		});
+	</script>
+	<!-- select widget // -->
+</body>
+</html>

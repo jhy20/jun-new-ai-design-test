@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/fileReader.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body class="mo_page">
+	<div class="vh_container">
+		<div class="vh_content-wrap">
+			<div class="sign_step_container">
+				<div class="progress_steps">
+					<div class="progress_step_bar" style="width: 25%"></div>
+				</div>
+				<div class="sign_step_content">
+					<div class="sign_header">
+						<h1 class="sign_header_title">
+							리걸독스 와이즈 <br>
+							전문가회원 가입
+						</h1>
+						<div class="sign_header_alert">로그인 정보를 입력해주세요.</div>
+					</div>
+					<form class="" novalidate onsubmit="return validCheck(this)" id="form">
+						<div class="form_fields">
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_text">실명</span>
+								</div>
+								<div class="field_input disabled">
+									<input type="" name="name" placeholder="기관명을 입력해주세요" required disabled value="이훈">
+								</div>
+								<div class="field_caption">
+									<ul>
+										<li>* 부정방지를 위한 본인인증 받은 이름은 변경 불가합니다.</li>
+									</ul>
+								</div>
+							</div>
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">아이디(이메일)</span>
+								</div>
+								<div class="field_vertify">
+									<div class="field_input">
+										<input type="" name="email" placeholder="개인 이메일을 아이디로 입력해주세요">
+									</div>
+									<button type="button" class="btn" id="vertify_email">
+										<span>인증번호 전송</span>
+									</button>
+								</div>
+								<div class="field_tooltip">
+									실제로 자주 사용하는 이메일을 입력해주세요.<br>
+									* 가입시 등록한 이메일은 비밀번호 찾기 등에 활용됩니다.<br>
+									* 이메일은 가입 후 변경할 수 없습니다.
+								</div>
+								<div class="field_vertify" aria-hidden="true" id="verifyField2">
+									<div class="field_input">
+										<input type="" name="validCode" placeholder="인증번호">
+										<span class="field_timer">01:00</span>
+									</div>
+									<button type="button" class="btn" id="vertify_email2">
+										<span>인증번호 전송</span>
+									</button>
+								</div>
+							</div>
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">비밀번호</span>
+								</div>
+								<div class="field_input">
+									<input type="password" name="password" placeholder="비밀번호를 입력해주세요" required>
+								</div>
+								<div class="field_tooltip">
+									비밀번호 조건은 다음과 같습니다.<br>
+									* 영문, 숫자, 특수문자 중 3가지 이상 조합 최소 8자리 이상<br>
+									* 영문, 숫자, 특수문자 중 2가지 이상 조합 최소 10자리 이상 
+								</div>
+							</div>
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">비밀번호 확인</span>
+								</div>
+								<div class="field_input">
+									<input type="password" name="password_re" placeholder="비밀번호를 다시 입력해주세요" required>
+								</div>
+							</div>
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">닉네임</span>
+								</div>
+								<div class="field_input disabled">
+									<input type="" name="" placeholder="실명 + 직업으로 자동 생성됩니다" value="유준희">
+								</div>
+							</div>
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_text">휴대전화번호</span>
+								</div>
+								<div class="field_vertify">
+									<div class="field_input field_success">
+										<input type="" name="" placeholder="01012345678" value="01066770924">
+									</div>
+									<button type="button" class="btn" id="vertifyBtn" disabled>인증완료</button>
+								</div>
+								<div class="field_caption">* 본인 인증 받은번호는 변경 불가합니다.</div>
+							</div>
+
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">직업</span>
+								</div>
+								<div class="mo_field_selector" id="select_01">
+									<input type="" name="" placeholder="직업을 선택해주세요" readonly>
+									<i class="icon icon_arrow_down"></i>
+								</div>
+							</div>
+
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_d">[필수]</span>
+									<span class="field_label_text">직업 인증서류 첨부</span>
+								</div>
+								<div class="field_files" id="img-uploader">
+									<input type="file" name="file02" placeholder="신분증(앞면,뒷면), 재직증명서 서류 업로드" id="uploader" accept="image/jpeg,image/png" multiple>
+									<label class="fileOutput" for="uploader"></label>	
+									<button type="button"  id="fileBtn">파일 선택</button>
+								</div>
+								<div class="field_caption">
+									<ul>
+										<li>* 변호사: 대한변호사협회에서 발급한 변호사 신분증 사본(앞, 뒤) </li>
+										<li>* 판사, 검사, 법학교수: 공무원증, 교직원 신분증 사본 등</li>
+										<li>* 법학박사: 소속기관에서 발급한  졸업(박사학위수여)증명서</li>
+										<li>* 외국변호사: 외국법자문서 등록증, 변호사 신분증, 재직증명서  중 택1</li>
+										<li>* 특별전문가: 재직증명서 또는 경력증명서, 추천서(공지사항에서 다운로드)</li>
+										<li>* 주민번호 뒷자리와 집 주소 등은 가린 후에 업로드 바랍니다.</li>
+										<li>* 용량 5MB 이하의 jpg, png, pdf 파일만 가능합니다.</li>
+									</ul>
+								</div>
+								<script type="text/javascript">
+				    				document.addEventListener('DOMContentLoaded', function(){
+									    let fileImages = new fileReaderJS('#img-uploader',{
+									        button : '#fileBtn',
+											type: 'text',
+											placeholder: true,
+											max: 2,
+									    });
+									});
+				    			</script>
+							</div>
+
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_text">직장명</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="" placeholder="직장명을 입력해주세요">
+								</div>
+							</div>
+
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_text">직장 인증서류 첨부</span>
+								</div>
+								<div class="field_files" id="img-uploader2">
+									<input type="file" name="file01" placeholder="재직증명서, 캡쳐자료 등 인증서류 업로드" id="uploader2" accept="image/jpeg,image/png" multiple>
+									<label class="fileOutput" for="uploader2"></label>	
+									<button type="button"  id="fileBtn2">파일 선택</button>
+								</div>
+								<div class="invalid_feedback"></div>
+								<div class="field_caption">
+									<ul>
+										<li>* 용량 5MB 이하의 jpg, png, pdf 파일만 가능합니다.</li>
+									</ul>
+								</div>
+								<script type="text/javascript">
+				    				document.addEventListener('DOMContentLoaded', function(){
+									    let fileImages = new fileReaderJS('#img-uploader2',{
+									        button : '#fileBtn2',
+											type: 'text',
+											placeholder: true,
+											max: 2,
+									    });
+									});
+				    			</script>
+							</div>
+
+							<div class="field_row">
+								<div class="field_label">
+									<span class="field_label_text">직장 사이트 URL</span>
+								</div>
+								<div class="field_input">
+									<input type="" name="" placeholder="URL 주소를 입력해주세요">
+								</div>
+							</div>
+						</div>
+
+						<div class="btn_area">
+							<button class="btn btn_rd btn_cancel" type="button">
+								<i class="icon icon_gray icon_24 icon_arrow_left_sm"></i>
+								<span>이전</span> 
+							</button>
+							<button class="btn btn_rd btn_primary" type="submit" disabled id="submitBtn">
+								<span>다음</span> 
+								<i class="icon icon_white icon_24 icon_arrow_right_sm"></i>
+							</button>
+						</div>
+					</form>
+
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">
+		let submitBtn = document.querySelector('#submit');
+		let checkbox = document.querySelectorAll('input[name="jobs"]');
+		checkbox.forEach( function(el){
+			el.addEventListener('change', function(e){
+				submitBtn.disabled = false;
+			});
+		})
+
+		// key press event
+		let pressInput = document.querySelectorAll('input');
+		const pressHandle = (e) => {
+			let input,value2;
+			input = e.target;
+			if(input.name === 'password_re'){
+				value2 = document.querySelector('input[name=password]').value;
+			} 	
+			_valid(input.name, input.value, value2);
+		}
+		pressInput.forEach( function(input){          
+            input.addEventListener('input', pressHandle);
+            input.addEventListener('focus', function(){
+            	let parent = input.closest('.field_row');
+            	if(parent){
+            		parent.classList.add('focus');
+            	}
+            });
+            input.addEventListener('focusout', function(){
+            	let parent = input.closest('.field_row');
+            	if(parent){
+            		parent.classList.remove('focus');
+            	}
+            });
+        });
+
+		// timeout callback
+		function TimerAlert(){
+			alert('인증시간 초과');
+			ariaHandler(vertifyField, 'hidden', 'true');
+		}
+
+		let vertify_email = document.querySelector('#vertify_email'); // 인증번호 요청
+		let vertify_email2 = document.querySelector('#vertify_email2');  // 인증번호 확인
+		let verifyField2 = document.querySelector('#verifyField2'); // 인증번호 입력
+
+		// 인증번호 요청
+		vertify_email.addEventListener('click', function(e) {
+			vertify_email.innerText = '인증번호 재전송';
+			ariaHandler(verifyField2, 'hidden', 'false');
+			validTimer(vertify_email, verifyField2, 300, TimerAlert);
+		});
+
+		// 인증확인.
+		vertify_email2.addEventListener('click', function(e) {
+			let field = vertify_email2.previousElementSibling;
+			let input = field.querySelector('input');
+			let getvalue = '인증코드'; // get api code
+			let vertify = _valid(input.name, input.value, getvalue);
+
+			if(vertify){
+				vertifySuccess(vertify_email.previousElementSibling);
+				vertify_email.innerText = '인증완료';
+				vertify_email.disabled = true;
+			} else {
+				vertifyfailed(vertify_email2.previousElementSibling);
+				vertify_email.disabled = false;
+			}
+			ariaHandler(verifyField2, 'hidden', vertify);
+		});
+	</script>
+
+
+	<!-- selector -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content modal-content-sub" id="select_01_modal">
+	    	<div class="modal-header">
+	    		<h1>직업군 목록</h1>
+	    	</div>
+    		<div class="modal-body">
+    			<div class="modal-selector">
+    				<ul>
+						<li>
+							<label class="checkbox check-type-01">
+								<input type="radio" name="jobs">
+								<span class="checkbox_label">변호사</span>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-01">
+								<input type="radio" name="jobs">
+								<span class="checkbox_label">판사</span>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-01">
+								<input type="radio" name="jobs">
+								<span class="checkbox_label">검사</span>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-01">
+								<input type="radio" name="jobs">
+								<span class="checkbox_label">법학교수</span>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-01">
+								<input type="radio" name="jobs">
+								<span class="checkbox_label">법학박사</span>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-01">
+								<input type="radio" name="jobs">
+								<span class="checkbox_label">외국변호사</span>
+							</label>
+						</li>
+						<li>
+							<label class="checkbox check-type-01">
+								<input type="radio" name="jobs">
+								<span class="checkbox_label">특별전문가</span>
+							</label>
+						</li>
+					</ul>
+				</div>
+    		</div>
+			<div class="modal-button-area">
+				<div class="btn btn_cancel modal-button-cancel">취소</div>
+				<button class="btn btn_primary modal-button-submit" disabled>적용</button>
+			</div>
+	    </div>
+	</div>
+	<!-- selector // -->
+
+	<script type="text/javascript">
+		let checkboxs = document.querySelectorAll('input[name=jobs]');
+		let selector = document.querySelector('#select_01 input');
+		function callback(e){
+			for(const input of checkboxs){
+				let value = input.nextElementSibling.innerText;
+
+				if(input.checked == true){
+					selector.value = value;
+				}
+			}
+		}
+		_showModal('#select_01', '#select_01_modal', callback); // 직업군
+
+		let modalSubmitBtn = document.querySelector('#select_01_modal .modal-button-submit');
+		checkboxs.forEach( function(el){
+			el.addEventListener('change', function(e){
+				modalSubmitBtn.disabled = false;
+			});
+		});
+	</script>
+</body>
+</html>

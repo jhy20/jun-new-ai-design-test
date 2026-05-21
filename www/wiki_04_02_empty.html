@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/fileReader.js"></script>
+	<script src="STATIC/lib/select2/select2.full.min.js"></script>
+	<script src="STATIC/lib/mark/mark.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner vw-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.png" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<a href="" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_name">법률위키좋아님</div>
+						</a>
+						<a href="">전문가 등록</a>
+						<a href="">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<div class="vw-inner flex-inner">
+				<div class="content_search_wrap">
+					<div class="search-field">
+						<textarea class="global-search-bar" placeholder="궁금한 주제를 입력해보세요" id="global_search" rows="1"></textarea>
+						<div class="field-item">
+							<button title="취소" class="search-clear-btn" aria-hidden="true"></button>
+							<button title="검색" class="search-field-btn"></button>
+						</div>
+					</div>
+				</div>
+				<div class="wiki_container g_16">
+					<aside class="wiki_aside_wrap">
+						<div class="wiki_aside_filter offset2">
+							<div class="aside_tool">
+								<div class="checkbox check-type-01">
+									<input type="checkbox" name="" checked value="전체"> 
+									<label>전체</label>
+									<span>0</span>
+								</div>
+							</div>
+							<ul class="search_filter_group">
+								<li>
+									<div class="checkbox check-type-01">
+										<input type="checkbox" name="" checked value="위키">
+										<label>위키</label>
+										<span>0</span>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-01">
+										<input type="checkbox" name="" checked value="판례">
+										<label>판례</label>
+										<span>0</span>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-01">
+										<input type="checkbox" name="" checked value="법령">
+										<label>법령</label>
+										<span>0</span>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-01">
+										<input type="checkbox" name="" checked value="전문가">
+										<label>전문가</label>
+										<span>0</span>
+									</div>
+								</li>
+								<li>
+									<div class="checkbox check-type-01">
+										<input type="checkbox" name="" checked value="자유글">
+										<label>Nest 자유글</label>
+										<span>0</span>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</aside>
+					<div class="wiki_content g_20">
+						<div class="wiki_search_result" data-content-type="위키" aria-hidden="false">
+							<div class="search_result_head">
+								<h4>위키</h4>
+							</div>
+							<div class="search_result_content">
+								<div class="wiki_search_empty">
+									<div class="search_empty">
+										<div class="search_empty_alert">
+											<span class="keyword">‘ㄱㄴㄷ’</span>검색어와 일치하는 내용이 없습니다.
+										</div>
+										<div class="search_guide">
+											<p>[검색 가이드]</p>
+											<ul>
+												<li>검색어의 철자가 올바른지 확인해주세요.</li>
+												<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+												<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_search_result" data-content-type="판례" aria-hidden="false">
+							<div class="search_result_head">
+								<h4>판례</h4>
+							</div>
+							<div class="search_result_content">
+								<div class="wiki_search_empty">
+									<div class="search_empty">
+										<div class="search_empty_alert">
+											<span class="keyword">‘ㄱㄴㄷ’</span>검색어와 일치하는 내용이 없습니다.
+										</div>
+										<div class="search_guide">
+											<p>[검색 가이드]</p>
+											<ul>
+												<li>검색어의 철자가 올바른지 확인해주세요.</li>
+												<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+												<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_search_result" data-content-type="법령" aria-hidden="false">
+							<div class="search_result_head">
+								<h4>법령</h4>
+							</div>
+							<div class="search_result_content">
+								<div class="wiki_search_empty">
+									<div class="search_empty">
+										<div class="search_empty_alert">
+											<span class="keyword">‘ㄱㄴㄷ’</span>검색어와 일치하는 내용이 없습니다.
+										</div>
+										<div class="search_guide">
+											<p>[검색 가이드]</p>
+											<ul>
+												<li>검색어의 철자가 올바른지 확인해주세요.</li>
+												<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+												<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_search_result" data-content-type="전문가" aria-hidden="false">
+							<div class="search_result_head">
+								<h4>전문가</h4>
+							</div>
+							<div class="search_result_content">
+								<div class="wiki_search_empty">
+									<div class="search_empty">
+										<div class="search_empty_alert">
+											<span class="keyword">‘ㄱㄴㄷ’</span>검색어와 일치하는 내용이 없습니다.
+										</div>
+										<div class="search_guide">
+											<p>[검색 가이드]</p>
+											<ul>
+												<li>검색어의 철자가 올바른지 확인해주세요.</li>
+												<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+												<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_search_result" data-content-type="자유글" aria-hidden="false">
+							<div class="search_result_head">
+								<h4>Nest 자유글</h4>
+							</div>
+							<div class="search_result_content">
+								<div class="wiki_search_empty">
+									<div class="search_empty">
+										<div class="search_empty_alert">
+											<span class="keyword">‘ㄱㄴㄷ’</span>검색어와 일치하는 내용이 없습니다.
+										</div>
+										<div class="search_guide">
+											<p>[검색 가이드]</p>
+											<ul>
+												<li>검색어의 철자가 올바른지 확인해주세요.</li>
+												<li>검색어의 단어수를 줄여서 다시 검색해보세요.</li>
+												<li>여러 검색어 사이에 띄어쓰기를 활용해보세요.</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh-foooter-wrap">
+			<footer id="footer">
+				<div class="footer-inner vw-inner">
+					<div class="ft-company">
+						<div class="ft-company-tit">
+							<div class="ft-logo">
+								<img src="STATIC/img/logo/logo_gray.png">
+							</div>
+							<div class="ft-copyright">
+								COPYRIGHT© NEPLA CORP.<br>
+								ALL RIGHTS RESERVED.
+							</div>
+						</div>
+						<ul class="ft-company-gnb">
+							<li><a href="">서비스 이용약관</a></li>
+							<li><a href="">개인정보 처리방침</a></li>
+						</ul>
+						<div class="ft-company-info">
+							네플라 주식회사 | 대표 : 최주선 | 사업자등록번호 : 317-86-01949<br>
+							통신판매업: 2024-서울강남-00000 | 개인정보보호책임자: 최주선<br>
+							주소 : 서울특별시 강남구 테헤란로134 21층 (포스코타워역삼)<br>
+							대표전화 : 02-555-3282 | 문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a>
+						</div>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">
+							<span>공지사항</span>
+							<i class="icon icon-arro-right"></i>
+						</div>
+						<ul class="ft-menu-notice">
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+							<li>
+								<a href="">
+									<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+									<p class="date">2023.10.17</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="ft-menu">
+						<div class="ft-menu-tit">고객센터</div>
+						<ul class="ft-menu-cutomer">
+							<li><a href="">네플라 이용가이드</a></li>
+							<li><a href="">자주 묻는 질문</a></li>
+						</ul>
+					</div>
+					<ul class="ft-social-list">
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-03"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-02"></i></a></li>
+						<li><a href="" alt="인스타그램"><i class="icon icon-social-01"></i></a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</div>
+	<!-- -->
+
+	<script type="text/javascript">
+		let reviewSlide_obj = [];
+		let reviewSlides = document.querySelectorAll('.bbs_review_prev .swiper-container');
+		for (const slide of reviewSlides) {
+			let review_swiper = new Swiper(slide, {
+				slidesPerGroup: 1,
+				observer: true,
+				observeParents: true,
+				slidesPerView: 3,
+				spaceBetween: 10,
+				navigation: {
+				    nextEl: '.swiper-button-next',
+				    prevEl: '.swiper-button-prev',
+				},
+			});
+			reviewSlide_obj.push(review_swiper);
+        }
+	</script>
+
+	<script type="text/javascript">
+		const filterAll = document.querySelector(".aside_tool input[type='checkbox']");
+		const filterCheck = document.querySelectorAll(".search_filter_group input[type='checkbox']");
+		const searchResults = document.querySelectorAll(".wiki_search_result");
+
+		// 전체선택
+		filterAll.addEventListener('change', filterAllHandle);
+
+		// 개별선택
+		filterCheck.forEach((el, index) => {
+            el.addEventListener('change', filterHandle);
+        });
+
+        function filterAllHandle(e){
+        	let isCheck, value, target;
+        	isCheck = e.target.checked; // 전체선택 여부
+        	// 전체선택
+       		if(isCheck){
+       			for (const checker of filterCheck) {
+		            checker.checked = true; 
+		            value = checker.value;
+		            target = document.querySelector(`.wiki_search_result[data-content-type="${value}"]`);
+		            ariaHandler(target, 'hidden', false);
+		        }
+       		} 
+        }
+
+        function filterHandle(e){
+        	let isCheck, value, target;
+   			for (const checker of filterCheck) {
+	        	isCheck = checker.checked;
+	       		value = checker.value;
+		        target = document.querySelector(`.wiki_search_result[data-content-type="${value}"]`);
+		        ariaHandler(target, 'hidden', !isCheck);
+
+		        // 체크해제시 전체선택 해제
+		        if(!isCheck){
+		        	filterAll.checked = false;
+		        }
+	        }
+        }
+
+		const searchField = document.querySelector(`#global_search`);
+		const searchClearBtn = document.querySelector('.search-clear-btn');
+		// 검색 하이라이트 
+		const instance = new Mark(document.querySelectorAll(".wiki_search_result *"));
+
+		// resize
+		const searchResizeHeight = () => {
+			searchField.style.height = 'auto'; //height 초기화
+    		searchField.style.height = searchField.scrollHeight + 'px';
+		}
+		// clearBtn Toogle
+		const searchClearToggle = (e) => {
+			if(e.target.value !== ''){
+				ariaHandler(searchClearBtn, 'hidden', false);
+			} else {
+				ariaHandler(searchClearBtn, 'hidden', true);
+			}
+		}
+		// search field clear
+		const searchClear = (e) => {
+			searchField.value = '';
+			searchResizeHeight();
+			ariaHandler(searchClearBtn, 'hidden', true);
+		}
+		searchField.addEventListener('input', function(e){
+			searchResizeHeight(e);
+			searchClearToggle(e);
+
+			let keyword = e.target.value;
+            instance.unmark(); // 하이라이트 제거 
+            instance.mark(keyword); // 하이라이트 추가
+        });
+        searchClearBtn.addEventListener('click', searchClear);
+
+	</script>
+</body>
+</html>

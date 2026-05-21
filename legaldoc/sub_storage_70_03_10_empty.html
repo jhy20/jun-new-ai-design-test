@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<!-- tooltip -->
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<!-- tooltip // -->
+
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+	<script src="STATIC/lib/sortable/sortable.js"></script>
+	<title>스토리지</title>
+</head>
+<body class="sub_page">
+	<div class="vh_container">
+		<div class="vh_header_wrap">
+			<header id="header">
+				<div class="header_inner vw_inner">
+					<a href="" class="header_logo" title="홈으로">
+						<img src="STATIC/img/logo/logo_en.svg" alt="로고">
+					</a>
+					<div class="header_right">
+						<div class="profile_widget" id="profile_widget">
+							<div class="profile_thumb">
+								<img src="STATIC/img/temp/profile.jpg">
+							</div>
+							<p class="profile_name" data-tooltip-content="최주선 법률 자문 변호사">최주선 법률 자문 변호사</p>
+						</div>
+						<a href="" class="link_btn">로그아웃</a>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh_content_wrap">
+			<div class="sub_content_wrap">
+				<div class="sub_content_inner vw_inner">
+					<aside class="sub_aside">
+						<div class="sub_aside_menu">
+							<h1 class="sub_aside_title">내 구독 관리</h1>
+							<ul class="sub_side_ul">
+								<li>구독정보</li>
+								<li class="active">스토리지 사용량</li>
+								<li>결제하기</li>
+								<li>결제내역</li>
+							</ul>
+						</div>
+					</aside>
+					<div class="sub_content">
+						<div class="sub_content_title">
+							<h1>스토리지 사용량</h1>
+						</div>
+						<div class="storage_history">
+							<div class="storage_history_row">
+								<div class="storage_history_title">
+									<i class="icon icon_storage"></i>
+									<p>
+										<span>번호 01. </span>
+										<span>법무법인 네플라 최주선 변호사</span>
+									</p>
+								</div>
+								<div class="storage_history_state">
+									<div class="stroage_limit">
+										<p>1.4GB / 100.0GB</p>
+										<p><strong class="primary">14</strong>%</p>
+									</div>
+									<div class="stroage_progress">
+										<progress value="1" max="100">
+									</div>
+									<div class="stroage_history_plan">
+										<span>사건: 10개</span>
+										<span>문서: 50건</span>
+									</div>
+								</div>
+								<div class="stroage_tools">
+									<button type="button" class="btn btn_default">
+										<span>전체 자료 다운로드 (ZIP)</span>
+									</button>
+									<span>최근 다운로드일: 없음 </span>
+								</div>
+							</div>
+							<div class="storage_history_row">
+								<div class="storage_history_title">
+									<i class="icon icon_storage"></i>
+									<p>
+										<span>번호 01. </span>
+										<span>법무법인 네플라 최주선 변호사</span>
+									</p>
+								</div>
+								<div class="storage_history_state">
+									<div class="stroage_limit">
+										<p>1.4GB / 100.0GB</p>
+										<p><strong class="primary">14</strong>%</p>
+									</div>
+									<div class="stroage_progress">
+										<progress value="1" max="100">
+									</div>
+									<div class="stroage_history_plan">
+										<span>사건: 10개</span>
+										<span>문서: 50건</span>
+									</div>
+								</div>
+								<div class="stroage_tools">
+									<button type="button" class="btn btn_default">
+										<span>전체 자료 다운로드 (ZIP)</span>
+									</button>
+									<span>최근 다운로드일: 2026년 1월 5일 오전 8시 56분 </span>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vh_footer_wrap">
+			<footer id="footer">
+				<div class="footer_inner vw_inner">
+					<div class="footer_row">
+						<div class="footer_info">
+							<div class="footer_info_tit">
+								<div class="footer_logo">
+									<img src="STATIC/img/logo/logo_nepla.svg">
+								</div>
+								<div class="footer_copyright">
+									COPYRIGHT© NEPLA Co., Ltd.<br>
+									ALL RIGHTS RESERVED.
+								</div>
+							</div>
+							<ul class="footer_info_gnb">
+								<li><a href="">서비스 이용약관</a></li>
+								<li><a href="">개인정보 처리방침</a></li>
+							</ul>
+							<address class="footer_info_address">
+								네플라 주식회사 | 대표 : 최주선(겸직허가 완료) | 사업자등록번호 : 317-86-01949<br>
+								문의 : <a href="mailto:﻿info@nepla.ai">info@nepla.ai</a> | 주소 : 서울특별시 강남구 테헤란로134 11층
+							</address>
+						</div>
+						<div class="footer_menu">
+							<div class="footer_menu_tit">
+								<span>공지사항</span>
+								<i class="icon icon_arrow_right"></i>
+							</div>
+							<ul>
+								<li>
+									<a href="">
+										<p class="subject">전자 출입권한 시스템 도입으로 보안 강화,생활 편의성 제고</p>
+										<p class="date">2023.10.17</p>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="subject">자율주행 트럭 시범 운영,운송 업계의 변화 시작</p>
+										<p class="date">2023.10.17</p>
+									</a>
+								</li>
+								<li>
+									<a href="">
+										<p class="subject">양자 컴퓨팅의 상용화,문제 해결 속도 지수적으로 증가</p>
+										<p class="date">2023.10.17</p>
+									</a>
+								</li>
+							</ul>
+						</div>
+						<div class="footer_menu">
+							<div class="footer_menu_tit">고객센터</div>
+							<ul>
+								<li><a href="">네플라 이용가이드</a></li>
+								<li><a href="">자주 묻는 질문</a></li>
+							</ul>
+						</div>
+						<ul class="footer_social">
+							<li><a href="" alt="카카오톡"><i class="icon icon_28 icon_social_kakaotalk"></i></a></li>
+							<li><a href="" alt="트위터X"><i class="icon icon_social_twitter"></i></a></li>
+							<li><a href="" alt="인스타그램"><i class="icon icon_social_instagram"></i></a></li>
+							<li><a href="" alt="링크드인"><i class="icon icon_social_linkdein"></i></a></li>
+						</ul>
+					</div>
+					<div class="footer_row">
+						<div class="footer_policy">
+							네플라 위키는 백과사전이 아니며 전문가 개개인이 특정 시점에 작성하는 것이므로 전문가 개인의 의견이 반영되어 있거나 법령 또는 판례의 변화에 따라 현 시점의 법률에 부합하지 않을 수 있습니다. <br>
+							회사는 게시물에 포함된 정보의 정확성, 최신성에 대하여 보장하지 않으며, 오류나 누락에 대한 법적 또는 기타 책임을 지지 않습니다.<br>
+							<br>
+							네플라 서비스에 게시된 게시물 중 저작물의 경우 저작권의 보호 대상이 됩니다. 회원의 저작권 보호 및 게시물의 편집 및 기타 관리에 관한 사항은 이용약관 제4장 [게시물 관리 및 저작권 정책]에 규정되어 있으니 이를 참조하시기 바랍니다. <br>
+							회원의 게시물에 대하여 자신의 저작권 기타 권리의 침해가 발생한 경우, 권리자는 권리자 본인의 저작권 기타 권리를 침해한 게시물을 신고하여 회사에 게시중단 요청을 할 수 있습니다.
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- 모달-->
+	<div class="modal-dialog">
+		<div class="dim"></div>
+		<!-- 전체 자료 다운로드(ZIP) -->
+		<div class="modal-content" id="downloadModal">
+			<div class="download_modal">
+				<div class="modal-header">
+					<h1>전체 자료 다운로드(ZIP)</h1>
+					<button type="button" class="modal-button-cancel">
+						<i class="icon icon_close"></i>
+					</button>
+				</div>
+				<div class="modal-body">
+					<div class="download_guide">
+						<p>사건명 선택시, 사건별로 1) 자료풀 관리 내의 모든 파일들(기제출 및 미제출 각 자료번호 양식 내의 파일) 2) 서면 관리 내의 모든 서면 파일들이 다운로드됩니다.</p>
+					</div>
+					<div class="download_history">
+						<div class="download_history_tools">
+							<label class="checkbox check-type-02">
+								<input type="checkbox" name="all">
+								<div class="checkbox_label">
+									<span>모두 선택</span>
+								</div>
+							</label>
+							<div class="download_history_amount">
+								<p>선택한 사건 수: </p>
+								<span>
+									<span class="primary">0</span> / 0</span>
+								</span>
+							</div>
+						</div>
+						<div class="download_history_log">
+							<table>
+								<colgroup>
+									<col width="">
+									<col width="">
+									<col width="100%">
+								</colgroup>
+								<thead>
+									<th>선택</th>
+									<th>순번</th>
+									<th>사건명</th>
+								</thead>
+								<tbody>
+									<!-- empty -->
+									<tr>
+										<td colspan="3">
+											<div class="download_history_empty">
+												<p>사건이 없습니다.</p>
+											</div>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+				<div class="modal-button-area">
+					<button type="button" class="btn btn_primary modal-button-submit" disabled id="downloadBtn">
+						<span>선택한 사건 자료 다운로드(ZIP)</span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<!-- 전체 자료 다운로드(ZIP) // -->
+	</div>
+
+	<script type="text/javascript">
+		// 툴팁 텍스트 
+		let text = document.querySelectorAll('.tooltipText');
+		for(target of text){
+			tippy(target, {
+				theme: "text2",
+				allowHTML: true, // html 마크업 여부
+				placement: 'bottom-start', // 표시 위치
+		        followCursor: false, // 마우스 커서 팔로우
+		        arrow: false, // 화살표 표시 
+		        content: target.textContent,
+		        // trigger: 'click', // 토글 표시
+		    });
+		}
+
+		// 프로모션
+		const downloadModal = () => {
+			modal.confirm('#downloadModal',
+		        function(result) { // confirm callback 
+		            if (result) {
+		            	
+		            }
+		        }
+		    );
+		}
+
+		downloadModal();
+
+		const allCheckbox = document.querySelector('input[name="all"]');
+  		const fileCheckboxes = document.querySelectorAll('input[name="files"]');
+  		const downloadBtn = document.querySelector('#downloadBtn');
+
+  		const updateDownloadBtn = () => {
+			const isChecked = [...fileCheckboxes].some(cb => cb.checked);
+			downloadBtn.disabled = !isChecked;
+		}
+		// 기본값 적용
+		updateDownloadBtn();
+
+  		// 전체선택
+  		allCheckbox.addEventListener('change', () => {
+			fileCheckboxes.forEach(cb => {
+				cb.checked = allCheckbox.checked;
+				downloadBtn.disabled = !cb.checked;
+			});
+		});
+
+		// 개별선택
+		fileCheckboxes.forEach(cb => {
+			cb.addEventListener('change', () => {
+				allCheckbox.checked = [...fileCheckboxes].every(c => c.checked);
+			});
+		});
+	</script>
+</body>
+</html>

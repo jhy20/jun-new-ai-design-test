@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta name="code" charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes"/>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+	<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+	<script src="STATIC/js/common.js"></script>
+	<script src="STATIC/js/toast.js"></script>
+	<script src="STATIC/js/modal.js"></script>
+	<script src="STATIC/js/bottomsheet.js"></script>
+	<script src="STATIC/lib/swiper/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/@popperjs/core@2"></script>
+	<script src="https://unpkg.com/tippy.js@6"></script>
+	<link rel="stylesheet" type="text/css" href="STATIC/css/style.css"/>
+</head>
+<body>
+	<div class="vh-container">
+		<div class="vh-header-wrap">
+			<header id="header">
+				<div class="header-inner">
+					<a href="" class="hd-logo" title="홈으로">
+						<img src="STATIC/img/logo/logo.svg" alt="로고">
+					</a>
+					<ul class="hd-gnb">
+						<li><a href="">위키</a></li>
+						<li><a href="">판례</a></li>
+						<li><a href="">법령</a></li>
+						<li><a href="">Nest</a></li>
+					</ul>
+					<div class="hd-right">
+						<button type="button" class="icon_btn"><i class="icon icon_search"></i></button>
+						<button type="button" class="login_profile">
+							<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+						</button>
+					</div>
+				</div>	
+			</header>
+		</div>
+		<div class="vh-content-wrap">
+			<!-- 전문가 -->
+			<div class="wiki_expert_wrap">
+				<div class="wiki_expert_users">
+					<h4>이 페이지의 전문가를 소개합니다.</h4>
+					<div class="expert_users_container swiper-container" id="expert_swiper">
+						<ul class="swiper-wrapper">
+							<li class="swiper-slide">
+								<a href="" data-tooltip-content="양진영 변호사">
+									<div class="profile_cover">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+									</div>
+									<p>양진영 법학교수</p>
+								</a>
+							</li>
+							<li class="swiper-slide">
+								<a href="" data-tooltip-content="최주원 변호사">
+									<div class="profile_cover">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+									</div>
+									<p>최주원 변호사</p>
+								</a>
+							</li>
+							<li class="swiper-slide">
+								<a href="" data-tooltip-content="이서현 변호사">
+									<div class="profile_cover">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+									</div>
+									<p>이서현 법학박사</p>
+								</a>
+							</li>
+							<li class="swiper-slide">
+								<a href="" data-tooltip-content="윤하린 변호사">
+									<div class="profile_cover">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+									</div>
+									<p>윤하린 변호사</p>
+								</a>
+							</li>
+							<li class="swiper-slide">
+								<a href="" data-tooltip-content="윤하린 변호사">
+									<div class="profile_cover">
+										<div class="profile_thumb">
+											<img src="STATIC/img/profile/dump.png">
+										</div>
+									</div>
+									<p>윤하린 변호사</p>
+								</a>
+							</li>
+						</ul>
+						<button class="swiper-button-prev"></button>
+						<button class="swiper-button-next"></button>
+					</div>
+				</div>
+			</div>
+			<!-- 전문가 // -->
+			<!-- content -->
+			<div class="wiki_content">
+				<div class="wiki_snackbar">
+					<i class="icon icon_info"></i>
+					<p>네플라 위키는 <span class="primary_100 bold">변호사, 판사, 검사, 법학교수, 법학박사</span> 등 <span class="primary_100 bold">인증된 법률 전문가</span>가 작성합니다.</p>
+					<div class="closeBtn">
+						<i class="icon icon_remove"></i>
+					</div>
+				</div>
+				<div class="wiki_detail_content">
+					<div class="wiki_location">위키페이지</div>
+					<h3 class="wiki_content_head">
+						<div class="wiki_content_tit">
+							<a href="" class="thema_1c">1.</a>
+							<p>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</p>
+						</div>
+						<div class="wiki_control">
+							<div class="wiki_pannel">
+								<div class="drop_select wiki_menu">
+									<!-- 선택됨 -->
+									<div class="drop_select_head"><i class="icon icon_etc_g"></i></div>
+									<!-- 선택됨 -->
+									<!-- 목록 -->
+									<ul class="drop_select_list">
+										<li class="option" data-option="새 탭 열기">새 탭 열기</li>
+										<li class="option" data-option="작성 이력 보기">작성 이력 보기</li>
+										<li class="option" data-option="위키 삭제하기">위키 삭제하기</li>
+									</ul>
+									<!-- 목록 // -->
+								</div>
+							</div>
+						</div>
+					</h3>
+					<div class="wiki_content_depth">
+						<div class="wiki_part_wrap">
+							<div class="wiki_part">
+								<div class="wiki_part_tit">생성자</div>
+								<a class="profile_thumb" href="">
+									<img src="STATIC/img/profile/dump.png">
+								</a>
+							</div>
+							<div class="wiki_part project_member">
+								<div class="wiki_part_tit">기여자</div>
+								<div class="profile_group_wrap">
+									<ul class="profile_group">
+										<li>
+											<a class="profile_thumb" href="" data-tooltip-content="홍길동 변호사">
+												<img src="STATIC/img/profile/dump.png">
+											</a>
+										</li>
+										<li>
+											<a class="profile_thumb" href="" data-tooltip-content="최주원 변호사">
+												<img src="STATIC/img/profile/dump.png">
+											</a>
+										</li>
+										<li>
+											<a class="profile_thumb" href="" data-tooltip-content="양진영 변호사">
+												<img src="STATIC/img/profile/dump.png">
+											</a>
+										</li>
+									</ul>
+									<div class="profile_group_total">외 00명</div>
+								</div>
+							</div>
+						</div>
+						<div class="wiki_detail wiki-ck-content">
+							변태설립사항이란, 회사 설립에 관련된 사항들 가운데 회사의 자본적 기초를 약화시킬 우려가 있는 것을 의미하고, 상법은 (1)발기인이 받을 특별이익, (2)현물출자, (3)회사 설립 후 재산 양수 및 (4)회사 설립비용 및 발기인이 받을 보수액을 변태설립사항으로 한정하고 있으며, 이러한 변태설립사항은 정관에 기재된 때에만 효력이 있는 것으로 규정하고 있다.<br>
+							* 관련 법조문 : <a href="">상법 제290조</a><br>
+							<br>
+							<br>
+							상법 제290조 제3호는 변태설립사항의 하나로서 회사성립 후에 양수할 것을 약정한 재산의 종류, 수량, 가격과 그 양도인의 성명은 정관에 기재함으로써 그 효력이 있다고 규정하고 있고, 이때에 회사의 성립 후에 양수할 것을 약정한다 함은 이른바 재산인수로서 발기인이 회사의 성립을 조건으로 다른 발기인이나 주식인수인 또는 제3자로부터 일정한 재산을 매매의 형식으로 양수할 것을 약정하는 계약을 의무한다고 할 것이고, 아직 원시정관의 작성전이어서 발기인의 자격이 없는 자가 장래 성립할 회사를 위하여 위와 같은 계약을 체결하고 그 후 그회사의 설립을 위한 발기인이 되었다면 위 계약은 재산인수에 해당하고 정관에 기재가 없는 한 무효라고 할 것이다.  대법원&nbsp;1992. 9. 14.&nbsp;선고&nbsp;91다33087&nbsp;판결
+						</div>
+						<div class="wiki_timeline">최근 작성일시: 1일 전</div>
+						<div class="wiki_detail_tool">
+							<div class="wiki_like_btn">52</div>
+							<div class="wiki_copy_btn">링크 복사 <i class="icon icon_copy"></i></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- content // -->
+			<!-- pacination -->
+			<ul class="wiki_pagination">
+				<li class="wiki_pagination_prev">
+					<button type="button" class="custom-button-prev">
+						<span>이전</span>
+					</button>
+					<a href="">
+						<div class="els2">
+							<span class="thema_1c">1.</span>
+							<span>유럽연합의 인공지능 법률(EU AI ACT) 소개</span>
+						</div>
+					</a>
+				</li>
+				<li class="wiki_pagination_next">
+					<button type="button" class="custom-button-next">
+						<span>다음</span>
+					</button>
+					<a href="">
+						<div class="els2">
+							<span class="thema_1c">3.</span>
+							<span>인공지능(AI) LLM 프롬프트 해킹에 대한 형사처벌</span>
+						</div>
+					</a>
+				</li>
+			</ul>
+			<!-- pacination // -->
+			<!-- nav -->
+			<div class="wiki_navgation">
+				<ul class="wiki_nav_list">
+					<li>
+						<a href="" class="wiki_nav_menu">
+							<p class="els2">
+								<span class="thema_1c">2.1.</span>
+								<span>유럽연합의 인공지능 법률(EU AI ACT) 소개 유럽연합의 인공지능 법률(EU AI ACT) 소개 유럽연합의 인공지능 법률(EU AI ACT) 소개</span>
+							</p>
+							<i class="icon icon_arrow_right"></i>
+						</a>
+					</li>
+					<li>
+						<a href="" class="wiki_nav_menu">
+							<p class="els2">
+								<span class="thema_1c">2.2.</span>
+								<span>유럽연합의 인공지능 법률(EU AI ACT) 소개</span>
+							</p>
+							<i class="icon icon_arrow_right"></i>
+						</a>
+					</li>
+					<li>
+						<a href="" class="wiki_nav_menu">
+							<p class="els2">
+								<span class="thema_1c">2.3.</span>
+								<span>유럽연합의 인공지능 법률(EU AI ACT) 소개</span>
+							</p>
+							<i class="icon icon_arrow_right"></i>
+						</a>
+					</li>
+					<li>
+						<a href="" class="wiki_nav_menu">
+							<p class="els2">
+								<span class="thema_1c">2.4.</span>
+								<span>유럽연합의 인공지능 법률(EU AI ACT) 소개</span>
+							</p>
+							<i class="icon icon_arrow_right"></i>
+						</a>
+					</li>
+					<li>
+						<a href="" class="wiki_nav_menu">
+							<p class="els2">
+								<span class="thema_1c">2.5.</span>
+								<span>유럽연합의 인공지능 법률(EU AI ACT) 소개</span>
+							</p>
+							<i class="icon icon_arrow_right"></i>
+						</a>
+					</li>
+				</ul>
+			</div>
+			<!-- nav -->
+			<!-- floating -->
+			<div class="floating_wrap">
+				<ul class="floating_menu">
+					<li>
+						<div class="floating_btn" title="메뉴" id="pageMenu">
+							<img src="STATIC/img/icon/common/icon-bugger.svg" alt="메뉴">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지업" id="pageUp">
+							<img src="STATIC/img/icon/common/icon-page-up.svg" alt="페이지업">
+						</div>
+					</li>
+					<li>
+						<div class="floating_btn" title="페이지다운" id="pageDown">
+							<img src="STATIC/img/icon/common/icon-page-down.svg" alt="페이지다운">
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!-- floating // -->
+		</div>
+	</div>
+	<!-- taost -->
+	<div class="taost-container">
+		<div class="taost-content">
+			<!-- default -->
+				<!-- <div class="toast-bar show" data-index="1">
+					<div class="toast-message">새로운 위키페이지를 추가했습니다.</div>
+					<div class="close"></div>
+				</div> -->
+			<!-- default // -->
+			<!-- fail -->
+				<!-- <div class="toast-bar fail show" data-index="1">
+					<div class="icon icon-toast-fail"></div>
+					<div class="toast-message">faild message</div>
+					<div class="close"></div>
+				</div> -->
+			<!-- fail // -->
+
+			<!-- success -->
+<!-- 				<div class="toast-bar success show" data-index="1">
+					<div class="icon icon-toast-success"></div>
+					<div class="toast-message">success message</div>
+					<div class="close"></div>
+				</div> -->
+			<!-- success //-->
+
+			<!-- info -->
+				<!-- <div class="toast-bar info show" data-index="1">
+					<div class="icon icon-toast-info"></div>
+					<div class="toast-message">info message</div>
+					<div class="close"></div>
+				</div> -->
+			<!-- info //-->
+		</div>
+	</div>
+	<!-- taost // -->
+
+	<!-- modal -->
+    <div class="modal-dialog">
+    	<div class="dim"></div>
+	    <div class="modal-content" id="expert_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">전문가 목록</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-profile-row">
+	    				<p class="modal-profile-label">생성자</p>
+	    				<a href="" class="modal-profile-col">
+	    					<div class="profile_thumb">
+								<img src="STATIC/img/profile/dump.png">
+							</div>
+							<div class="profile_info">
+								<p class="profile_name">민후 변호사</p>
+							</div>
+						</a>
+	    			</div>
+	    			<div class="modal-profile-list">
+	    				<p class="modal-profile-label">기여자</p>
+	    				<ul class="modal-scroll-container">
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    					<li>
+	    						<a href="" class="modal-profile-col">
+	    							<div class="profile_thumb">
+										<img src="STATIC/img/profile/dump.png">
+									</div>
+									<div class="profile_info">
+										<p class="profile_name">민후 변호사</p>
+										<p class="profile_comment">항상 의뢰인의 이익을 위해 최선을 다하겠습니다.</p>
+									</div>		
+	    						</a>
+	    					</li>
+	    				</ul>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="etc_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">더보기</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<ul class="modal-etc-menu modal-scroll-container">
+	    				<li><a href="">새 탭 열기</a></li>
+	    				<li><a href="">작성 이력 보기</a></li>
+	    				<li><a href="">링크 복사하기</a></li>
+	    				<li><a href="">삭제</a></li>
+	    			</ul>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn cancel">취소</div>
+				</div>
+	    	</div>
+	    </div>
+	    <div class="modal-content" id="menu_modal" style="display: none">
+	    	<div class="modal-confirm">
+	    		<div class="modal-head">
+	    			<h4 class="modal-title">목록</h4>
+	    		</div>
+	    		<div class="modal-body">
+	    			<div class="modal-wiki-list">
+	    				<div class="category-selector-wrap">
+	    					<div class="category-selected">
+								<i class="thema_ball thema_1b"></i>
+								<span>형사</span>
+							</div>
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_1b"></i>
+	    								<span>형사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_2b"></i>
+	    								<span>민사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_3b"></i>
+	    								<span>ITㆍ정보ㆍ방송통신</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_4b"></i>
+	    								<span>지식재산ㆍ문화ㆍ언론</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_5b"></i>
+	    								<span>근로ㆍ직업ㆍ자격</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_6b"></i>
+	    								<span>금융ㆍ투자ㆍ외국환</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_7b"></i>
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_8b"></i>
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_9b"></i>
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_7b"></i>
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_8b"></i>
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<i class="thema_ball thema_9b"></i>
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    				<div class="category-selector-wrap">
+	    					<div class="category-selected">
+	    						<p class="category-selector-placeholder">영역 선택하기</p>
+	    					</div>
+	    					<div class="category-selector-menu">
+	    						<ul class="category-option-list">
+	    							<li class="category-option">
+	    								<span>인공지능ㆍ자율주행</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>민사</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>ITㆍ정보ㆍ방송통신</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>지식재산ㆍ문화ㆍ언론</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>근로ㆍ직업ㆍ자격</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>금융ㆍ투자ㆍ외국환</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>기업ㆍ소비자</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>세금</span>
+	    							</li>
+	    							<li class="category-option">
+	    								<span>농수축산ㆍ동물보호</span>
+	    							</li>
+	    						</ul>
+	    					</div>
+	    				</div>
+	    				<div class="categroy-wiki-list">
+	    					<ul>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    						<li>
+	    							<div class="els2">
+    									<span class="thema_1c">1.</span>
+    									<span>주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립 주식회사의 설립</span>
+	    							</div>
+	    						</li>
+	    					</ul>
+	    				</div>
+	    			</div>
+	    		</div>
+				<div class="modal-btn-area">
+					<div class="btn cancel">취소</div>
+					<div class="btn btn_primary submit">이동</div>
+				</div>
+	    	</div>
+	    </div>
+	</div>
+	<!-- modal // -->
+
+	<!-- bottom sheet  -->
+	<div class="bottomSheet-container" aria-hidden="true">
+        <div class="overlay"></div>
+        <div class="bottomSheet">
+            <div class="bs_head">
+                <div class="bs_dragable"></div>
+            </div>
+            <div class="bs_header">
+            	<h4>신지윤 변호사</h4>
+            </div>
+            <div class="bs_content">
+                <ul class="login_menu">
+                	<li>
+                		<a href="">
+                			<p>신지윤 변호사의 네스트로 바로가기</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                	<li>
+                		<a href="">
+                			<p>로그아웃</p>
+                			<i class="icon icon_arrow_right"></i>
+                		</a>
+                	</li>
+                </ul>
+            </div>
+            <div class="bs_btn_area">
+            	<button type="button" class="btn cancel">취소</button>
+            </div>
+        </div>
+    </div>
+    <!-- bottom sheet // -->
+
+	<!-- bottom sheet js -->
+	<script type="text/javascript">
+		const botSheet = new bottomSheetJS();
+        let login_profile = document.querySelector('.login_profile');
+        let clsoeBtn = document.querySelector('.bs_btn_area .cancel');
+        login_profile.addEventListener('click', function() {
+        	if(botSheet.target.getAttribute('aria-hidden') == 'true'){
+	        	botSheet.open();
+        	} else {
+	        	botSheet.close();
+        	}
+        });
+
+        clsoeBtn.addEventListener('click', function() {
+        	botSheet.close();
+        });
+	</script>
+	<!-- bottom sheet js // -->
+
+	<!-- select js -->
+	<script type="text/javascript">
+		function categoryToggle(e){
+			let target = e.currentTarget.closest('.category-selector-wrap');
+			console.log(target);
+			// show & hide
+			if( !target.classList.contains('open')){
+				target.classList.add('open');
+			} else {
+				target.classList.remove('open');
+			}
+		}	
+
+		function optionSelected(e){
+			let parent = e.currentTarget.closest('.category-selector-wrap');
+			let selected = parent.querySelector('.category-selected');
+			let option = e.currentTarget.innerHTML;
+			siblingsRemove(e.currentTarget, 'selected');
+			categoryToggle(e);
+			selected.innerHTML = option;
+		}
+		
+		let categorySelect = document.querySelectorAll('.category-selected');
+		let categoryOption = document.querySelectorAll('.category-option');
+		for(const selector of categorySelect){
+			selector.addEventListener('click', categoryToggle);
+		}
+
+		for(const option of categoryOption){
+			option.addEventListener('click', function(e){
+				e.preventDefault();
+				optionSelected(e);
+			});
+		}
+
+
+		let categroy_wiki_list = document.querySelectorAll('.categroy-wiki-list li');
+		for(const menu of categroy_wiki_list){
+			menu.addEventListener('click', function(e){
+				siblingsRemove(menu, 'selected');
+			});
+		}
+	</script>
+
+	<!-- modal js -->
+	<script type="text/javascript">
+		// 전문가 목록
+		_showModal('.wiki_part', '#expert_modal', null);
+
+		// 더보기
+		_showModal('.wiki_menu', '#etc_modal', null);
+
+		// 위키 메뉴
+		_showModal('#pageMenu', '#menu_modal', null)
+
+	</script>
+
+	<script type="text/javascript">
+		// toast - click remove
+		let toastMessage = new ToastMessage('.taost-content', 2500); // 2.5sec
+
+		//  링크 복사
+		let copyBtn = document.querySelector('.wiki_copy_btn');
+		copyBtn.addEventListener('click', function(){
+			toastMessage.toastAdd('링크가 복사되었습니다.', 'toast-success');
+			toastMessage.toastAdd('로그인 후 이용해주세요.', 'toast-fail');
+			toastMessage.toastAdd('링크가 복사되었습니다.', 'toast-info');
+		})
+
+		// slider
+		let expert_swiper = new Swiper("#expert_swiper", {
+			observer: true,
+			observeParents: true,
+			slidesPerView: "auto",
+			navigation: {
+			    prevEl: '.swiper-button-prev',
+			    nextEl: '.swiper-button-next',
+			},
+		});
+
+		let wiki_pagination = new Swiper("#wiki_pagination", {
+			observer: true,
+			observeParents: true,
+			slidesPerView: "auto",
+			navigation: {
+			    prevEl: '.custom-button-prev',
+			    nextEl: '.custom-button-next',
+			},
+		});
+
+	</script>
+</body>
+</html>
